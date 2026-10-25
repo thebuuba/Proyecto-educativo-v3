@@ -440,6 +440,17 @@ describe('AuthService.register', () => {
     expect(result.user).toEqual({ id: appUser.id, email: appUser.email })
   })
 
+  it('rejects an onboarding email different from the authenticated email', async () => {
+    await expect(createService().completeOnboarding('supabase-token', {
+      fullName: 'Docente',
+      email: 'another@example.test',
+      school: { id: 'school-1', name: 'Colegio Alfa' },
+      schoolYear: { name: '2026-2027' },
+      teacherContext: { levels: ['primary'], shifts: ['morning'], modalities: [] },
+    })).rejects.toThrow('El correo no coincide con tu sesión.')
+    expect(mocks.prisma.$transaction).not.toHaveBeenCalled()
+  })
+
   it('completes initial onboarding without creating periods or courses', async () => {
     vi.mocked(fetch).mockResolvedValueOnce({
       ok: true,

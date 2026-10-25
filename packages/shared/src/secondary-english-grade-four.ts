@@ -145,7 +145,7 @@ export function fourthGradeEnglishContent(task:UpperEnglishEvidence){
  })
  const matches:Record<string,string>={wishes:'deseos?|esperanzas?',plans:'planes?|plan futuro',information:'informacion',prediction:'predicciones?|prediccion',announcement:'anuncios?', 'problem-causes':'problemas?',news:'noticias?',experience:'experiencias?|relatos?|narraciones?',opinion:'opiniones?|opinion|puntos? de vista',directions:'indicaciones',instructions:'instrucciones'}
  const rows=englishAlternativeGroups(task.requirementText,functionRows.map(c=>({...c,id:c.templateId.slice('ing-4-'.length),match:matches[c.templateId.slice('ing-4-'.length)]}))).map(group=>{
-  if(group.length===1){const {id,match,...criterion}=group[0];return criterion}
+  if(group.length===1){const {id,match,...criterion}=group[0];void id;void match;return criterion}
   return row(group.map(c=>c.id).join('-or-'),group.map(c=>c.title).join(' o '),[0,1,2,3,4].map(i=>group.map(c=>`${c.progressionLevels![i]}`).join(' / ')+' Se valora únicamente la alternativa elegida.') as NonNullable<ContextualTopicCriterion['progressionLevels']>)
  })
  rows.push(...requestedGradeFourGrammar(task.requirementText).map(f=>gradeFourGrammarCriterion(f,task.requirementText,mode)))

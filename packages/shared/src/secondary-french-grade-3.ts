@@ -47,7 +47,7 @@ export const frenchGradeThreeFeatures = [
     ['adverbs', 'adverbios|adverbes', 'Modo de realizar la acción', 'relaciona el adverbio solicitado con la manera en que se realiza la acción', 'Reconoce la acción, pero no distingue el modo expresado por varios adverbios.'],
     ['impersonal', 'verbos impersonales|verbes impersonnels', 'Fenómeno expresado por el verbo impersonal', 'relaciona el verbo impersonal solicitado con el fenómeno atmosférico correspondiente', 'Reconoce un fenómeno, pero confunde varias expresiones impersonales.'],
     ['ongoing', 'etre en train de', 'Expresión de una acción en curso', 'relaciona être en train de y el infinitivo solicitados con la acción en desarrollo y su sujeto', 'Se reconoce la acción, pero la estructura no deja clara su referencia al momento actual.'],
-    ['near-future', 'futuro proximo|futur proche|aller.{0,5}infinitiv\w*', 'Expresión del futuro próximo', 'relaciona aller y el infinitivo solicitados con la acción prevista y su sujeto', 'Se reconoce la acción, pero la construcción no mantiene con claridad su referencia futura.'],
+    ['near-future', 'futuro proximo|futur proche|aller.{0,5}infinitiv\\w*', 'Expresión del futuro próximo', 'relaciona aller y el infinitivo solicitados con la acción prevista y su sujeto', 'Se reconoce la acción, pero la construcción no mantiene con claridad su referencia futura.'],
     ['presentative', 'presentativo|presentatif|il y a.{0,10}il n.y', 'Existencia y ausencia', 'distingue existencia y ausencia mediante los presentativos solicitados', 'Reconoce los elementos mencionados, pero no distingue con claridad su existencia o ausencia.'],
   ]),
   ...frenchLexicon(3, [

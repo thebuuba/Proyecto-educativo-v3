@@ -371,11 +371,14 @@ export class AuthService {
     assertAuthEnvironment()
 
     const authUser = await getSupabaseUserFromToken(supabaseAccessToken)
-    const email = (dto.email || authUser.email || '').trim().toLowerCase()
-    if (!email) throw new BadRequestException('El correo es obligatorio.')
-
     const existing = await findAppUserForAuthUser(authUser)
     if (existing) return this.createSessionFromSupabaseToken(supabaseAccessToken)
+
+    const email = (authUser.email || '').trim().toLowerCase()
+    if (!email) throw new BadRequestException('El correo es obligatorio.')
+    if (dto.email && dto.email.trim().toLowerCase() !== email) {
+      throw new BadRequestException('El correo no coincide con tu sesión.')
+    }
 
     const { startDate, endDate } = inferSchoolYearDates(
       dto.schoolYear.name,

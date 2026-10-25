@@ -120,7 +120,7 @@ export function fifthGradeEnglishContent(task:UpperEnglishEvidence){
  })
  const matches:Record<string,string>={complaint:'quejas?|reclamacion(?:es)?|reclamos?',alternatives:'alternativas',purchase:'compras?',probability:'probabilidad|posibilidades|posibilidad',certainty:'certeza', 'reported-information':'informaciones?|ideas?',prohibition:'prohibiciones?|prohibicion',obligation:'obligaciones?|obligacion','medical-interaction':'consultas? medicas?',narrative:'narraciones?|narracion|relatos?',advice:'consejos?',suggestion:'sugerencias?'}
  const combined=englishAlternativeGroups(task.requirementText,rows.map(c=>({...c,id:c.templateId.slice(6),match:matches[c.templateId.slice(6)]}))).map(group=>{
-  if(group.length===1){const {id,match,...criterion}=group[0];return criterion}
+   if(group.length===1){const {id,match,...criterion}=group[0];void id;void match;return criterion}
   return row(group.map(c=>c.id).join('-or-'),group.map(c=>c.title).join(' o '),[0,1,2,3,4].map(i=>group.map(c=>c.progressionLevels![i]).join(' / ')+' Se valora únicamente la alternativa elegida.') as Parameters<typeof row>[2])
  })
  combined.push(...requestedGradeFiveGrammar(task.requirementText).map(f=>gradeFiveGrammarCriterion(f,task.requirementText,mode)))

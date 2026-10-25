@@ -50,7 +50,7 @@ export function firstGradeNewsCriteria(activityType: string, description: string
   const mode = ['EXPOSITION', 'ORAL_PRESENTATION'].includes(activityType) ? 'NEWSCAST'
     : ['ANALYSIS', 'OBSERVATION'].includes(activityType) ? 'NEWS_ANALYSIS'
       : activityType === 'COMPARISON' ? 'NEWS_COMPARISON' : evidence[activityType] ? activityType : 'NEWS_WRITING'
-  const raw = rawFirstGradeNewsCriteria(mode, description)
+  const raw = rawFirstGradeNewsCriteria(mode)
   if (mode === 'NEWSCAST' && !/\b(?:equipos?|grupos?)\b/.test(normalizedTask(description))) {
     raw[4] = { ...raw[4], title: 'Explicación de la noticia presentada', observable: 'Explica con sus palabras la información de la noticia que presenta.' }
   }

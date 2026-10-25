@@ -1,6 +1,6 @@
 type AuthoredCriterion = { templateId: string; title: string; observable: string; weight: number }
 
-export function rawFirstGradeNewsCriteria(activityType: string, _description: string): AuthoredCriterion[] {
+export function rawFirstGradeNewsCriteria(activityType: string): AuthoredCriterion[] {
   if (['NEWSCAST', 'EXPOSITION', 'ORAL_PRESENTATION'].includes(activityType)) return [
     { templateId: 'news-content', title: 'Información periodística', observable: 'Presenta hechos relevantes y verificables, distinguiendo la información principal de los detalles.', weight: 5 },
     { templateId: 'news-structure', title: 'Estructura y preguntas de la noticia', observable: 'Comunica un titular y desarrolla qué ocurrió, a quién, dónde, cuándo y cómo ocurrió.', weight: 5 },
