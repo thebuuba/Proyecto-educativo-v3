@@ -7,19 +7,26 @@ export interface CurriculumReference {
   sources: { documentId: string; pdfPage: number; printedPage: string | null }[]
 }
 export interface RecommendationCriterion {
+  taskConditionIds?: string[]
   id: string; title: string; description: string; maxScore: number; maxScoreUnits: number
   sourceType: CriterionSource; sourceReferences: CurriculumReference[]; templateId: string
   descriptors: { levelId: string; text: string; scoreUnits: number }[]
   progressionLevels?: string[]
+  fourLevelLowest?: string
   relativeWeight?: number
 }
 export interface InstrumentRecommendation {
+  /** Teacher-facing uncertainty, outside student criteria and scores. */
+  teacherReviewNotes?: string[]
   kind: 'RECOMMENDATION'; catalogVersion: string; instrumentType: InstrumentType
   confidence: 'HIGH' | 'MEDIUM' | 'LOW'; activityType: string; evidenceTypes: EvidenceType[]
   participationMode: 'INDIVIDUAL' | 'GROUP'; curriculumVersionId: string | null; curriculumScopeId: string | null
   selectedCurriculumElements: CurriculumReference[]; criteria: RecommendationCriterion[]
   levels: { id: string; label: string; proportion: number }[]; totalScore: number; totalScoreUnits: number; scoreUnit: 0.01
   internalTrace: {
+    generatorVersion?: string
+    taskRequirements?: import('./task-presentation-requirements').TaskRequirementReport
+    composition?: import('./instrument-composition-pilot').PilotCompositionTrace
     mappingStatus: string; reasons: string[]; ruleId: string; activityTypeOrigin: 'EXPLICIT' | 'DETECTED' | 'DEFAULT'
     ranking: { elementId: string; score: number; topicCoverage: number; reasons: string[] }[]
     curriculumStatus: string | null; lowCurriculumConfidence: boolean; consideredTypes: string[]

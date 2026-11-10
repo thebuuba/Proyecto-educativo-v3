@@ -4,6 +4,8 @@ import { detectTeachingStrategy, teachingStrategies, resolveTeachingStrategy, te
 describe('estrategia pedagógica independiente', () => {
   const cases = [
     ['Analizan un caso real con datos concretos y justifican una decisión.', 'CASE_STUDY'],
+    ['Analizan el caso concreto con los datos proporcionados y justifican la alternativa de conservación elegida.', 'CASE_STUDY'],
+    ['Justifican una alternativa de conservación con razones.', null],
     ['Plantean preguntas, buscan información y contrastan explicaciones.', 'INQUIRY'],
     ['Dialogan mediante preguntas abiertas guiadas por el docente.', 'DIALOGIC_INQUIRY'],
     ['Identifican una necesidad de la comunidad, planifican, investigan y elaboran un producto para atenderla.', 'PROJECT_BASED'],
@@ -16,6 +18,11 @@ describe('estrategia pedagógica independiente', () => {
     ['Dramatizan una situación social mediante personajes y diálogos.', 'DRAMATIZATION'],
     ['Realizan un foro para intercambiar opiniones y responder aportes.', 'FORUM'],
     ['Simulan una entrevista asumiendo roles para practicar la comunicación.', 'SIMULATION'],
+    ['Realiza una simulación de proceso electoral escolar con candidaturas ficticias y el procedimiento dado. Cumple el rol acordado y registra la decisión siguiendo los pasos establecidos. No se califica la opción política ni el resultado ganador.', 'SIMULATION'],
+    ['Realiza una simulación escolar y cumple el rol acordado siguiendo la pauta dada.', 'SIMULATION'],
+    ['Realiza una simulación escolar y registra la decisión según el procedimiento dado.', 'SIMULATION'],
+    ['Lee un texto sobre simulación y decisión electoral. No se pide representar el proceso.', null],
+    ['Como recurso: simulador electoral con roles y decisiones. Analiza el texto proporcionado.', null],
     ['Resuelven diez ejercicios de sumas en grupo.', null],
     ['Elaboran un afiche como producto final.', null],
     ['Presentan oralmente un tema ante sus compañeros.', null],

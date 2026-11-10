@@ -1,3 +1,93 @@
+import {evaluationCatalogV171} from './catalog-v171'
+import {evaluationCatalogV172} from './catalog-v172'
+import {evaluationCatalogV170} from './catalog-v170'
+import {evaluationCatalogV169} from './catalog-v169'
+import {evaluationCatalogV150} from './catalog-v150'
+import {evaluationCatalogV151} from './catalog-v151'
+import {evaluationCatalogV152} from './catalog-v152'
+import {evaluationCatalogV153} from './catalog-v153'
+import {evaluationCatalogV154} from './catalog-v154'
+import {evaluationCatalogV155} from './catalog-v155'
+import {evaluationCatalogV156} from './catalog-v156'
+import {evaluationCatalogV157} from './catalog-v157'
+import {evaluationCatalogV158} from './catalog-v158'
+import {evaluationCatalogV159} from './catalog-v159'
+import {evaluationCatalogV160} from './catalog-v160'
+import {evaluationCatalogV161} from './catalog-v161'
+import {evaluationCatalogV162} from './catalog-v162'
+import {evaluationCatalogV163} from './catalog-v163'
+import {evaluationCatalogV164} from './catalog-v164'
+import {evaluationCatalogV165} from './catalog-v165'
+import {evaluationCatalogV168} from './catalog-v168'
+import {evaluationCatalogV167} from './catalog-v167'
+import {evaluationCatalogV166} from './catalog-v166'
+import {evaluationCatalogV149} from './catalog-v149'
+import {evaluationCatalogV148} from './catalog-v148'
+import {evaluationCatalogV147} from './catalog-v147'
+import {evaluationCatalogV146} from './catalog-v146'
+import {evaluationCatalogV145} from './catalog-v145'
+import {evaluationCatalogV144} from './catalog-v144'
+import {evaluationCatalogV143} from './catalog-v143'
+import {evaluationCatalogV142} from './catalog-v142'
+import {evaluationCatalogV141} from './catalog-v141'
+import {evaluationCatalogV140} from './catalog-v140'
+import {evaluationCatalogV139} from './catalog-v139'
+import {evaluationCatalogV138} from './catalog-v138'
+import {technicalModules} from '@aula/shared'
+import {optativeScienceModules} from '@aula/shared'
+import {evaluationCatalogV137} from './catalog-v137'
+import {evaluationCatalogV136} from './catalog-v136'
+import {evaluationCatalogV135} from './catalog-v135'
+import {optativeMathModules} from '@aula/shared'
+import {evaluationCatalogV134} from './catalog-v134'
+import {evaluationCatalogV133} from './catalog-v133'
+import {evaluationCatalogV132} from './catalog-v132'
+import {optativeSocialModules} from '@aula/shared'
+import {evaluationCatalogV131} from './catalog-v131'
+import {evaluationCatalogV130} from './catalog-v130'
+import {evaluationCatalogV129} from './catalog-v129'
+import {optativeLanguageModules} from '@aula/shared'
+import {optativeEnglishModules} from '@aula/shared'
+import {evaluationCatalogV126} from './catalog-v126'
+import {evaluationCatalogV127} from './catalog-v127'
+import {evaluationCatalogV128} from './catalog-v128'
+import {evaluationCatalogV124} from './catalog-v124'
+import {evaluationCatalogV125} from './catalog-v125'
+import {evaluationCatalogV123} from './catalog-v123'
+import {commonPhysicalModules} from '@aula/shared'
+import {commonFhrModules} from '@aula/shared'
+import {evaluationCatalogV117} from './catalog-v117'
+import {evaluationCatalogV118} from './catalog-v118'
+import {evaluationCatalogV119} from './catalog-v119'
+import {evaluationCatalogV120} from './catalog-v120'
+import {evaluationCatalogV121} from './catalog-v121'
+import {evaluationCatalogV122} from './catalog-v122'
+import {evaluationCatalogV116} from './catalog-v116'
+import {evaluationCatalogV115} from './catalog-v115'
+import {evaluationCatalogV114} from './catalog-v114'
+import {evaluationCatalogV113} from './catalog-v113'
+import {evaluationCatalogV112} from './catalog-v112'
+import {evaluationCatalogV111} from './catalog-v111'
+import {commonSocialModules} from '@aula/shared'
+import { commonArtModules } from '@aula/shared'
+import { evaluationCatalogV106 } from './catalog-v106'
+import { evaluationCatalogV107 } from './catalog-v107'
+import { evaluationCatalogV108 } from './catalog-v108'
+import { evaluationCatalogV109 } from './catalog-v109'
+import { evaluationCatalogV110 } from './catalog-v110'
+import { evaluationCatalogV105 } from './catalog-v105'
+import {evaluationCatalogV104} from './catalog-v104'
+import {evaluationCatalogV103} from './catalog-v103'
+import {evaluationCatalogV102} from './catalog-v102'
+import {evaluationCatalogV101} from './catalog-v101'
+import {evaluationCatalogV100} from './catalog-v100'
+import {evaluationCatalogV99} from './catalog-v99'
+import {evaluationCatalogV98} from './catalog-v98'
+import {evaluationCatalogV97} from './catalog-v97'
+import {evaluationCatalogV96} from './catalog-v96'
+import {evaluationCatalogV94} from './catalog-v94'
+import {evaluationCatalogV95} from './catalog-v95'
+import {evaluationCatalogV93} from './catalog-v93'
 import { evaluationCatalogV92 } from './catalog-v92'
 import { evaluationCatalogMainV46 } from './catalog-main-v46'
 import { evaluationCatalogMainV47 } from './catalog-main-v47'
@@ -114,7 +204,17 @@ import {secondaryLanguageGradeFiveTopics,fifthGradeLanguageFeatures} from '@aula
 /** New release; previous releases remain unchanged for existing snapshots. */
 export const evaluationCatalogCurrent = {
   ...evaluationCatalogV68,
-  version: 'evaluation-2026.93',
+  version: 'evaluation-2026.173',
+  technicalModules,
+  optativeScienceModules,
+  optativeMathModules,
+  optativeSocialModules,
+  optativeEnglishModules,
+  optativeLanguageModules,
+  fhrCommonModules:commonFhrModules,
+  physicalCommonModules:commonPhysicalModules,
+  artCommonModules: commonArtModules,
+  socialCommonModules:commonSocialModules,
   activityTypes: (evaluationCatalogV92.activityTypes as ActivityTypeEntry[]).map(entry => ({
     ...entry,
     triggers: entry.id === 'WRITTEN_PRODUCTION' ? [...new Set([...entry.triggers, 'trabajo escrito', 'redactar'])]
@@ -205,8 +305,88 @@ export const evaluationCatalogCurrent = {
   secondGradeLanguageFeatures,
   secondGradeLanguagePolicy:'PROCEDURAL_DETAILS_COMPREHENSION_PRODUCTS_AND_FAMILIES_V2',
 }
-export type EvaluationCatalog = typeof evaluationCatalogV1 & { scienceCommonModules?:typeof commonScienceModules; mathCommonModules?: typeof commonMathModules; frenchModules?: typeof frenchGradeOneModule[]; englishGradeOneModule?:typeof englishGradeOneModule; englishGradeTwoModule?:typeof englishGradeTwoModule; englishGradeThreeModule?:typeof englishGradeThreeModule; englishGradeFourModule?:typeof englishGradeFourModule; englishGradeFiveModule?:typeof englishGradeFiveModule; englishGradeSixModule?:typeof englishGradeSixModule; contextualModules?: typeof secondaryLanguageGradeTwoTopics; authoredModules?: typeof secondGradeNewsModule[]; scienceModules?: typeof secondaryScienceModules; mathModules?: typeof secondaryMathModules }
+export type EvaluationCatalog = typeof evaluationCatalogV1 & { technicalModules?:typeof technicalModules; optativeScienceModules?:typeof optativeScienceModules; optativeMathModules?:typeof optativeMathModules; optativeSocialModules?:typeof optativeSocialModules; optativeEnglishModules?:typeof optativeEnglishModules; optativeLanguageModules?:typeof optativeLanguageModules; fhrCommonModules?:typeof commonFhrModules; physicalCommonModules?:typeof commonPhysicalModules; artCommonModules?:typeof commonArtModules; socialCommonModules?:typeof commonSocialModules; scienceCommonModules?:typeof commonScienceModules; mathCommonModules?: typeof commonMathModules; frenchModules?: typeof frenchGradeOneModule[]; englishGradeOneModule?:typeof englishGradeOneModule; englishGradeTwoModule?:typeof englishGradeTwoModule; englishGradeThreeModule?:typeof englishGradeThreeModule; englishGradeFourModule?:typeof englishGradeFourModule; englishGradeFiveModule?:typeof englishGradeFiveModule; englishGradeSixModule?:typeof englishGradeSixModule; contextualModules?: typeof secondaryLanguageGradeTwoTopics; authoredModules?: typeof secondGradeNewsModule[]; scienceModules?: typeof secondaryScienceModules; mathModules?: typeof secondaryMathModules }
 export function evaluationCatalogForVersion(version: string, lineage?: 'main') {
+  if(version===evaluationCatalogV172.version)return evaluationCatalogV172
+  if(version===evaluationCatalogV158.version)return evaluationCatalogV158
+  if(version===evaluationCatalogV159.version)return evaluationCatalogV159
+  if(version===evaluationCatalogV164.version)return evaluationCatalogV164
+  if(version===evaluationCatalogV171.version)return evaluationCatalogV171
+  if(version===evaluationCatalogV170.version)return evaluationCatalogV170
+  if(version===evaluationCatalogV169.version)return evaluationCatalogV169
+  if(version===evaluationCatalogV168.version)return evaluationCatalogV168
+  if(version===evaluationCatalogV167.version)return evaluationCatalogV167
+  if(version===evaluationCatalogV166.version)return evaluationCatalogV166
+  if(version===evaluationCatalogV165.version)return evaluationCatalogV165
+  if(version===evaluationCatalogV163.version)return evaluationCatalogV163
+  if(version===evaluationCatalogV162.version)return evaluationCatalogV162
+  if(version===evaluationCatalogV161.version)return evaluationCatalogV161
+  if(version===evaluationCatalogV160.version)return evaluationCatalogV160
+  if(version===evaluationCatalogV157.version)return evaluationCatalogV157
+  if(version===evaluationCatalogV156.version)return evaluationCatalogV156
+  if(version===evaluationCatalogV155.version)return evaluationCatalogV155
+  if(version===evaluationCatalogV154.version)return evaluationCatalogV154
+  if(version===evaluationCatalogV150.version)return evaluationCatalogV150
+  if(version===evaluationCatalogV151.version)return evaluationCatalogV151
+  if(version===evaluationCatalogV152.version)return evaluationCatalogV152
+  if(version===evaluationCatalogV153.version)return evaluationCatalogV153
+  if(version===evaluationCatalogV149.version)return evaluationCatalogV149
+  if(version===evaluationCatalogV148.version)return evaluationCatalogV148
+  if(version===evaluationCatalogV147.version)return evaluationCatalogV147
+  if(version===evaluationCatalogV146.version)return evaluationCatalogV146
+  if(version===evaluationCatalogV145.version)return evaluationCatalogV145
+  if(version===evaluationCatalogV144.version)return evaluationCatalogV144
+  if(version===evaluationCatalogV143.version)return evaluationCatalogV143
+  if(version===evaluationCatalogV142.version)return evaluationCatalogV142
+  if(version===evaluationCatalogV141.version)return evaluationCatalogV141
+  if(version===evaluationCatalogV140.version)return evaluationCatalogV140
+  if(version===evaluationCatalogV139.version)return evaluationCatalogV139
+  if(version===evaluationCatalogV138.version)return evaluationCatalogV138
+  if(version===evaluationCatalogV137.version)return evaluationCatalogV137
+  if(version===evaluationCatalogV136.version)return evaluationCatalogV136
+  if(version===evaluationCatalogV135.version)return evaluationCatalogV135
+  if(version===evaluationCatalogV134.version)return evaluationCatalogV134
+  if(version===evaluationCatalogV133.version)return evaluationCatalogV133
+  if(version===evaluationCatalogV132.version)return evaluationCatalogV132
+  if(version===evaluationCatalogV131.version)return evaluationCatalogV131
+  if(version===evaluationCatalogV130.version)return evaluationCatalogV130
+  if(version===evaluationCatalogV129.version)return evaluationCatalogV129
+  if(version===evaluationCatalogV128.version)return evaluationCatalogV128
+  if(version===evaluationCatalogV127.version)return evaluationCatalogV127
+  if(version===evaluationCatalogV126.version)return evaluationCatalogV126
+  if(version===evaluationCatalogV125.version)return evaluationCatalogV125
+  if(version===evaluationCatalogV124.version)return evaluationCatalogV124
+  if(version===evaluationCatalogV123.version)return evaluationCatalogV123
+  if(version===evaluationCatalogV122.version)return evaluationCatalogV122
+  if(version===evaluationCatalogV121.version)return evaluationCatalogV121
+  if(version===evaluationCatalogV120.version)return evaluationCatalogV120
+  if(version===evaluationCatalogV119.version)return evaluationCatalogV119
+  if(version===evaluationCatalogV118.version)return evaluationCatalogV118
+  if(version===evaluationCatalogV117.version)return evaluationCatalogV117
+  if(version===evaluationCatalogV116.version)return evaluationCatalogV116
+  if(version===evaluationCatalogV115.version)return evaluationCatalogV115
+  if(version===evaluationCatalogV114.version)return evaluationCatalogV114
+  if(version===evaluationCatalogV113.version)return evaluationCatalogV113
+  if(version===evaluationCatalogV112.version)return evaluationCatalogV112
+  if(version===evaluationCatalogV111.version)return evaluationCatalogV111
+  if (version === evaluationCatalogV110.version) return evaluationCatalogV110
+  if (version === evaluationCatalogV109.version) return evaluationCatalogV109
+  if (version === evaluationCatalogV108.version) return evaluationCatalogV108
+  if (version === evaluationCatalogV107.version) return evaluationCatalogV107
+  if (version === evaluationCatalogV106.version) return evaluationCatalogV106
+  if (version === evaluationCatalogV105.version) return evaluationCatalogV105
+  if(version===evaluationCatalogV104.version)return evaluationCatalogV104
+  if(version===evaluationCatalogV103.version)return evaluationCatalogV103
+  if(version===evaluationCatalogV102.version)return evaluationCatalogV102
+  if(version===evaluationCatalogV101.version)return evaluationCatalogV101
+  if(version===evaluationCatalogV100.version)return evaluationCatalogV100
+  if(version===evaluationCatalogV99.version)return evaluationCatalogV99
+  if(version===evaluationCatalogV98.version)return evaluationCatalogV98
+  if(version===evaluationCatalogV97.version)return evaluationCatalogV97
+  if(version===evaluationCatalogV96.version)return evaluationCatalogV96
+  if(version===evaluationCatalogV95.version)return evaluationCatalogV95
+  if(version===evaluationCatalogV94.version)return evaluationCatalogV94
+  if(version===evaluationCatalogV93.version)return evaluationCatalogV93
   if (version === evaluationCatalogOriginalV1.version) return evaluationCatalogOriginalV1
   if (version === evaluationCatalogV2.version) return evaluationCatalogV2
   if (version === evaluationCatalogMainV46.version && lineage === 'main') return evaluationCatalogMainV46

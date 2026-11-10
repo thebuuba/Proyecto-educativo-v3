@@ -10,9 +10,15 @@ export type LanguageFeature = {
   terms?: [string, string][]
 }
 
-export const affirmativeLanguageTask = (description: string) => normalizedTask(description
-  .normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
-  .replace(/\b(?:sin|no se (?:pide|requiere)|no es necesario)\b[^.;]*/g, ''))
+export function affirmativeLanguageTask(description:string){
+ // A comma-delimited exclusion is a parenthetical constraint, not the rest of the task.
+ const text=description.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/,\s*sin\s+[^,.;\n]+,/g,', ')
+ // Exclusions stop at a new affirmative coordinated action. Otherwise «sin
+ // cambiar los hechos y revisen las siglas» loses the requested second action.
+ const action='(?:revis\\w*|corrij\\w*|correg\\w*|analic\\w*|analiz\\w*|identifi\\w*|expli\\w*|compar\\w*|contrast\\w*|redact\\w*|escrib\\w*|inclu\\w*|entreg\\w*|manteng\\w*|den|usen|utili\\w*)'
+ const negative='(?:sin|no se (?:pide|requiere|exige|necesita(?:s|n)?)|no es necesario|no hace falta|no (?:tienes?|tienen|tenemos) que|no basta|no (?:(?:lo|la|los|las) )?(?:(?:deben?|deberan|van a|vamos a) )?(?:usen|us(?:ar|aran|a|e|an)|utili\\w*|escrib\\w*|redact\\w*|elabor\\w*|analic\\w*|analiz\\w*|clasifi\\w*|compar\\w*|contrast\\w*|disen\\w*|anad\\w*|agreg\\w*|invent\\w*|inclu\\w*|revis\\w*|entreg\\w*|prepar\\w*|publi\\w*|pond\\w*|pong\\w*|expon\\w*|memor\\w*|tomen|hagan|realic\\w*|necesita(?:s|n)?))'
+ return normalizedTask(text.replace(new RegExp(`\\b${negative}\\b.*?(?=[.;\\n]|\\s+y\\s+${action}\\b|$)`,'g'),' '))
+}
 
 /** Explicit linguistic requirements, independent of the title and delivered document's name. */
 export function requestedLanguageFeatures(features: LanguageFeature[], description: string) {
@@ -57,21 +63,25 @@ export function languageFeatureCriterion(feature: LanguageFeature, scope: string
   return {templateId:`${scope}-feature-${feature.id}`,title:target.charAt(0).toUpperCase()+target.slice(1),observable:progressionLevels[0],weight:3,progressionLevels}
 }
 
-export function explicitWritingProcess(description: string, scope: string, genre: string): ContextualTopicCriterion[] {
+export function explicitWritingProcess(description: string, scope: string, genre: string, revisionRequested=false): ContextualTopicCriterion[] {
   const task = affirmativeLanguageTask(description)
   const rows: ContextualTopicCriterion[] = []
-  if (/\bborradores?\b|\brevis(?:ar|aran|en|ion)\b|\bcorreg\w*/.test(task)) rows.push({
+  const revisedVersion=/\bversion final\b/.test(task)?'final':'revisada'
+  const revision = revisionRequested || /\brevis(?:a|an|ar|aran|aremos|en|ion|ad[oa]s?)\b|\bcorreg\w*|\bcorrij\w*/.test(task)
+  // Revisar un producto final no solicita conservar ni entregar evidencias del proceso.
+  const processEvidence = /\bborrador\w*\b|\bversiones\b|\bcambios\b|\bcorrecciones\b/.test(task)
+  if (revision && processEvidence) rows.push({
     templateId:`${scope}-process-revision`,title:'Revisión del borrador',weight:2,
-    observable:`Muestra cambios entre el borrador y la versión revisada de ${genre} que resuelven problemas de contenido, organización o escritura encontrados.`,
+    observable:`Contrasta el borrador y la versión ${revisedVersion} de ${genre}: muestra los cambios necesarios para corregir los problemas encontrados y conserva las partes que ya son correctas.`,
     progressionLevels:[
-      `Los cambios del borrador de ${genre} resuelven los problemas identificados y conservan el sentido que se desea comunicar.`,
+      `La revisión de ${genre} resuelve los problemas identificados y conserva el sentido y las partes correctas; si no había errores, mantener el texto es válido.`,
       'Los cambios resuelven los problemas principales; queda una relación entre ideas sin corregir.',
       'Presenta cambios de forma, pero conserva problemas de contenido u organización identificados en el borrador.',
       'Los cambios introducen contradicciones o eliminan información necesaria para comprender el texto.',
       'No aporta evidencia de los cambios solicitados entre el borrador y la versión revisada.',
     ],
   })
-  if (/\bpublic(?:ar|aran|acion|an|a)\b|\bdifund\w*/.test(task)) rows.push({
+  if (/\b(?:public(?:ar|aran|aremos|acion|an|a)|publiqu(?:e|en|emos))\b|\bdifund\w*/.test(task)) rows.push({
     templateId:`${scope}-process-publication`,title:'Publicación para el destinatario',weight:2,
     observable:`Dispone la versión final de ${genre} en el medio solicitado, con texto legible y una organización accesible al destinatario.`,
     progressionLevels:[

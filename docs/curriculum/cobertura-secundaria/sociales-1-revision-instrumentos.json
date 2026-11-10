@@ -1,0 +1,1493 @@
+{
+  "catalog": "evaluation-2026.98",
+  "grade": 1,
+  "method": "CONTENT_REVIEW_NOT_BROWSER",
+  "reviewedAspects": [
+    "Exactitud disciplinar y fidelidad a la consigna",
+    "Ausencia de requisitos y temas vecinos no pedidos",
+    "Misma evidencia en la progresión de niveles",
+    "Separación de componentes en cotejo y decisiones parciales en ponderada"
+  ],
+  "limits": [
+    "292 ejemplos leídos en cuatro formatos para73 consignas. No equivale a cubrir cualquier variante de producto ni todas las fases de investigación de campo.",
+    "La cobertura procedimental de la malla continúa parcial.",
+    "Los checks de puntos/paridad complementan la lectura; no la sustituyen."
+  ],
+  "items": [
+    {
+      "caseId": "geography",
+      "instrumentType": "rubrica",
+      "sha256": "b647860a3f998b2b35588515a2a883dad8530c960e52103e90599991699a100c"
+    },
+    {
+      "caseId": "earth",
+      "instrumentType": "rubrica",
+      "sha256": "2d84a5498f6107ea529e9d2fce2be76032f71777657138f6cb530ec44496f00c"
+    },
+    {
+      "caseId": "cartography",
+      "instrumentType": "rubrica",
+      "sha256": "5dc00fc502dfcb8ec742c772250d937f3bd3f82c3dbe7156b3b6a3f27c536c58"
+    },
+    {
+      "caseId": "orientation",
+      "instrumentType": "rubrica",
+      "sha256": "8d42537aed0e68091c7f6eb3cdfc0c8029bb84f930c4112cd821d7288a16ae9c"
+    },
+    {
+      "caseId": "scale",
+      "instrumentType": "rubrica",
+      "sha256": "a01ab419bc905e5ead2599d7b62fef3c9a5ebaa0ca7f0c4b83fbaa48eac28ac4"
+    },
+    {
+      "caseId": "gps",
+      "instrumentType": "rubrica",
+      "sha256": "44745747dbbfc6a5500af5c6d8a9ed62c9e82897a5aea76ef896b6cd76e54f01"
+    },
+    {
+      "caseId": "colonial-expansion",
+      "instrumentType": "rubrica",
+      "sha256": "82c58ff21d06b9d07f73645134af7c070da5c6e5d66952e637b4e46a00051847"
+    },
+    {
+      "caseId": "colonial-domination",
+      "instrumentType": "rubrica",
+      "sha256": "6e6f018929cd06c952401e855529d5da4a952cc3134cf16ddfbc7449590bd1e0"
+    },
+    {
+      "caseId": "triangular-trade",
+      "instrumentType": "rubrica",
+      "sha256": "890624df201db2841291ce53e727656524bc80ef0ebabfe296c27ebf1e6c5cf5"
+    },
+    {
+      "caseId": "colonial-caribbean",
+      "instrumentType": "rubrica",
+      "sha256": "383fedf72ab77f3f8b88d97472452c2586bb68fcf541fa2f3589689fd9024f59"
+    },
+    {
+      "caseId": "santo-domingo-colony",
+      "instrumentType": "rubrica",
+      "sha256": "4ca9ad9a40bc1eae331edbd23866dd7d8e0c01dbbb8644cfc7ca0f8a420eced4"
+    },
+    {
+      "caseId": "island-division",
+      "instrumentType": "rubrica",
+      "sha256": "b011a70c386133ae319fa3b635ad4cf8c354a870431cd7181c39b058f0396392"
+    },
+    {
+      "caseId": "french-revolution",
+      "instrumentType": "rubrica",
+      "sha256": "ce51afa2388837113f35b5e4f3174b146933b65f7301857e6021c1fe85b865ac"
+    },
+    {
+      "caseId": "bourgeois-revolutions",
+      "instrumentType": "rubrica",
+      "sha256": "92fa51224c660b3578b85dfc82db8ccd9128f6d4aab69fba3005545f74bdd32b"
+    },
+    {
+      "caseId": "feudal-states",
+      "instrumentType": "rubrica",
+      "sha256": "1b7601c933a221ddb5518bf5c57318bb9fd06cc449feea50f0aafe316534a338"
+    },
+    {
+      "caseId": "political-currents",
+      "instrumentType": "rubrica",
+      "sha256": "666f70fae4371f5b1687a398131722525df7bda67607cd742ffe11000060ad8d"
+    },
+    {
+      "caseId": "industrialization",
+      "instrumentType": "rubrica",
+      "sha256": "7601c72aa1f19f5b3a743404958d8b17ef2ac322d09cb120a077c44287af14a2"
+    },
+    {
+      "caseId": "labor-movement",
+      "instrumentType": "rubrica",
+      "sha256": "80028745a13844b9543ab30078408b99afc0e00b3e1bd2481d17c69cff35bba8"
+    },
+    {
+      "caseId": "women-rights",
+      "instrumentType": "rubrica",
+      "sha256": "430073e6371092185d729834f7eeda5258d8e8d03be139e6504dd5f760daae3b"
+    },
+    {
+      "caseId": "independence",
+      "instrumentType": "rubrica",
+      "sha256": "e5558ea4d4a332c8056616b3787c4958f235c437532d78aba3760cfca71548d8"
+    },
+    {
+      "caseId": "nationalism",
+      "instrumentType": "rubrica",
+      "sha256": "dcf2adb64efdc343b9c5d899a50edacdbf497fa1c309d455d6b72bc0d71f57ba"
+    },
+    {
+      "caseId": "culture",
+      "instrumentType": "rubrica",
+      "sha256": "b555f3e2edd179c7babfe6db87c70455c71b5acf52c61d698ee91958376de3a3"
+    },
+    {
+      "caseId": "human-rights",
+      "instrumentType": "rubrica",
+      "sha256": "747dab6fd65d0cea1d1ad3ac1d1bbbbf10721bbcaf91bc72418fe36caf7edda8"
+    },
+    {
+      "caseId": "constitution",
+      "instrumentType": "rubrica",
+      "sha256": "76c78b785c0ca897ce4a610f9d55ab0292dc00ef6ab49dcd5be74f0e0131cd41"
+    },
+    {
+      "caseId": "peace",
+      "instrumentType": "rubrica",
+      "sha256": "cdcfc987ecf67cbb51e8d071f392b34cf62be49aef194388be94cf312725c09d"
+    },
+    {
+      "caseId": "national-symbols",
+      "instrumentType": "rubrica",
+      "sha256": "daf0e754012127d70fe885f30b411a3e1b98fb11ed0f707f5523dd22065f836e"
+    },
+    {
+      "caseId": "road-safety",
+      "instrumentType": "rubrica",
+      "sha256": "1e711a63971c3812ba1d2df3616220e08641037bf46c96f3f978658259ad7f15"
+    },
+    {
+      "caseId": "taxes",
+      "instrumentType": "rubrica",
+      "sha256": "6efbd702e2d1e9300160040dbba6d22bc9011471fef6710e7adc3a6cea630819"
+    },
+    {
+      "caseId": "environment",
+      "instrumentType": "rubrica",
+      "sha256": "214eee7dcc29a9e5c713a229007747471e287af2a6c1b3ee65061c3ee42ba9bc"
+    },
+    {
+      "caseId": "personal-safety",
+      "instrumentType": "rubrica",
+      "sha256": "fefeec000ebff7ea80ba65e1468ef299a7af85b6b763a9c2b132a1eae03b7c08"
+    },
+    {
+      "caseId": "digital-safety",
+      "instrumentType": "rubrica",
+      "sha256": "8556f98f736cec7d3865be299fc007d64cd0959cb5eff38a70c169a590be430b"
+    },
+    {
+      "caseId": "causal",
+      "instrumentType": "rubrica",
+      "sha256": "a739b7b3a2308b15020837c4c13fea8713c3e6cbf344f47ec2a9312898dcf463"
+    },
+    {
+      "caseId": "causal",
+      "instrumentType": "lista-cotejo",
+      "sha256": "9b4fee7e98e6b5b86fd5b0955db98ee22b2bfd7211475ef4c86bd8fd40ec2720"
+    },
+    {
+      "caseId": "causal",
+      "instrumentType": "escala",
+      "sha256": "dfcb6d1c6f8a1b0673dd9b277bf50886acf1cf720f16cc75dfc759e06a639ab4"
+    },
+    {
+      "caseId": "causal",
+      "instrumentType": "lista-ponderada",
+      "sha256": "f0f2cf88d2f37fc293b1f854a2ddab1f1e191b33104c4bd243ec1c099477499f"
+    },
+    {
+      "caseId": "chronology",
+      "instrumentType": "rubrica",
+      "sha256": "e74cd86b8264bd6de2bc462e726df3d28e983870a7f5f7a53d725db4d2ad27f5"
+    },
+    {
+      "caseId": "chronology",
+      "instrumentType": "lista-cotejo",
+      "sha256": "73e46d3585c1ad840a395cd57d116471ef9c663bfdde0473be25bb1b31c8ff8c"
+    },
+    {
+      "caseId": "chronology",
+      "instrumentType": "escala",
+      "sha256": "1b237f783a5b3f45531358119df42a7cdd4b3e0141923cc18eb6f927dc8858de"
+    },
+    {
+      "caseId": "chronology",
+      "instrumentType": "lista-ponderada",
+      "sha256": "f97b34b845e263623e88f21c3196108628711701fa877d7ce1422e13e6e7f0cc"
+    },
+    {
+      "caseId": "spatial",
+      "instrumentType": "rubrica",
+      "sha256": "45e79310bb10f0bc45af18bf33c6ecace3b7f6dbe7cfc396bd45d21d17d9009a"
+    },
+    {
+      "caseId": "spatial",
+      "instrumentType": "lista-cotejo",
+      "sha256": "2b599d31dc539042bfbc0a2de450fa3777f8e2573455bd0cea47f1fa30d6c5c6"
+    },
+    {
+      "caseId": "spatial",
+      "instrumentType": "escala",
+      "sha256": "71cca05f4257eec5b005364a170dc879595d09e5b213a5f294bea0ed4d4c8d22"
+    },
+    {
+      "caseId": "spatial",
+      "instrumentType": "lista-ponderada",
+      "sha256": "f5634341a5047ae9d61ad5fba4f808bb303e25d8cf3a6983e5f39303781703e0"
+    },
+    {
+      "caseId": "perspectives",
+      "instrumentType": "rubrica",
+      "sha256": "969ba27f2875d75a51f38d677aaf5b44a4146c43543ef124138f1bfea31adb26"
+    },
+    {
+      "caseId": "perspectives",
+      "instrumentType": "lista-cotejo",
+      "sha256": "64f322fc9dcdbd10f43dc208881f7e3a6ca3ffaff4b564b9a27771213ba74f6f"
+    },
+    {
+      "caseId": "perspectives",
+      "instrumentType": "escala",
+      "sha256": "f53c7941ac210667b21e73d83431a8ea5d6acdb173c9d6b9f6aa7a38696d39e4"
+    },
+    {
+      "caseId": "perspectives",
+      "instrumentType": "lista-ponderada",
+      "sha256": "c2e36781de8c11d5abc19bab1a5ece4a74df3a4272c0a290eff2e75498feb609"
+    },
+    {
+      "caseId": "alternative",
+      "instrumentType": "rubrica",
+      "sha256": "2711a3eb66cf504a12851f4c6758eff26e6147ace0ee1d6a6db14d9cbb3c37b4"
+    },
+    {
+      "caseId": "alternative",
+      "instrumentType": "lista-cotejo",
+      "sha256": "00e007e64fd04b0c2d1c56c443a2bb887d8eaf132091371da0bfd6e5537dee96"
+    },
+    {
+      "caseId": "alternative",
+      "instrumentType": "escala",
+      "sha256": "b87de12b301e8bfb2edc82210cd5790a5cda5f066a195f5102ef61fc9ead4e01"
+    },
+    {
+      "caseId": "alternative",
+      "instrumentType": "lista-ponderada",
+      "sha256": "3ee8c9f57da8e92212075f467e69049251d66b698bc6e62a41de648a99ff94b8"
+    },
+    {
+      "caseId": "argument",
+      "instrumentType": "rubrica",
+      "sha256": "31cb8bbbcd6aba5ecfb508fa073fbd98e359e095f355f54ff5d6a507e7a4ea23"
+    },
+    {
+      "caseId": "argument",
+      "instrumentType": "lista-cotejo",
+      "sha256": "8e528d54c7b6c074899af43b4c1b72bbc6bc3b16fbf0ac1572e92abfadcf11fa"
+    },
+    {
+      "caseId": "argument",
+      "instrumentType": "escala",
+      "sha256": "6f4a9b16671aaedc39be2c66e35e6b5c7f93b5794cd1974251ae692f78e65d5a"
+    },
+    {
+      "caseId": "argument",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ab83db1f64c6625dfb8bd4464ad579ef296171623378667e974b33d656da8c56"
+    },
+    {
+      "caseId": "questions-hypotheses",
+      "instrumentType": "rubrica",
+      "sha256": "9369e5e1f1c83e742a3110e6347d95b749cc6027c37166373e7acdf388f07ece"
+    },
+    {
+      "caseId": "questions-hypotheses",
+      "instrumentType": "lista-cotejo",
+      "sha256": "b1ae479d39ddaf68bbe18f803701fab7f13a8aa87a9d18599ebd046a7a26c6ad"
+    },
+    {
+      "caseId": "questions-hypotheses",
+      "instrumentType": "escala",
+      "sha256": "e91d3f31f64cd061be691457267a56669c756c610920285d2aab4480afc40a6d"
+    },
+    {
+      "caseId": "questions-hypotheses",
+      "instrumentType": "lista-ponderada",
+      "sha256": "29cbea02293a4d318d82d5e1b4a6120523ae67a3234123f1a303d50b27d2e1ec"
+    },
+    {
+      "caseId": "source-reliability",
+      "instrumentType": "rubrica",
+      "sha256": "42bad93a3d3fc5c7bb4886b689ae713cdf707d82573674bd496ee5fd819c79be"
+    },
+    {
+      "caseId": "source-reliability",
+      "instrumentType": "lista-cotejo",
+      "sha256": "54087934f9b37ec9c86468e569f02c654d2af7454e0e769da40dd6387b1528c9"
+    },
+    {
+      "caseId": "source-reliability",
+      "instrumentType": "escala",
+      "sha256": "c1dc2a777fd1781a24b45421e644812ee0a6443df2698693221ac43fa02f32d7"
+    },
+    {
+      "caseId": "source-reliability",
+      "instrumentType": "lista-ponderada",
+      "sha256": "4fdea75b228c7b52f662a08d4976b660d363875f151123cac4fa750f9f133d8b"
+    },
+    {
+      "caseId": "historical-news",
+      "instrumentType": "rubrica",
+      "sha256": "796c9b1951bf6b353a2977f3c66ae0a90300431e5f87c8b36e312b11afa5109a"
+    },
+    {
+      "caseId": "historical-news",
+      "instrumentType": "lista-cotejo",
+      "sha256": "14c5bb488c7e2c16d6133a43da32a66007e6b25b408fd528f0c934278113f643"
+    },
+    {
+      "caseId": "historical-news",
+      "instrumentType": "escala",
+      "sha256": "7f4a7249d0eb32a6f3ac6afbe80a73e97dc92ae8b8583cac92fc3a35faa44c51"
+    },
+    {
+      "caseId": "historical-news",
+      "instrumentType": "lista-ponderada",
+      "sha256": "63bdc30fe412dba64bdad9914d5532fa48162569e98e87b6c986fddc8b52c7e1"
+    },
+    {
+      "caseId": "hypothesis-check",
+      "instrumentType": "rubrica",
+      "sha256": "72ee2c3dfbb32e4d02e066ff82db490df2744d0cb0abaf808afb8641dc935f56"
+    },
+    {
+      "caseId": "hypothesis-check",
+      "instrumentType": "lista-cotejo",
+      "sha256": "90f449a2161439d77b6cc0d7100084c7e72b0d0216c6d5f666a0099132b97dcb"
+    },
+    {
+      "caseId": "hypothesis-check",
+      "instrumentType": "escala",
+      "sha256": "86daa543963bc354da97939d4d2e307df6f8a3ce264674c293950816baca9ad3"
+    },
+    {
+      "caseId": "hypothesis-check",
+      "instrumentType": "lista-ponderada",
+      "sha256": "b744532debe6e730ce2eb35f481f9650a7b9f1cf5b5d4cd07b0c5e7d2922aec3"
+    },
+    {
+      "caseId": "syllogism",
+      "instrumentType": "rubrica",
+      "sha256": "f37dfdbda0fd1e90bebd451b0368e8633bb8992b9d932d01ebbd1159d706945f"
+    },
+    {
+      "caseId": "syllogism",
+      "instrumentType": "lista-cotejo",
+      "sha256": "4c90fb400b539868b6885aa61a5feba5ea109134062d3ba7c46890b0aa245727"
+    },
+    {
+      "caseId": "syllogism",
+      "instrumentType": "escala",
+      "sha256": "7a2a691f4ed9912860d3c6d1ea9da4586751683f3c7a2a37d967f0e940ba66f7"
+    },
+    {
+      "caseId": "syllogism",
+      "instrumentType": "lista-ponderada",
+      "sha256": "0c118f0032930644933c4ce05d1750fdac62dc99db3aecc9f0d4258f6087b688"
+    },
+    {
+      "caseId": "scale-calculation",
+      "instrumentType": "rubrica",
+      "sha256": "7f09b774cdaf9560bbb2e2fb5c4dd89c9cb48d240447669f1e4fa7173c5facbc"
+    },
+    {
+      "caseId": "scale-calculation",
+      "instrumentType": "lista-cotejo",
+      "sha256": "94e7a0039068713c7b6f25c19bf52a70474b9d2a7acd48e287b0b768d4123435"
+    },
+    {
+      "caseId": "scale-calculation",
+      "instrumentType": "escala",
+      "sha256": "f6d5cdf1e7a6a2de3d8bf237f4ecaa676ad0ae5ed572eb6345286ba8c3775172"
+    },
+    {
+      "caseId": "scale-calculation",
+      "instrumentType": "lista-ponderada",
+      "sha256": "3b1bd5ce6044ca004ed158570efa454b38f6e7be99adf0a71249bc473e522a7a"
+    },
+    {
+      "caseId": "gps-record",
+      "instrumentType": "rubrica",
+      "sha256": "9657fa2f2207048186e57ab78ad860474bd6093f8580b032aa09034e0aa45b3d"
+    },
+    {
+      "caseId": "gps-record",
+      "instrumentType": "lista-cotejo",
+      "sha256": "be3f0976b7de12c768b103635d7df5f21c762b762d7590783fbc9864ac69b86a"
+    },
+    {
+      "caseId": "gps-record",
+      "instrumentType": "escala",
+      "sha256": "a8cfec1d0e1a162427f8ea1136b2552f8bc82d6687fdbe5bc64ecd162a567258"
+    },
+    {
+      "caseId": "gps-record",
+      "instrumentType": "lista-ponderada",
+      "sha256": "f06d6bb382c8f51fd8eb3c4d7009e09e7a5ef05d5fdaefd85738bf63e823eed3"
+    },
+    {
+      "caseId": "graphic-organizer",
+      "instrumentType": "rubrica",
+      "sha256": "b7e1fe5887046c54d2bc2b2bb6dcecc14273e0e7eeb98ebedf304c147de3e7a7"
+    },
+    {
+      "caseId": "graphic-organizer",
+      "instrumentType": "lista-cotejo",
+      "sha256": "ffa65ead7428ae320f0504ee9575ab8bd2c2b591f1ee7d1c0785056aac7a78db"
+    },
+    {
+      "caseId": "graphic-organizer",
+      "instrumentType": "escala",
+      "sha256": "653cfcd5e550228accbdd4c5e3c2c1a3120e42efce0a4ecfc7b6632c26311876"
+    },
+    {
+      "caseId": "graphic-organizer",
+      "instrumentType": "lista-ponderada",
+      "sha256": "eb6eb24724b3c1760af8168ab21e180c6246663cb3277845f0cce1ba7c586fd8"
+    },
+    {
+      "caseId": "socratic-dialogue",
+      "instrumentType": "rubrica",
+      "sha256": "980948f8b8155dae8361166e121a81ed8bc58c83ded350ee18e6b3c112f68b5f"
+    },
+    {
+      "caseId": "socratic-dialogue",
+      "instrumentType": "lista-cotejo",
+      "sha256": "12a6d0fd24066a6bd5c581f25a4afa9bc61a023f3d828fe9c448e186d640bc85"
+    },
+    {
+      "caseId": "socratic-dialogue",
+      "instrumentType": "escala",
+      "sha256": "64922e87aeee88d63644452869d1a5c1d6f66de0ba6e5b4b6c306697d71728d9"
+    },
+    {
+      "caseId": "socratic-dialogue",
+      "instrumentType": "lista-ponderada",
+      "sha256": "f29d07ca415e554ebc8b36d771f77b17a757566641c3f1b7be06c278df8de265"
+    },
+    {
+      "caseId": "historical-research",
+      "instrumentType": "rubrica",
+      "sha256": "d819e5f5eab09a65d530752b8700c6211648610cd96b035f9dc64f7417a41429"
+    },
+    {
+      "caseId": "historical-research",
+      "instrumentType": "lista-cotejo",
+      "sha256": "64ca011ed6d351df3d2bff4fceb95544ba9271b6951fbc0da952530a66e6badd"
+    },
+    {
+      "caseId": "historical-research",
+      "instrumentType": "escala",
+      "sha256": "d4870bbd008bd8094c6d52082096469bf44cb918aa2b68ff6396678d2caf5e01"
+    },
+    {
+      "caseId": "historical-research",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ef3bd097247cc4e231c3d5700e13af615146929f2b15b658c568449a5976c28b"
+    },
+    {
+      "caseId": "observed-frequency",
+      "instrumentType": "rubrica",
+      "sha256": "05e7e9190267bf90b5e134379f0e0f6f35128a20d65523b2f94bd8e2e6643e28"
+    },
+    {
+      "caseId": "observed-frequency",
+      "instrumentType": "lista-cotejo",
+      "sha256": "db965008ec8cf8944693889f7e0572a88b604f3e01b1c0d6b83b633f913acdd1"
+    },
+    {
+      "caseId": "observed-frequency",
+      "instrumentType": "escala",
+      "sha256": "99a8fab59e763e7ec4d4c6b76f7c5a9094fc1f1c265c197eb5c6edce1b73d524"
+    },
+    {
+      "caseId": "observed-frequency",
+      "instrumentType": "lista-ponderada",
+      "sha256": "3eab747c216a31ed969c63a74e3524ed50d9e302fd441bdc4e782db2d25d1258"
+    },
+    {
+      "caseId": "geography",
+      "instrumentType": "lista-cotejo",
+      "sha256": "9870babb470ac6d6b9f304ea6fcaba50a5850bea7d58ac427bea2148edcc3e73"
+    },
+    {
+      "caseId": "geography",
+      "instrumentType": "escala",
+      "sha256": "51e3ae2f000a2d0db8f646275e4a9ceb514c7042387aeae94055686865358b2c"
+    },
+    {
+      "caseId": "geography",
+      "instrumentType": "lista-ponderada",
+      "sha256": "a493a95c29cfad44dcca53fd865a796cac68c940b82c9759a4b8e677643a76df"
+    },
+    {
+      "caseId": "earth",
+      "instrumentType": "lista-cotejo",
+      "sha256": "90e9c2a869deca481127414b5006f81cf7c08a2a3dafd1121323d20334cd6c2f"
+    },
+    {
+      "caseId": "earth",
+      "instrumentType": "escala",
+      "sha256": "737bccb4d260df0514dea6c33e3562848cbd95b29ab8b274f751eeae8d5ee827"
+    },
+    {
+      "caseId": "earth",
+      "instrumentType": "lista-ponderada",
+      "sha256": "9e59cf071fc2a2d340372e68d14be1471d41042690cf119f7d59412aaf53a1d5"
+    },
+    {
+      "caseId": "cartography",
+      "instrumentType": "lista-cotejo",
+      "sha256": "e4c032f5104acff9a94ec5479a9ab813af610b69b32a842dc07be2f867cac0b9"
+    },
+    {
+      "caseId": "cartography",
+      "instrumentType": "escala",
+      "sha256": "16928e1d3d3a6a9def3788e157d9825ade710c7a7121752559f943bf54e5a5f0"
+    },
+    {
+      "caseId": "cartography",
+      "instrumentType": "lista-ponderada",
+      "sha256": "d59786c8746fd0d8ccef35cb6c47663b86a990c98fd1b0bf663bff00c2ef9521"
+    },
+    {
+      "caseId": "orientation",
+      "instrumentType": "lista-cotejo",
+      "sha256": "fa02a907d97c87cc8e2726a97a20ee809f24becbe24bd8f68efbcc60afb9bdbb"
+    },
+    {
+      "caseId": "orientation",
+      "instrumentType": "escala",
+      "sha256": "725d66ab6f9043e4006cd7133ac45273313872c9a21c0e5ab8c24ee59c9d4fb6"
+    },
+    {
+      "caseId": "orientation",
+      "instrumentType": "lista-ponderada",
+      "sha256": "f6bb881657ccd8cd06fafe6696137ec500d1f89963c008dc179138360bf01242"
+    },
+    {
+      "caseId": "scale",
+      "instrumentType": "lista-cotejo",
+      "sha256": "b0df761c22b8c5c7334568d59b85ee4149e25a72d96acf6afd26eb6ba3f456ac"
+    },
+    {
+      "caseId": "scale",
+      "instrumentType": "escala",
+      "sha256": "def250105097f046626de93ad32e358674b132949ad4e24386f33d68ea7b50b0"
+    },
+    {
+      "caseId": "scale",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ee8d8dc55b0d89adab53d0c05c36099897f33833669377735c7882603433064b"
+    },
+    {
+      "caseId": "gps",
+      "instrumentType": "lista-cotejo",
+      "sha256": "7652d84254df516b0a3e9eee8c286a1357fa12a9742d8bbc3232e7fd1db3b296"
+    },
+    {
+      "caseId": "gps",
+      "instrumentType": "escala",
+      "sha256": "2c30ceee46b80bd07186097f6f2838cc381e7e2a644ba0d846bd60840bb32fa9"
+    },
+    {
+      "caseId": "gps",
+      "instrumentType": "lista-ponderada",
+      "sha256": "28ba0b25ad1336c92feca9447b83bd20c52feedb98923276bbf640be871e9059"
+    },
+    {
+      "caseId": "colonial-expansion",
+      "instrumentType": "lista-cotejo",
+      "sha256": "a6cdf7c74ec0867269b76551c8fcf3551047a0f389e891dced42c406921e5e31"
+    },
+    {
+      "caseId": "colonial-expansion",
+      "instrumentType": "escala",
+      "sha256": "13f878ec31a6529acef9fbb86157630046993349c2c90ced8282a23c3abf8c15"
+    },
+    {
+      "caseId": "colonial-expansion",
+      "instrumentType": "lista-ponderada",
+      "sha256": "054b7d7d2ba15e48322e36bb8d774906bab07935ead99a00d78ea77d9e67a881"
+    },
+    {
+      "caseId": "colonial-domination",
+      "instrumentType": "lista-cotejo",
+      "sha256": "8ef6ebc7ec103484624bdd35279f2170442a14b965e1163a73aa0ed74c8f95fe"
+    },
+    {
+      "caseId": "colonial-domination",
+      "instrumentType": "escala",
+      "sha256": "e4427cb8234e9d35109be512cd27123686113d82e3fddf0a6d1d9db841f9211c"
+    },
+    {
+      "caseId": "colonial-domination",
+      "instrumentType": "lista-ponderada",
+      "sha256": "97c7c6c14f4c02af62887692e857448192433e47898895428c6ec93cecbd8cbf"
+    },
+    {
+      "caseId": "triangular-trade",
+      "instrumentType": "lista-cotejo",
+      "sha256": "110d053f6f2c72a0121375b4f779d2440282a302f6620faded98a30f342e4330"
+    },
+    {
+      "caseId": "triangular-trade",
+      "instrumentType": "escala",
+      "sha256": "ea32d65a2d4b8c418362ec77f2e7a49d193bb8bc525b7a53b1608155d584bfe8"
+    },
+    {
+      "caseId": "triangular-trade",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ff72b34b2226a858991423c46202f4ba8f70e18638faaf5b960fe083766a4282"
+    },
+    {
+      "caseId": "colonial-caribbean",
+      "instrumentType": "lista-cotejo",
+      "sha256": "8f5819dc90907b395a477dc0ed8589717d56783a9a41019338316e0ea91685c5"
+    },
+    {
+      "caseId": "colonial-caribbean",
+      "instrumentType": "escala",
+      "sha256": "4eee7de7bc6c252aaab4b3600ff9256678affac6b423784fcd9283f44db205dc"
+    },
+    {
+      "caseId": "colonial-caribbean",
+      "instrumentType": "lista-ponderada",
+      "sha256": "c5a4b9cbb3bab582739d5e101a5c3cf5dafc9ffdf89efb1ebbf7553c362a9ddc"
+    },
+    {
+      "caseId": "santo-domingo-colony",
+      "instrumentType": "lista-cotejo",
+      "sha256": "09a4bec2d0240eabe5a8a55b63cfc7c7e74f10c35c98985cff3a12ae05359479"
+    },
+    {
+      "caseId": "santo-domingo-colony",
+      "instrumentType": "escala",
+      "sha256": "af5ff703544542c99ebb9373a0267becba2b421ab22f6886da92c23ca8afdb01"
+    },
+    {
+      "caseId": "santo-domingo-colony",
+      "instrumentType": "lista-ponderada",
+      "sha256": "46670d5774ae14aca871d70303e7613f805c57c1a91e16763c3ca8258fb8c576"
+    },
+    {
+      "caseId": "island-division",
+      "instrumentType": "lista-cotejo",
+      "sha256": "1f7f2a1c0965c811fd1b7099ed66fdd486a8e417ec32e47593232efe2a9a3f1d"
+    },
+    {
+      "caseId": "island-division",
+      "instrumentType": "escala",
+      "sha256": "beea23daf933b352b7c7634fef3110a3ddd627173b8d8c9d3d663ca08b8dd743"
+    },
+    {
+      "caseId": "island-division",
+      "instrumentType": "lista-ponderada",
+      "sha256": "016e3cd338423564f60d9d2626b0424dad834689b0a83315b0aadd4adf3fbe58"
+    },
+    {
+      "caseId": "french-revolution",
+      "instrumentType": "lista-cotejo",
+      "sha256": "14f3487ba0f487c9190d3bf741c30f85d610f7ee15f14f1bb504a1b22d5569ef"
+    },
+    {
+      "caseId": "french-revolution",
+      "instrumentType": "escala",
+      "sha256": "41c0b5dd74bc37536dccc4c8ed197bb3ee10cff0603f1bd34a14e3e3c6838b65"
+    },
+    {
+      "caseId": "french-revolution",
+      "instrumentType": "lista-ponderada",
+      "sha256": "a9b3051dfc0925f0082d7c082d0b556437a10a69834e3a325b500a05a1d6891f"
+    },
+    {
+      "caseId": "bourgeois-revolutions",
+      "instrumentType": "lista-cotejo",
+      "sha256": "fa52deb1c9673e792bed0366e83f4a76106054330c38c0e50af31171752c30fb"
+    },
+    {
+      "caseId": "bourgeois-revolutions",
+      "instrumentType": "escala",
+      "sha256": "3434bf5cb4ac832e6b315bba334fd51d69781cedd5ce2e66a942ee8c49b2148a"
+    },
+    {
+      "caseId": "bourgeois-revolutions",
+      "instrumentType": "lista-ponderada",
+      "sha256": "18eebf8e97c27aa9d63c5f41bd0c297ddd4246bdce6e79beb9733663ca20d258"
+    },
+    {
+      "caseId": "feudal-states",
+      "instrumentType": "lista-cotejo",
+      "sha256": "729f20fb4e98276cda241dcc7bffc0bae756e4f26c4dee283b08d752c63708f9"
+    },
+    {
+      "caseId": "feudal-states",
+      "instrumentType": "escala",
+      "sha256": "d5cf41dec95649f7a6d351f44e5a2abdf57e3b0d40fb8458e305912b6b958394"
+    },
+    {
+      "caseId": "feudal-states",
+      "instrumentType": "lista-ponderada",
+      "sha256": "76cfdd9a4ca75eaef4d296626ae9e59d1ae8d30fc569bc323475f890301df106"
+    },
+    {
+      "caseId": "political-currents",
+      "instrumentType": "lista-cotejo",
+      "sha256": "ebbcd06a04ac4eabcc3b5d8c36225ed1c8f64237fd73db438bd56f91bb24d641"
+    },
+    {
+      "caseId": "political-currents",
+      "instrumentType": "escala",
+      "sha256": "612f09aa9a6208ce88b3c2d52d7e32cadebc92ccac748c9f0814ce8be4aad520"
+    },
+    {
+      "caseId": "political-currents",
+      "instrumentType": "lista-ponderada",
+      "sha256": "c2d5b4852535c632f96f13e63f66447baae7ccd24426b3960604dbf1612149e5"
+    },
+    {
+      "caseId": "industrialization",
+      "instrumentType": "lista-cotejo",
+      "sha256": "c292c0cf88c1e6ef52725baa7cd53de14354f559e25dab767021d63c815389f3"
+    },
+    {
+      "caseId": "industrialization",
+      "instrumentType": "escala",
+      "sha256": "1e830dd0f69855ee5f7d012324e7a2bbd9caab423b6edf0f319db294c92f41c6"
+    },
+    {
+      "caseId": "industrialization",
+      "instrumentType": "lista-ponderada",
+      "sha256": "653e1d74651d0f121e9a125a9a2d5cf8ed5a159b563cae01bafb2855c3df2f57"
+    },
+    {
+      "caseId": "labor-movement",
+      "instrumentType": "lista-cotejo",
+      "sha256": "d517cfdd045bf23f54035942f6abdb061aa992b8224765448e3b387aee786af3"
+    },
+    {
+      "caseId": "labor-movement",
+      "instrumentType": "escala",
+      "sha256": "cf8a6460b4dabbcb804cbe137f4dfee00874247c6e92f9cb33e3d245b60fb148"
+    },
+    {
+      "caseId": "labor-movement",
+      "instrumentType": "lista-ponderada",
+      "sha256": "778c503526e2c7be24e0aa6ad85b1c01df922734da245e95473faaf7d150c999"
+    },
+    {
+      "caseId": "women-rights",
+      "instrumentType": "lista-cotejo",
+      "sha256": "5bcfd9118b1e98b2a54eb6396d78d31e5c37ea3e9cde35e67be3786d3b4ee57d"
+    },
+    {
+      "caseId": "women-rights",
+      "instrumentType": "escala",
+      "sha256": "3c1c871887e43ba732ba85ca2f8c9ffee29b2efc55d07f91d5a02a7e22a0e3cc"
+    },
+    {
+      "caseId": "women-rights",
+      "instrumentType": "lista-ponderada",
+      "sha256": "815d581dec5eadb7de65873e3263eb09fc7cb6b5c0c4f2b3a7f7e4a6c38d72cd"
+    },
+    {
+      "caseId": "independence",
+      "instrumentType": "lista-cotejo",
+      "sha256": "3c8437d7a00964138c1a6820580c74ff9f6da6e77924fba7792b53a125cf7eb9"
+    },
+    {
+      "caseId": "independence",
+      "instrumentType": "escala",
+      "sha256": "db5696e26bb7dfd0e04c026ba2928d073c473e15b6f5fbf4a40382b07ec03939"
+    },
+    {
+      "caseId": "independence",
+      "instrumentType": "lista-ponderada",
+      "sha256": "cf536bd08a2e83d65658cd7fc53df20f711b36cb63ccd19de3570796c6dbd0a0"
+    },
+    {
+      "caseId": "nationalism",
+      "instrumentType": "lista-cotejo",
+      "sha256": "8b28764c7bfbd28ffcfcac4d417371d9d1b76df624791dbfcac099fdf0b90aca"
+    },
+    {
+      "caseId": "nationalism",
+      "instrumentType": "escala",
+      "sha256": "3c61c999fdcd93181d2c587b642d32c32bd56365f186746db4f458f873b4b01c"
+    },
+    {
+      "caseId": "nationalism",
+      "instrumentType": "lista-ponderada",
+      "sha256": "d65df1ec5488e5d84504af4e53014b8fe418c0e646c33bca103c400ecb32480b"
+    },
+    {
+      "caseId": "culture",
+      "instrumentType": "lista-cotejo",
+      "sha256": "a54ef1c33d833ba3ed1aca74926032f1e480eb831d14e7173dab11cf3cfa4adf"
+    },
+    {
+      "caseId": "culture",
+      "instrumentType": "escala",
+      "sha256": "cf762722d52ef83766154c702d9dce41267beaaaa92ca72854eade16680d89dc"
+    },
+    {
+      "caseId": "culture",
+      "instrumentType": "lista-ponderada",
+      "sha256": "1bce942a88129a17ffebea727126950aca7dab554c2920ad6d5be3eb01c19bd6"
+    },
+    {
+      "caseId": "human-rights",
+      "instrumentType": "lista-cotejo",
+      "sha256": "5d7f88bb2fe75261f6a43f5a1371f826a0b3a2f50024819e470d8f334279a36c"
+    },
+    {
+      "caseId": "human-rights",
+      "instrumentType": "escala",
+      "sha256": "cbdef837cda718a98adcd71003148d65ace8ae019521fc43679e5f4a520303a4"
+    },
+    {
+      "caseId": "human-rights",
+      "instrumentType": "lista-ponderada",
+      "sha256": "dc99236e6d51301b75328101de7b88e633b55f029cf7ebf6b82ea581ec19c8dd"
+    },
+    {
+      "caseId": "constitution",
+      "instrumentType": "lista-cotejo",
+      "sha256": "fafd2ea148c70a860452a5c0a640c1488186e4d162d361f667ab16e094d75295"
+    },
+    {
+      "caseId": "constitution",
+      "instrumentType": "escala",
+      "sha256": "237fe072fb7ae830646bef0c5cb62933f599a73cda6fabe843030d3ecb653af8"
+    },
+    {
+      "caseId": "constitution",
+      "instrumentType": "lista-ponderada",
+      "sha256": "843addb2f0350c7feab1e2cd049cb6872c25f079f35c2b0ed662973aad54c9a4"
+    },
+    {
+      "caseId": "peace",
+      "instrumentType": "lista-cotejo",
+      "sha256": "185346d0cb419c8c4bcd40c6a30a4297e702783353f4a0b737153f9db1b5c232"
+    },
+    {
+      "caseId": "peace",
+      "instrumentType": "escala",
+      "sha256": "9917bdc5748b08624ffe2ea114820929dba8fadcb6295a61460bfd2cb64e4ccd"
+    },
+    {
+      "caseId": "peace",
+      "instrumentType": "lista-ponderada",
+      "sha256": "79292fb951823043a7331987172949dacfc37248fba338796344e32699c69096"
+    },
+    {
+      "caseId": "national-symbols",
+      "instrumentType": "lista-cotejo",
+      "sha256": "d1df260782a0f41f6fc30636ca584f4d1589b27e909a6b35d146d0f5c32546dd"
+    },
+    {
+      "caseId": "national-symbols",
+      "instrumentType": "escala",
+      "sha256": "be0943fc493398aecb0caa37cb2e5f2e6a97414b3096a66d633e0b8766be3de3"
+    },
+    {
+      "caseId": "national-symbols",
+      "instrumentType": "lista-ponderada",
+      "sha256": "2edb12f03aa7243f0880c896d129d0a9b316ee10423d093acc3e421dd49e33c6"
+    },
+    {
+      "caseId": "road-safety",
+      "instrumentType": "lista-cotejo",
+      "sha256": "4cc959896aa75842308ce9ce5a3ddbbeb1ca7f90ddae5fff57bb25027d79d9cd"
+    },
+    {
+      "caseId": "road-safety",
+      "instrumentType": "escala",
+      "sha256": "b11f55332df648edfbc6d0cd8933b13caf8aaa9798ea40491a429a2b5e469f65"
+    },
+    {
+      "caseId": "road-safety",
+      "instrumentType": "lista-ponderada",
+      "sha256": "8927b73f4d564f2fb7ac552286bd5390a359320f10f375051babbac4c3cd59a1"
+    },
+    {
+      "caseId": "taxes",
+      "instrumentType": "lista-cotejo",
+      "sha256": "bce2f272448a69f2b5bc26377a9f677e87f4db914861dee4162c35e631d80f9c"
+    },
+    {
+      "caseId": "taxes",
+      "instrumentType": "escala",
+      "sha256": "227cd21f04a77f4882ee7cefe5eb18a8d420b84b82b03ba2020d7b1f7c98eb18"
+    },
+    {
+      "caseId": "taxes",
+      "instrumentType": "lista-ponderada",
+      "sha256": "5267fd07d959601f1fb81e6ee3da39f56b55ac6a4690bb80c204fd127f0562ee"
+    },
+    {
+      "caseId": "environment",
+      "instrumentType": "lista-cotejo",
+      "sha256": "325857622f5177d7712de96b9ad0c2463e966784c041776f09e47a661da77693"
+    },
+    {
+      "caseId": "environment",
+      "instrumentType": "escala",
+      "sha256": "07f79c64299ebb177863893d927a1d73135445eb0cb7531dbca260ff646d1291"
+    },
+    {
+      "caseId": "environment",
+      "instrumentType": "lista-ponderada",
+      "sha256": "5a25d2fbe5796cb08e9e5efafb9c822c19db273dee8fe07a60f00d545c4a1b0d"
+    },
+    {
+      "caseId": "personal-safety",
+      "instrumentType": "lista-cotejo",
+      "sha256": "a154a7553abd09d825a2b165dd52b75818da8bbb2e474d61207c4891b7554715"
+    },
+    {
+      "caseId": "personal-safety",
+      "instrumentType": "escala",
+      "sha256": "3b2bd695169f4c031d8c1002853210de167da6528f136087b0e204f01558bd66"
+    },
+    {
+      "caseId": "personal-safety",
+      "instrumentType": "lista-ponderada",
+      "sha256": "389c2a3c11cb97646f12426156b90c1790f997a2a88dc8ca5ff38fbf84f76e95"
+    },
+    {
+      "caseId": "digital-safety",
+      "instrumentType": "lista-cotejo",
+      "sha256": "4eef09fb9f6b009aecf8cd77f23a7bd8cfc79af3f1b46e516735bcebc1c1bfa7"
+    },
+    {
+      "caseId": "digital-safety",
+      "instrumentType": "escala",
+      "sha256": "a6d31b40aa4081d92520435b6be7816705275c87d5e21a26569a0844f55a1c62"
+    },
+    {
+      "caseId": "digital-safety",
+      "instrumentType": "lista-ponderada",
+      "sha256": "7c208e09d23e3537b5a098c5480105623afbdf4a8ad647cd8b3b29e9db196a46"
+    },
+    {
+      "caseId": "dependency",
+      "instrumentType": "rubrica",
+      "sha256": "0058a7767dac54fa83be06197c43c859eddef4602d7cb1f40a50eca69f74502b"
+    },
+    {
+      "caseId": "dependency",
+      "instrumentType": "lista-cotejo",
+      "sha256": "27d94b8d01bc0ce189b8563b6fcf4aaa453e0606e51b4b0fc6facb2b37a54499"
+    },
+    {
+      "caseId": "dependency",
+      "instrumentType": "escala",
+      "sha256": "bcc5f5bcfb8ac05467a4bc15a4ede8a55f12066865b947a5d18d62246e5c4b68"
+    },
+    {
+      "caseId": "dependency",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ba7d6ceb378e6256a63af8e72cb5b3c3d21da81c15e51b0d03bfa2c6414bc6c9"
+    },
+    {
+      "caseId": "thirteen-colonies",
+      "instrumentType": "rubrica",
+      "sha256": "d2084dc1b54f38c14bbf580a2d8faac6903644c810cee53f28ebb997b87eef2c"
+    },
+    {
+      "caseId": "thirteen-colonies",
+      "instrumentType": "lista-cotejo",
+      "sha256": "e90366e6cddc07215bbc0a8c1d0501e3b33bb30bc4dd2296ac9cd2abb5162da5"
+    },
+    {
+      "caseId": "thirteen-colonies",
+      "instrumentType": "escala",
+      "sha256": "0caac4c1c10c0da3dbf878e9a0ef1e1608655da298513cb61ca6a64678fdc41d"
+    },
+    {
+      "caseId": "thirteen-colonies",
+      "instrumentType": "lista-ponderada",
+      "sha256": "491c021c2583eb86d166766a49c6f83c19663370aa4d3e3ad761b440442e2d1c"
+    },
+    {
+      "caseId": "digital-prevention",
+      "instrumentType": "rubrica",
+      "sha256": "543135e238f49e5c91a280308374466b411f58a3f860c5e5208d896acc608dd0"
+    },
+    {
+      "caseId": "digital-prevention",
+      "instrumentType": "lista-cotejo",
+      "sha256": "1a64c3d34b0288638204e7b908589ae2915608ce48a6bf04a1737b2ce40c9502"
+    },
+    {
+      "caseId": "digital-prevention",
+      "instrumentType": "escala",
+      "sha256": "1e9c3c219778430d207f7df261cfe3555ac87b31c9ac935871df9372e42fcf53"
+    },
+    {
+      "caseId": "digital-prevention",
+      "instrumentType": "lista-ponderada",
+      "sha256": "2b97bc31bde01bc0a3f6b10a6f7a3a3ee902348ac6ebbc50ea4d735538f3add8"
+    },
+    {
+      "caseId": "inquiry",
+      "instrumentType": "rubrica",
+      "sha256": "1c041730d56d96f970435caca0f724ecea873d22ee221e9f27e96eb947c361c5"
+    },
+    {
+      "caseId": "inquiry",
+      "instrumentType": "lista-cotejo",
+      "sha256": "40462e0e0f253ac57fc14bb3d9be977c6da9892ce32c2e50f3f80852aa7f02a8"
+    },
+    {
+      "caseId": "inquiry",
+      "instrumentType": "escala",
+      "sha256": "387a52525c934ed4b96cef24f2fdb8cda0182865293cc9a64fad192d175560eb"
+    },
+    {
+      "caseId": "inquiry",
+      "instrumentType": "lista-ponderada",
+      "sha256": "be4bf2c3e07c03af138378371cbc136d59a72674214f6787290e2a8f1405c88b"
+    },
+    {
+      "caseId": "brainstorm",
+      "instrumentType": "rubrica",
+      "sha256": "4bb264eb7e91ced85e34a34c51aded6fc23d1699ab683593249e2bb6265704e8"
+    },
+    {
+      "caseId": "brainstorm",
+      "instrumentType": "lista-cotejo",
+      "sha256": "7f70b20d47b0bdfbfbc8d611764a25abb77a07ee73c16b58729c7a633075f5b6"
+    },
+    {
+      "caseId": "brainstorm",
+      "instrumentType": "escala",
+      "sha256": "789d5d540614f8b635f390a25d1520f03f26f688468d325fb1414f56f0a19ed6"
+    },
+    {
+      "caseId": "brainstorm",
+      "instrumentType": "lista-ponderada",
+      "sha256": "0d40e2684ac9826d5c0246cbb47e2eb14a31fa2714a053068bbfbb78e3163557"
+    },
+    {
+      "caseId": "panel",
+      "instrumentType": "rubrica",
+      "sha256": "b1f9688249988df4644d9e32cb921a4ce7b7ef49d3ac61531a7f7474654629fa"
+    },
+    {
+      "caseId": "panel",
+      "instrumentType": "lista-cotejo",
+      "sha256": "bb6dabbcc3d5319fba09772d6a26c314d1904f868c8e289dd6f21025112ca398"
+    },
+    {
+      "caseId": "panel",
+      "instrumentType": "escala",
+      "sha256": "7c8b42d9daa18f730c044cae4d0e7d45150bb0cbde00cdd5a43b11332c4a5d66"
+    },
+    {
+      "caseId": "panel",
+      "instrumentType": "lista-ponderada",
+      "sha256": "76075ed11e3b7f8fef8320645f1840f4d06057bbc7543243978d8362779e768d"
+    },
+    {
+      "caseId": "infographic",
+      "instrumentType": "rubrica",
+      "sha256": "b6bd6cc176b61c7d149dc0fd5390f2a45aef1d08b6560f5bb1e27eac3f0c942d"
+    },
+    {
+      "caseId": "infographic",
+      "instrumentType": "lista-cotejo",
+      "sha256": "811e89b380fef3fbdb06f8bc510647a60b3a0d39b965523c5453907dbac0f197"
+    },
+    {
+      "caseId": "infographic",
+      "instrumentType": "escala",
+      "sha256": "cda91692476cb395f3bb919347ad91c2bd8bb36df2867d948109aeaed0c44758"
+    },
+    {
+      "caseId": "infographic",
+      "instrumentType": "lista-ponderada",
+      "sha256": "d85caff1574968c138c8f9f8c48a9083665457afc108392c77eccb349148aa9c"
+    },
+    {
+      "caseId": "historical-role",
+      "instrumentType": "rubrica",
+      "sha256": "b14d4537801f603c5d3edfe3de550bbbb75c53d546be1e8166ca26cddf45ecb3"
+    },
+    {
+      "caseId": "historical-role",
+      "instrumentType": "lista-cotejo",
+      "sha256": "306b5b10ce9d61f6abf38cc1c4488059bdc7fd01261a760a59ba52ea113d1750"
+    },
+    {
+      "caseId": "historical-role",
+      "instrumentType": "escala",
+      "sha256": "164f4a0d3a8b3e77c075ba9d8cac7f152fb0a8ed36cf08a0a7761d91af6eab1c"
+    },
+    {
+      "caseId": "historical-role",
+      "instrumentType": "lista-ponderada",
+      "sha256": "5b6b3dd0f9fc2cb06a3258c26dcb3901b85b6c18ff82170567566a6a25a29bda"
+    },
+    {
+      "caseId": "historical-comic",
+      "instrumentType": "rubrica",
+      "sha256": "6d97bf2365523651e11c72ac60da3bded0eca6967cccb75334c61ba85f4ba7b6"
+    },
+    {
+      "caseId": "historical-comic",
+      "instrumentType": "lista-cotejo",
+      "sha256": "7df52d007d0e1dfc133299ed554c2cb7223319a91ead96accaf3765acf9eb300"
+    },
+    {
+      "caseId": "historical-comic",
+      "instrumentType": "escala",
+      "sha256": "221e8e23d520dada8e19eb110d14f55d17ca43b427d5b743b5265eb28beb0388"
+    },
+    {
+      "caseId": "historical-comic",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ffbc9e771147d440e8e5319d7a399774cf111b0f8b611308e8433f90c37c9844"
+    },
+    {
+      "caseId": "brochure",
+      "instrumentType": "rubrica",
+      "sha256": "6819517e8fc676876a91f25b02ec2bc0a81105632ec11e65b06d07295f3f881c"
+    },
+    {
+      "caseId": "brochure",
+      "instrumentType": "lista-cotejo",
+      "sha256": "65d235d3d00161b015c08692a29258af0c6f4a7cc78efb5e3fa531f37bae431f"
+    },
+    {
+      "caseId": "brochure",
+      "instrumentType": "escala",
+      "sha256": "6c4e82c0959cb51f4ef28ce7ac0727cf356112ae8836bcf26ccad8730944ba61"
+    },
+    {
+      "caseId": "brochure",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ad4d02bba1305af72f86c2613adf65075361f70af6473c760a192c831cce20ce"
+    },
+    {
+      "caseId": "consultation",
+      "instrumentType": "rubrica",
+      "sha256": "3b4698b88ec6d820ab5e9575cec63f9f788cfb3c012b3349212d890c82e93ba8"
+    },
+    {
+      "caseId": "consultation",
+      "instrumentType": "lista-cotejo",
+      "sha256": "a732314f16b43167e1a66f8d4e4d016055eb68f3367a9e7519a996ea5f1ddbd0"
+    },
+    {
+      "caseId": "consultation",
+      "instrumentType": "escala",
+      "sha256": "f9aea31a10bf8b6d8189808e880e3566ddf77be049f6bd2d685ba7e830f82fb6"
+    },
+    {
+      "caseId": "consultation",
+      "instrumentType": "lista-ponderada",
+      "sha256": "b5eaf17ab32026774caf2dba34ddd6692bf1efa001ed8cd8196c2678f73ecdb9"
+    },
+    {
+      "caseId": "news-connectors",
+      "instrumentType": "rubrica",
+      "sha256": "8aba6ca138c1ff605f6cb122461a94a3a3b6890f18dc8ba6e96fc2870392db7d"
+    },
+    {
+      "caseId": "news-connectors",
+      "instrumentType": "lista-cotejo",
+      "sha256": "7c753dc33549b96610c1027476d05d296e24da574cb386b343237f7002c5e6be"
+    },
+    {
+      "caseId": "news-connectors",
+      "instrumentType": "escala",
+      "sha256": "281a14122bc5b18869b990ea27dfa9454981a1dabc746ce959de0331b1a91f18"
+    },
+    {
+      "caseId": "news-connectors",
+      "instrumentType": "lista-ponderada",
+      "sha256": "d8f370a86b4848e6c45db17da8c12462355c1d24ca4126d9407c4653e0063bf9"
+    },
+    {
+      "caseId": "tax-project",
+      "instrumentType": "rubrica",
+      "sha256": "100ae5267175356d909823d4415f5190601f570cd29ad8884ceae47e6e5cd0bd"
+    },
+    {
+      "caseId": "tax-project",
+      "instrumentType": "lista-cotejo",
+      "sha256": "294d1dcd6668115ba4e8d5ece4bc4985f36593ab921488b92383eb8c5bc74d3d"
+    },
+    {
+      "caseId": "tax-project",
+      "instrumentType": "escala",
+      "sha256": "302ad571641eefc711a1d3594f359c42ae95aa0448c6b4aa4f30a7ee54128571"
+    },
+    {
+      "caseId": "tax-project",
+      "instrumentType": "lista-ponderada",
+      "sha256": "31a0bbbfaa3ee0bd76e30419b20bfd2aab2c56a7a212e406a5e5b49a1761eae9"
+    },
+    {
+      "caseId": "freed-person",
+      "instrumentType": "rubrica",
+      "sha256": "a866ac19c073873f6b4786ed63f709238d04111d166ffe09cbd7d244e16f8a3f"
+    },
+    {
+      "caseId": "freed-person",
+      "instrumentType": "lista-cotejo",
+      "sha256": "998b21f10397efb45225eb82ddedd003d05371ad047d17249ba02cd2088e50b6"
+    },
+    {
+      "caseId": "freed-person",
+      "instrumentType": "escala",
+      "sha256": "6438b71213771f203cc74c79ffa93f8894e957baf1f24500fb5c6a74fb114aa6"
+    },
+    {
+      "caseId": "freed-person",
+      "instrumentType": "lista-ponderada",
+      "sha256": "449806843ad8d98b1e9dd47565a9540cbdefe3597c7a647e508cd40131dbe14c"
+    },
+    {
+      "caseId": "synoptic",
+      "instrumentType": "rubrica",
+      "sha256": "e1f7681aa3bd59484a25c6a607713a14c15d779e834b0974ec011011b3c6f379"
+    },
+    {
+      "caseId": "synoptic",
+      "instrumentType": "lista-cotejo",
+      "sha256": "e4678ccc257faead8ab1646e3482235bbe625b798b0865bdb20cbffaf39e17a5"
+    },
+    {
+      "caseId": "synoptic",
+      "instrumentType": "escala",
+      "sha256": "e8a5197ab670fe275494392de78c572b4207c2655b865e4c7d6430062916e5c6"
+    },
+    {
+      "caseId": "synoptic",
+      "instrumentType": "lista-ponderada",
+      "sha256": "be76e4abcd821ec1ca5e10303d87bacb378c548234b08865b09883184c6cb0aa"
+    },
+    {
+      "caseId": "illustrated-account",
+      "instrumentType": "rubrica",
+      "sha256": "f6b5ae58f8e42b35a52c7e189447b68353b587330ad38782aef0b02fdb477db6"
+    },
+    {
+      "caseId": "illustrated-account",
+      "instrumentType": "lista-cotejo",
+      "sha256": "a16a2fdc0ae2ec7d3b0a9e7ca18697198a3db5572b75e382049911d7cd2b887c"
+    },
+    {
+      "caseId": "illustrated-account",
+      "instrumentType": "escala",
+      "sha256": "c356b38247e9c636e249e787538d7a452ace809719b5847d72c68a41b9f30b6d"
+    },
+    {
+      "caseId": "illustrated-account",
+      "instrumentType": "lista-ponderada",
+      "sha256": "e6d72d0caae2832d3de4e7d9005240d4208a572da711aad137ecd1f10bc9706f"
+    },
+    {
+      "caseId": "audiovisual-analysis",
+      "instrumentType": "rubrica",
+      "sha256": "5ed896b3a4daba287ca1e0690c6317eb390367ea95b88ffe82034d55023226df"
+    },
+    {
+      "caseId": "audiovisual-analysis",
+      "instrumentType": "lista-cotejo",
+      "sha256": "5aad44b70afa02557fd00abceea8d484c3b46e4818faa51769c7588a4b2cce12"
+    },
+    {
+      "caseId": "audiovisual-analysis",
+      "instrumentType": "escala",
+      "sha256": "fd756ed7e7858b40e412379161240d793438318a460170031a1bc5807d6bfde7"
+    },
+    {
+      "caseId": "audiovisual-analysis",
+      "instrumentType": "lista-ponderada",
+      "sha256": "034b38ed6c9370677fd49dd42a454d4ef38b7aa651aaa5ad5afc1326c128187b"
+    },
+    {
+      "caseId": "dependency-indicator",
+      "instrumentType": "rubrica",
+      "sha256": "2e2c03b3626413733f08ea188a7e073238932adf3e4129c3db898dca3f327dfe"
+    },
+    {
+      "caseId": "dependency-indicator",
+      "instrumentType": "lista-cotejo",
+      "sha256": "e1633a755d33e62329a9cbd39cbbec5c9272e7563915bed4fd2c8fdc5112cdc2"
+    },
+    {
+      "caseId": "dependency-indicator",
+      "instrumentType": "escala",
+      "sha256": "c6487a4233bb8987800c9f22bc8e84540da8f2ce0e801a342591f8c811f0af5d"
+    },
+    {
+      "caseId": "dependency-indicator",
+      "instrumentType": "lista-ponderada",
+      "sha256": "406b869fd0e725d3c61c72c3c254d38a6e8eb48bc614dea57b45ae1b529faf0f"
+    },
+    {
+      "caseId": "thirteen-colonies-indicator",
+      "instrumentType": "rubrica",
+      "sha256": "b503213aabd20bfad719f5a389eecc3728de0ad1e81218730f9db96672f8c144"
+    },
+    {
+      "caseId": "thirteen-colonies-indicator",
+      "instrumentType": "lista-cotejo",
+      "sha256": "72b0199853db616f4dcdf2f48582b3f03f1f6010af3432e36897f7c740f540a6"
+    },
+    {
+      "caseId": "thirteen-colonies-indicator",
+      "instrumentType": "escala",
+      "sha256": "3a9ffe7bd2616d46f849d87fd7a870b35d886cbbb096955bbafd722930ea67cb"
+    },
+    {
+      "caseId": "thirteen-colonies-indicator",
+      "instrumentType": "lista-ponderada",
+      "sha256": "9bff8f166a3f0bd1e2042f8116ca0cd7a289fe55419ccca9942f62b84c1eae75"
+    },
+    {
+      "caseId": "web-search",
+      "instrumentType": "rubrica",
+      "sha256": "a10150e12627b441ee2ce6b2db8941060d59b6cff329b7cf3284022f3e581ec3"
+    },
+    {
+      "caseId": "web-search",
+      "instrumentType": "lista-cotejo",
+      "sha256": "8afe8960ed7faf5e78565e76767c34a20053e95ba1654e8cb675390af3548e68"
+    },
+    {
+      "caseId": "web-search",
+      "instrumentType": "escala",
+      "sha256": "ae8e0edd2071655e88d8317b777643c763d0c42e02d89e8f8107d1b6b0531b62"
+    },
+    {
+      "caseId": "web-search",
+      "instrumentType": "lista-ponderada",
+      "sha256": "ca39ab6fe611ecd1e12c0bd78656b102de2479fe9a60edb04cb4decd055c5149"
+    },
+    {
+      "caseId": "spatial-use",
+      "instrumentType": "rubrica",
+      "sha256": "5c2a2cabc193ae4734ae672ff51e30b2f8309bc05e206db49c84dbf22f3f1990"
+    },
+    {
+      "caseId": "spatial-use",
+      "instrumentType": "lista-cotejo",
+      "sha256": "90e1149124b9abfdb7fe0275bcd61b5ae7df75065eae2044a44d1ccf6165dd37"
+    },
+    {
+      "caseId": "spatial-use",
+      "instrumentType": "escala",
+      "sha256": "8c5fdd623e3df058d4cd4bd3481e28c6db470fbf75eca6b918a0ed986cb50e94"
+    },
+    {
+      "caseId": "spatial-use",
+      "instrumentType": "lista-ponderada",
+      "sha256": "c17762d09108aa3e01088ec3a20f4ec8dabe14b4d04cb1523adee73441ea365d"
+    },
+    {
+      "caseId": "solar-observation",
+      "instrumentType": "rubrica",
+      "sha256": "f786ef9c91aab4608339ee393d5e71b1c3fe8c6da5bd7e09654ff7a08cfddce9"
+    },
+    {
+      "caseId": "solar-observation",
+      "instrumentType": "lista-cotejo",
+      "sha256": "6bb9a7f8995d0d1cc047fbec13dffb3acfe9cd0fe0e1b62d1cb3084e0a6ff122"
+    },
+    {
+      "caseId": "solar-observation",
+      "instrumentType": "escala",
+      "sha256": "d18ddd63d88b33e98c02ec3452e396a9c6be076dbfe0db6b00e236eb1e0beb75"
+    },
+    {
+      "caseId": "solar-observation",
+      "instrumentType": "lista-ponderada",
+      "sha256": "f004b0ce36a3d0e3ee1549fe977cf5e6b717e232d3f10cf868fe9790f62e6f14"
+    },
+    {
+      "caseId": "recycling-proposal",
+      "instrumentType": "rubrica",
+      "sha256": "87de3ad9f8adb4c3267930ac746d958fc89bd57b906909039e54a6701bc48b1d"
+    },
+    {
+      "caseId": "recycling-proposal",
+      "instrumentType": "lista-cotejo",
+      "sha256": "8ea7703a367ee9bb81a49e0b2a06ac1e31118513e7821611db0c2c12f0163c50"
+    },
+    {
+      "caseId": "recycling-proposal",
+      "instrumentType": "escala",
+      "sha256": "7acd1d7b82ce7978870e050ae6822ccd0e89e40235d35e358a5d2b42c45bbc8f"
+    },
+    {
+      "caseId": "recycling-proposal",
+      "instrumentType": "lista-ponderada",
+      "sha256": "999cf38a80ea019f3fe82a95a230ccf976ab896b08f0cd005524917fb0e5421a"
+    },
+    {
+      "caseId": "conflict-alternatives",
+      "instrumentType": "rubrica",
+      "sha256": "ed23d4bb496b5f98598fa0ae0a2040e2c0868688e0d0c666dcbe65a08f239d93"
+    },
+    {
+      "caseId": "conflict-alternatives",
+      "instrumentType": "lista-cotejo",
+      "sha256": "eb46a1655288cd4a101d57fc8ff13fdf2de1ef3520b4f46b41c297035690cc39"
+    },
+    {
+      "caseId": "conflict-alternatives",
+      "instrumentType": "escala",
+      "sha256": "06a15f068f980b889eef1c6cc6844bc4bee940368fad0b140cc3785540a1a1e4"
+    },
+    {
+      "caseId": "conflict-alternatives",
+      "instrumentType": "lista-ponderada",
+      "sha256": "6b61af50d085791f805f3083bf801984c47905b89bf72655ed21741585092339"
+    },
+    {
+      "caseId": "climate-dramatization",
+      "instrumentType": "rubrica",
+      "sha256": "b889898173e7ba7d30dd5adea255e4b92c55d5bf5e404c662823f5b44fd8443a"
+    },
+    {
+      "caseId": "climate-dramatization",
+      "instrumentType": "lista-cotejo",
+      "sha256": "92e0dcfaa1670a390679a734829f438ad2475a9c713a5b4b5d8740806a2fe3bc"
+    },
+    {
+      "caseId": "climate-dramatization",
+      "instrumentType": "escala",
+      "sha256": "1310f3b98da99670b92b6fe1c0ef8def65a34abc89da79edc5b321b6835473c2"
+    },
+    {
+      "caseId": "climate-dramatization",
+      "instrumentType": "lista-ponderada",
+      "sha256": "65c159f28a3e6e7dd18b37807b6ca0cb696e43d2b9f7ce944f68b7d01fe86e09"
+    }
+  ],
+  "findings97": [
+    "Se eliminó cartografía añadida por «la escala debe valorar».",
+    "GPS conserva una sola evidencia de posición, sin dispositivo propio.",
+    "La investigación mantiene los recursos coloniales solicitados sin añadir problemas ambientales actuales.",
+    "Hipótesis y silogismo conservan su objeto específico; la regularidad observada usa frecuencia."
+  ],
+  "findings98": [
+    "El panel y la infografía del Caribe no duplican la expansión colonial general.",
+    "Los grupos coloniales y la piratería conservan su objeto específico.",
+    "Buscar fuentes no impone explicar todo el contenido geográfico.",
+    "Analizar argumentos dados no exige defender una postura propia.",
+    "Conectores conjuntos y alternativas se mantienen según lo solicitado.",
+    "Las instrucciones sobre fuentes se mantienen con la investigación, sin añadir productos ficticios.",
+    "Los dos temas nuevos se anclan en indicadores, nunca se reclasifican como conceptos literales."
+  ]
+}

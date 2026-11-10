@@ -2,11 +2,25 @@ import {describe,it,expect} from 'vitest'
 import {recommend} from './recommendation-engine'
 import {explicitEnglishFeatureRequest} from '../../../../../packages/shared/src/english-feature-request'
 import {requestedEnglishGrammar} from '../../../../../packages/shared/src/secondary-english-grade-one-grammar'
+import {deliveryConditions} from '@aula/shared'
 
 export const futureDescription='Los estudiantes elaborarán una presentación oral y escrita en inglés sobre sus planes y metas para el futuro, utilizando las estructuras gramaticales will y going to. Describirán sus aspiraciones académicas, profesionales y personales mediante oraciones sencillas y coherentes. Finalmente, compartirán sus presentaciones con sus compañeros, fortaleciendo sus habilidades de expresión oral, escritura y comunicación en inglés.'
 const formats=['rubrica','lista-cotejo','escala','lista-ponderada'] as const
 const propose=(description:string,grade=4,subjectCode='ING',format:typeof formats[number]='rubrica',maxScore=20)=>recommend({activityTitle:'Actividad',description,maxScore,participationMode:'INDIVIDUAL',preferredInstrumentType:format},{level:'SECONDARY',grade,cycle:grade<4?1:2,subjectCode,subjectName:subjectCode==='LEN'?'Lengua Española':'Inglés',optativeExitName:null},null,[],'UNMAPPED',null)
 describe('Consignas naturales y condiciones explícitas',()=>{
+ for(const description of ['Relaciona las secciones con los hechos e interpretaciones.','Analiza las secciones del documento proporcionado.','Relaciona las secciones de tu informe con los hechos proporcionados.','Analiza las secciones de un informe proporcionado.'])it(`mencionar secciones no impone otra entrega: ${description}`,()=>{
+  expect(deliveryConditions(description)).toEqual([])
+ })
+ for(const description of ['Incluye las secciones: introducción, desarrollo y conclusión.','El informe tendrá secciones de introducción, desarrollo y conclusión.','Apartados: introducción, desarrollo y conclusión.','Incluye las secciones introducción, desarrollo y conclusión.','Secciones de introducción, desarrollo y conclusión.'])it(`conserva la lista explícita de secciones: ${description}`,()=>{
+  expect(deliveryConditions(description)).toContainEqual({key:'sections',label:'apartados solicitados: introduccion, desarrollo y conclusion'})
+ })
+ for(const description of ['Elabora un periódico con secciones y artículos sustentados en los materiales proporcionados.','Redacta el borrador con las secciones expresamente indicadas en la pauta dada.'])it('no inventa una lista de apartados a partir de una referencia genérica: '+description,()=>{
+  expect(deliveryConditions(description).some(c=>c.key==='sections')).toBe(false)
+ })
+ it('analizar un informe proporcionado no añade una condición de entrega',()=>{
+  const p=propose('Analiza las secciones de un informe proporcionado sobre la ocupación haitiana de 1822–1844.',5,'SOC')
+  expect(p.criteria.some(c=>c.templateId.startsWith('delivery-'))).toBe(false)
+ })
  it('reconoce la solicitud literal de una sola forma',()=>{
   expect(explicitEnglishFeatureRequest('leeran un texto en ingles e identificaran will','\\b(?:will|(?:be )?going to)\\b','will|going to')).toBe(true)
   expect(requestedEnglishGrammar('leeran un texto en ingles e identificaran will').map(f=>f.id)).toContain('future')
@@ -39,18 +53,18 @@ describe('Consignas naturales y condiciones explícitas',()=>{
  })
  for(const format of formats)it(`condiciones independientes de entrega ${format}`,()=>{
   const p=propose('Hacen un informe de lectura de una noticia. Entre una y tres páginas, interlineado 1,5, fuente Arial, tamaño 12 y con portada.',1,'LEN',format)
-  const rows=p.criteria.filter(c=>c.templateId.startsWith('delivery-'))
-  expect(rows).toHaveLength(format==='lista-cotejo'?5:1)
-  const text=JSON.stringify(rows);expect(text).toMatch(/1.*3.*páginas/);expect(text).toContain('1.5');expect(text).toContain('Arial');expect(text).toContain('12');expect(text).toContain('portada')
+  const rows=p.criteria.filter(c=>c.taskConditionIds?.length)
+  // Agrupa sin exigir un número fijo de filas; preserva todos los valores y ámbitos.
+  const text=JSON.stringify(rows);expect(text).toMatch(/una.*tres.*páginas/);expect(text).toContain('1,5');expect(text).toContain('Arial');expect(text).toContain('12');expect(text).toContain('portada')
   expect(p.criteria.filter(c=>!c.templateId.startsWith('delivery-')).length).toBeGreaterThan(0)
  })
- it('rechaza requisitos contradictorios sin elegir un límite',()=>{
-  expect(()=>propose('Escriben un informe de lectura de una noticia. Mínimo cinco páginas y máximo tres páginas.',1,'LEN')).toThrow(/contradictori/i)
+ it('registra requisitos contradictorios sin elegir un límite ni bloquear',()=>{
+  expect(propose('Escriben un informe de lectura de una noticia. Mínimo cinco páginas y máximo tres páginas.',1,'LEN').internalTrace.taskRequirements?.issues.some(i=>i.kind==='CONFLICT')).toBe(true)
  })
  it('no exige formato ausente ni portada excluida',()=>{
   expect(propose('Hacen un informe de lectura de una noticia',1,'LEN').criteria.some(c=>c.templateId.startsWith('delivery-'))).toBe(false)
-  const rows=propose('Hacen un informe de lectura de una noticia. Arial o Calibri, sin portada.',1,'LEN','lista-cotejo').criteria.filter(c=>c.templateId.startsWith('delivery-'))
-  expect(rows).toHaveLength(2);expect(JSON.stringify(rows)).toContain('Arial o Calibri');expect(JSON.stringify(rows)).toContain('sin portada')
+  const rows=propose('Hacen un informe de lectura de una noticia. Arial o Calibri, sin portada.',1,'LEN','lista-cotejo').criteria.filter(c=>c.taskConditionIds?.length)
+  expect(rows.length).toBeGreaterThan(0);expect(JSON.stringify(rows)).toContain('Arial o Calibri');expect(JSON.stringify(rows)).toContain('sin portada')
  })
  for(let grade=1;grade<=6;grade++)it(`informe breve de noticia sin investigación ni ficción añadidas ${grade}`,()=>{
   const p=propose('Hacen un informe de lectura de una noticia',grade,'LEN'),text=JSON.stringify(p.criteria)

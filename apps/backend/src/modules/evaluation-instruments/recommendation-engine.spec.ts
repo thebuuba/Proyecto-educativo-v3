@@ -300,8 +300,9 @@ describe('Recomendador con currículo literal completo', () => {
     const result = recommend({ activityTitle, description: '', maxScore: 20, participationMode: 'INDIVIDUAL' }, context, null, [], 'UNMAPPED', null)
     expect(result.activityType).toBe(activityType)
     expect(result.instrumentType).toBe(instrumentType)
-    // The scoped science provider does not pad a brief oral task to four rows.
-    if(subjectCode==='NAT'&&activityType==='ORAL_PRESENTATION')expect(result.criteria.map(c=>c.templateId)).toEqual(['nat-2-biodiversity-oral'])
+    // Contenido disciplinar y comunicación son evidencias distintas; no se añaden filas de relleno.
+    if(subjectCode==='NAT'&&activityType==='ORAL_PRESENTATION')expect(result.criteria.map(c=>c.templateId)).toEqual(['nat-2-biodiversity-content','nat-2-biodiversity-oral'])
+    else if(subjectCode==='SOC')expect(result.criteria.map(c=>c.templateId)).toEqual(['soc-2-migration-research-content','soc-2-migration-sources'])
     else expect(result.criteria.length).toBeGreaterThanOrEqual(4)
     expect(JSON.stringify(result.criteria)).toMatch(topic)
     expect(result.criteria.every(item => item.title.trim() && item.description.trim())).toBe(true)
@@ -382,7 +383,7 @@ describe('Recomendador con currículo literal completo', () => {
   it.each([
     ['La noticia', 'Los estudiantes redactarán una noticia sobre un acontecimiento escolar, con titular, entrada y cuerpo', 'NEWS_WRITING', ['Información esencial de la noticia', 'Titular, entrada y cuerpo']],
     ['La noticia', 'Los estudiantes leerán una noticia e identificarán sus partes y las interrogantes que responde', 'NEWS_ANALYSIS', ['Identificación de sus partes', 'Interrogantes fundamentales']],
-    ['Noticiero escolar', 'Los estudiantes presentarán oralmente en equipos noticias del centro; se calificará individualmente', 'NEWSCAST', ['Información periodística', 'Dominio individual de la noticia asignada']],
+    ['Noticiero escolar', 'Los estudiantes presentarán oralmente en equipos noticias del centro; se calificará individualmente', 'NEWSCAST', ['Información periodística', 'Aportación individual al noticiero']],
   ])('prepara La noticia según la acción descrita: %s', (activityTitle, description, activityType, expectedTitles) => {
     const context: AcademicContext = { level: 'SECONDARY', cycle: 1, grade: 1, subjectCode: 'LEN', subjectName: 'Lengua Española', optativeExitName: null, modalityCode: 'academic' }
     for (const instrumentType of ['rubrica', 'lista-cotejo', 'escala', 'lista-ponderada'] as const) {
@@ -495,6 +496,7 @@ describe('Recomendador con currículo literal completo', () => {
       else expect(result.criteria.map(item=>item.title)).toEqual(result.criteria.map(item=>item.description))
       expect(result.totalScoreUnits).toBe(1735)
       if (activityType === 'CALLIGRAM_CREATION') expect(JSON.stringify(result.criteria)).toContain('sin exigir rima')
+      if (activityType === 'CALLIGRAM_RECITATION') expect(JSON.stringify(result.criteria)).not.toContain('gestual')
     }
   })
 })

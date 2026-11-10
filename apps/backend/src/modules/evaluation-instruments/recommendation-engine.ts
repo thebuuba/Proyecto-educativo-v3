@@ -1,8 +1,21 @@
+import {markEnglishTaskProvisional} from '@aula/shared'
+import {composePilotInstrument,extractTaskRequirements,scienceReportGeneratorVersion} from '@aula/shared'
+import {resolveOptativeSocialTask,optativeSocialCriteria,optativeSocialSelections} from '@aula/shared'
+import {resolveOptativeLanguageTask,optativeLanguageCriteria,optativeLanguageSelections,adaptOptativeLanguageScale} from '@aula/shared'
+import {resolveCommonPhysicalTask,commonPhysicalCriteria,commonPhysicalSelections,adaptPhysicalScale} from '@aula/shared'
+import {resolveCommonFhrTask,commonFhrCriteria,commonFhrSelections,adaptFhrScale} from '@aula/shared'
+import { resolveCommonArtTask, commonArtCriteria, commonArtSelections, adaptArtScale } from '@aula/shared'
+import {resolveCommonSocialTask,commonSocialCriteria,commonSocialSelections,adaptSocialScale} from '@aula/shared'
+import {resolveTechnicalTask,technicalCriteria,technicalSelections,adaptTechnicalScale} from '@aula/shared'
+import {resolveOptativeScienceTask,optativeScienceCriteria,optativeScienceSelections,adaptOptativeScienceScale} from '@aula/shared'
 import {resolveCommonScienceTask,commonScienceCriteria,commonScienceSelections,adaptScienceScale} from '@aula/shared'
 import { resolveCommonFrenchTask, commonFrenchSelections, commonFrenchCriteria } from '@aula/shared'
+import {resolveOptativeMathTask,optativeMathCriteria,optativeMathSelections} from '@aula/shared'
 import { resolveCommonMathTask,commonMathCriteria,commonMathSelections,adaptMathScale } from '@aula/shared'
 import { secondGradeNewsCriteria } from './authored/language/news-grade-2'
 import {resolveEvaluationTask,secondaryNovelAnalysisCriteria,actionContentCriteria,languageInstrumentIntent,assertInstrumentCapacity,withDeliveryCriteria,deliveryConditions} from '@aula/shared'
+import {resolveFirstGradeHealthGenre,firstGradeHealthGenreCriteria} from '@aula/shared'
+import {resolveFirstGradeTransversalTask,firstGradeTransversalCriteria,firstGradeTransversalSelections,markFirstGradeProvisional} from '@aula/shared'
 import { newsCriteria } from './authored/language/news-grade-1'
 import { adaptLanguageScale, formatAuthoredCriteria, isFirstGradeNewsActivity, isFirstGradeGuideActivity, isFirstGradePosterActivity, isFirstGradeDetectiveActivity, isFirstGradeCalligramActivity, firstSecondaryLanguageGenre } from '@aula/shared'
 import { findSecondaryMathTopic, secondaryMathCriteria } from '@aula/shared'
@@ -12,7 +25,7 @@ import { readingReportCriteria } from './authored/language/reading-report-grade-
 import { detectiveStoryCriteria } from './authored/language/detective-story-grade-1'
 import { calligramCriteria } from './authored/language/calligram-grade-1'
 import type { AuthoredCriterion } from './authored/language/types'
-import { distributeScoreUnits, findSecondaryLanguageTopic, secondaryTopicCriteria, withoutResources, scientificTaskType, findSecondaryScienceTopic, secondaryScienceCriteria, resolveCommonEnglishTask,commonEnglishCriteria,commonEnglishSelections,commonSecondaryEnglish,englishTaskGrade } from '@aula/shared'
+import { distributeScoreUnits, findSecondaryLanguageTopic, secondaryTopicCriteria, withoutResources, scientificTaskType, findSecondaryScienceTopic, secondaryScienceCriteria, resolveCommonEnglishTask,commonEnglishCriteria,commonEnglishSelections,commonSecondaryEnglish,englishTaskGrade,resolveOptativeEnglishTask } from '@aula/shared'
 import { detectSecondaryLanguageActivity, firstSecondaryLanguageTechnique, INSTRUMENT_MAX_CRITERIA, type CurriculumReference, type InstrumentRecommendation, type RecommendationCriterion } from '@aula/shared'
 export { detectFirstSecondaryLanguageActivity, detectSecondaryLanguageActivity } from '@aula/shared'
 import { type EvaluationCatalog, evaluationCatalogCurrent } from './catalog-current'
@@ -197,7 +210,9 @@ function contextualDescriptors(observable: string, indexes: number[], title: str
           : `No aporta evidencia suficiente para valorar ${title.toLocaleLowerCase('es-DO')}.`)
 }
 
-export function firstSecondaryLanguageSelections(activityType: string, description = '') {
+export function firstSecondaryLanguageSelections(activityType: string, description = '', context:AcademicContext|null=null) {
+  const transversal=resolveFirstGradeTransversalTask('',description,context)
+  if(transversal&&transversal.activityType===activityType)return{...firstGradeTransversalSelections(transversal),suggestedInstrumentType:languageInstrumentIntent(description)??firstGradeTransversalSelections(transversal).suggestedInstrumentType}
   const activity = evaluationCatalogCurrent.activityTypes.find(entry => entry.id === activityType)
   if (!activity) return null
   const rule = evaluationCatalogCurrent.recommendationRules.filter(entry => (!entry.families.length || entry.families.includes(activity.family))
@@ -231,18 +246,39 @@ export function suggestedSelections(activityType: string, context: AcademicConte
 }
 
 export function recommend(input: RecommendationInput, context: AcademicContext | null, scope: ScopeCandidate | null,
-  elements: RankedElement[], mappingStatus: string, curriculumStatus: string | null, catalog: EvaluationCatalog = evaluationCatalogCurrent): InstrumentRecommendation {
+  elements: RankedElement[], mappingStatus: string, curriculumStatus: string | null, catalog: EvaluationCatalog = evaluationCatalogCurrent, compositionMode:'SHARED'|'LEGACY'='SHARED'): InstrumentRecommendation {
+  const result=recommendContent(input,context,scope,elements,mappingStatus,curriculumStatus,catalog,compositionMode)
+  result.internalTrace.taskRequirements=extractTaskRequirements([input.description,input.evidenceInstructions].filter(Boolean).join('\n'))
+  if(result.criteria.some(c=>c.templateId.includes('-descriptive-')))result.internalTrace.generatorVersion=scienceReportGeneratorVersion
+  return result
+}
+function recommendContent(input: RecommendationInput, context: AcademicContext | null, scope: ScopeCandidate | null,
+  elements: RankedElement[], mappingStatus: string, curriculumStatus: string | null, catalog: EvaluationCatalog = evaluationCatalogCurrent, compositionMode:'SHARED'|'LEGACY'='SHARED'): InstrumentRecommendation {
   if (input.evidenceInstructions?.trim()) input = { ...input, description: [input.description, input.evidenceInstructions].filter(Boolean).join('\n'), evidenceInstructions: undefined }
   const genericDescription = [withoutResources(input.description ?? ''), input.evidenceInstructions ?? '', ...(input.evaluationPriorities ?? [])].join(' ')
   const text = normalize(`${input.activityTitle} ${genericDescription} ${(input.resources ?? []).join(' ')}`)
   const explicit = input.pedagogicalActivityType ? catalog.activityTypes.find(a => a.id === input.pedagogicalActivityType) : undefined
   if (input.pedagogicalActivityType && !explicit) throw new Error('Tipo pedagógico desconocido.')
   const englishModule=context?.grade===1?catalog.englishGradeOneModule:context?.grade===2?catalog.englishGradeTwoModule:context?.grade===3?catalog.englishGradeThreeModule:context?.grade===4?catalog.englishGradeFourModule:context?.grade===5?catalog.englishGradeFiveModule:context?.grade===6?catalog.englishGradeSixModule:null
-  const englishTask=englishModule?resolveCommonEnglishTask(input.activityTitle,input.description??'',context):null
+  const optativeEnglishTask=catalog.optativeEnglishModules?.some(m=>m.subjectCode===context?.subjectCode.trim().toUpperCase())?resolveOptativeEnglishTask(input.activityTitle,input.description??'',context):null
+  const englishTask=optativeEnglishTask??(englishModule?resolveCommonEnglishTask(input.activityTitle,input.description??'',context):null)
   const frenchTask=catalog.frenchModules?.some(module=>module.grade===context?.grade)?resolveCommonFrenchTask(input.activityTitle,input.description??'',context):null
+  const optativeMath=resolveOptativeMathTask(input.activityTitle,input.description??'',context,catalog.optativeMathModules??[])
   const mathTask=catalog.mathCommonModules?.some(module=>module.grade===context?.grade)?resolveCommonMathTask(input.activityTitle,input.description??'',context):null
-  const commonScience=catalog.scienceCommonModules?.some(module=>module.grade===context?.grade)?resolveCommonScienceTask(input.activityTitle,input.description??'',context):null
-  const scopedType = commonScience?.activityType??mathTask?.activityType??frenchTask?.activityType??englishTask?.activityType??detectSecondaryLanguageActivity(input.activityTitle, input.description ?? '', context)
+  const technical=resolveTechnicalTask(input.activityTitle,input.description??'',context,catalog.technicalModules??[])
+  const optativeScience=resolveOptativeScienceTask(input.activityTitle,input.description??'',context,catalog.optativeScienceModules??[])
+  const commonScience=catalog.scienceCommonModules?.some(module=>module.grade===context?.grade)?resolveCommonScienceTask(input.activityTitle,input.description??'',context,catalog.version===evaluationCatalogCurrent.version):null
+  const socialModule=catalog.socialCommonModules?.find(m=>m.grade===context?.grade)
+  const socialTask=socialModule?resolveCommonSocialTask(input.activityTitle,input.description??'',context,socialModule.topics):null
+  const socialOptative=resolveOptativeSocialTask(input.activityTitle,input.description??'',context,catalog.optativeSocialModules??[])
+  const optativeTask=resolveOptativeLanguageTask(input.activityTitle,input.description??'',context,catalog.optativeLanguageModules??[])
+  const fhrModule=catalog.fhrCommonModules?.find(module=>module.grade===context?.grade)
+  const fhrTask=fhrModule?resolveCommonFhrTask(input.activityTitle,input.description??'',context,fhrModule.topics):null
+  const physicalModule=catalog.physicalCommonModules?.find(module=>module.grade===context?.grade)
+  const physicalTask=physicalModule?resolveCommonPhysicalTask(input.activityTitle,input.description??'',context,physicalModule.topics):null
+  const artModule = catalog.artCommonModules?.find(module => module.grade === context?.grade)
+  const artTask = artModule ? resolveCommonArtTask(input.activityTitle, input.description ?? '', context, artModule.topics) : null
+  const scopedType = technical?.activityType ?? optativeScience?.activityType ?? optativeMath?.activityType ?? socialOptative?.activityType ?? optativeTask?.activityType ?? fhrTask?.activityType ?? physicalTask?.activityType ?? artTask?.activityType ?? socialTask?.activityType??commonScience?.activityType??mathTask?.activityType??frenchTask?.activityType??englishTask?.activityType??detectSecondaryLanguageActivity(input.activityTitle, input.description ?? '', context)
   const detectedByCatalog = catalog.activityTypes.find(entry => entry.id === scopedType)
     ?? detectActivityType(input.activityTitle, input.description ?? '', catalog, false, input.evaluationTechnique)
   const detected = detectedByCatalog.id === 'OTHER' && /observ(?:ar|an|aran|arán).*(?:registr|tabla)/.test(text)
@@ -307,8 +343,21 @@ export function recommend(input: RecommendationInput, context: AcademicContext |
     && (!r.maxScore || input.maxScore <= r.maxScore) && (!r.evidence || r.evidence.every(e => activity.evidence.includes(e))))
     .sort((a, b) => b.priority - a.priority || a.id.localeCompare(b.id))[0]
   const levelCount = input.levelCount ?? 4
+  const transversal=resolveFirstGradeTransversalTask(input.activityTitle,input.description??'',context)
   const instrumentIntent = context?.level === 'SECONDARY' && (context.subjectCode === 'LEN'||commonSecondaryEnglish(context)) ? languageInstrumentIntent(input.description ?? '') : undefined
-  const chosenInstrument = input.preferredInstrumentType ?? (commonScience?commonScienceSelections(commonScience,input.description??'').suggestedInstrumentType:undefined) ?? (mathTask?commonMathSelections(mathTask,input.description??'').suggestedInstrumentType:undefined) ?? (frenchTask?commonFrenchSelections(frenchTask,input.description??'').suggestedInstrumentType:undefined) ?? instrumentIntent ?? (englishTask?commonEnglishSelections(englishTask,input.description??'').suggestedInstrumentType:rule.instrument)
+  const chosenInstrument = input.preferredInstrumentType ?? (technical?technicalSelections(technical,input.description??'').suggestedInstrumentType:undefined) ?? (optativeScience?optativeScienceSelections(optativeScience,input.description??'').suggestedInstrumentType:undefined) ?? (optativeMath?optativeMathSelections(optativeMath,input.description??'').suggestedInstrumentType:undefined) ?? (socialOptative?optativeSocialSelections(socialOptative).suggestedInstrumentType:undefined) ?? (optativeTask?optativeLanguageSelections(optativeTask).suggestedInstrumentType:undefined) ?? (fhrTask?commonFhrSelections(fhrTask).suggestedInstrumentType:undefined) ?? (physicalTask?commonPhysicalSelections(physicalTask).suggestedInstrumentType:undefined) ?? (artTask ? commonArtSelections(artTask).suggestedInstrumentType : undefined) ?? (socialTask?commonSocialSelections(socialTask,input.description??'').suggestedInstrumentType:undefined) ?? (commonScience?commonScienceSelections(commonScience,input.description??'').suggestedInstrumentType:undefined) ?? (mathTask?commonMathSelections(mathTask,input.description??'').suggestedInstrumentType:undefined) ?? (frenchTask?commonFrenchSelections(frenchTask,input.description??'').suggestedInstrumentType:undefined) ?? instrumentIntent ?? (transversal&&transversal.activityType===activity.id?firstGradeTransversalSelections(transversal).suggestedInstrumentType:undefined) ?? (englishTask?commonEnglishSelections(englishTask,input.description??'').suggestedInstrumentType:rule.instrument)
+  const pilot=compositionMode==='SHARED'&&catalog.version==='evaluation-2026.173'?composePilotInstrument({description:input.description??'',context,instrumentType:chosenInstrument,maxScore:input.maxScore,participationMode:input.participationMode,activityType:input.pedagogicalActivityType,levelCount:input.levelCount,includeAdditionalCandidates:input.includeAdditionalCandidates}):null
+  if(pilot){
+    pilot.catalogVersion=catalog.version
+    pilot.criteria=pilot.criteria.map(c=>({...c,sourceType:'CONTEXTUALIZED'}))
+    pilot.confidence=confidence
+    pilot.curriculumVersionId=scope?.versionId??null
+    pilot.curriculumScopeId=scope?.id??null
+    pilot.selectedCurriculumElements=selectedRefs
+    pilot.internalTrace={...pilot.internalTrace,mappingStatus,curriculumStatus,lowCurriculumConfidence:confidence==='LOW',ruleId:input.preferredInstrumentType?'COMPOSITION_PILOT:TEACHER_OVERRIDE':'COMPOSITION_PILOT',ranking:ranking.slice(0,24).map(r=>({elementId:r.element.elementId,score:r.score,topicCoverage:r.topicCoverage,reasons:r.reasons}))}
+    assertValidRecommendation(pilot,Boolean(input.includeAdditionalCandidates))
+    return pilot
+  }
   const scores = distributeScoreUnits(Math.round(input.maxScore * 100), chosenInstrument === 'lista-ponderada'
     ? distributeScoreUnits(10000, candidateWeights) : candidateWeights)
   const template = catalog.instrumentTemplates.find(t => t.id === chosenInstrument)!
@@ -361,18 +410,21 @@ export function recommend(input: RecommendationInput, context: AcademicContext |
   const readingReportModule = firstGenre === 'READING_REPORT'
   const detectiveModule = firstGenre === 'DETECTIVE_STORY' && isFirstGradeDetectiveActivity(activity.id)
   const calligramModule = firstGenre === 'CALLIGRAM' && isFirstGradeCalligramActivity(activity.id)
+  const healthGenre=resolveFirstGradeHealthGenre(input.activityTitle,input.description??'',context)
   const novelCriteria=contextualTopic?[]:secondaryNovelAnalysisCriteria(input.activityTitle,input.description??'',context,activity.id,input.includeAdditionalCandidates)
-  const selectedAuthored: AuthoredCriterion[] = commonScience ? commonScienceCriteria(commonScience) : mathTask ? commonMathCriteria(mathTask) : frenchTask ? commonFrenchCriteria(frenchTask) : englishTask ? commonEnglishCriteria(englishTask) : novelCriteria.length ? novelCriteria : mathTopic ? secondaryMathCriteria(mathTopic, input.description ?? '')
+  const selectedAuthored: AuthoredCriterion[] = technical ? technicalCriteria(technical,input.description) : optativeScience ? optativeScienceCriteria(optativeScience) : optativeMath ? optativeMathCriteria(optativeMath) : socialOptative ? optativeSocialCriteria(socialOptative) : optativeTask ? optativeLanguageCriteria(optativeTask) : fhrTask ? commonFhrCriteria(fhrTask) : physicalTask ? commonPhysicalCriteria(physicalTask) : artTask ? commonArtCriteria(artTask) : socialTask ? commonSocialCriteria(socialTask) : commonScience ? commonScienceCriteria(commonScience) : mathTask ? commonMathCriteria(mathTask) : frenchTask ? commonFrenchCriteria(frenchTask) : englishTask ? commonEnglishCriteria(englishTask) : novelCriteria.length ? novelCriteria : mathTopic ? secondaryMathCriteria(mathTopic, input.description ?? '')
     : scienceTopic ? secondaryScienceCriteria(scienceTopic, input.description ?? '', chosenInstrument)
     : contextualTopic ? secondaryTopicCriteria(contextualTopic, activity.id, input.description ?? '',input.includeAdditionalCandidates)
+    : transversal&&transversal.activityType===activity.id ? firstGradeTransversalCriteria(transversal)
+    : healthGenre&&healthGenre.activityType===activity.id ? firstGradeHealthGenreCriteria(healthGenre)
     : newsModule ? context?.grade === 2 ? secondGradeNewsCriteria(activity.id, input.description ?? '') : newsCriteria(activity.id, input.description ?? '')
     : touristGuideModule ? touristGuideCriteria(activity.id, input.description ?? '')
       : posterModule ? posterCriteria(activity.id, input.activityTitle, input.description ?? '')
         : readingReportModule ? readingReportCriteria(activity.id, input.description ?? '')
           : detectiveModule ? detectiveStoryCriteria(activity.id, input.description ?? '')
             : calligramModule ? calligramCriteria(activity.id, input.description ?? '') : band==='SECONDARY'&&(area==='language'||area==='math'&&activity.id==='EXERCISE_SET'||resolveEvaluationTask('',input.description??'').product) ? actionContentCriteria(activity.id,input.description??'') : []
-  const baseAuthored:AuthoredCriterion[]=selectedAuthored.length?selectedAuthored:deliveryConditions(input.description??'').length?genericCriteria.map(c=>({templateId:c.templateId,title:c.title,observable:c.description,weight:c.relativeWeight??3,progressionLevels:(c.progressionLevels??catalog.descriptorPatterns.regular.map(pattern=>`${c.description} ${pattern}`)) as [string,string,string,string,string]})):[]
-  const eligibleAuthored = withDeliveryCriteria(baseAuthored.filter(item=>!mathTopic || input.includeAdditionalCandidates || !item.templateId.endsWith('-verification')),input.description??'')
+  const baseAuthored:AuthoredCriterion[]=selectedAuthored.length||technical?selectedAuthored:deliveryConditions(input.description??'').length?genericCriteria.map(c=>({templateId:c.templateId,title:c.title,observable:c.description,weight:c.relativeWeight??3,progressionLevels:(c.progressionLevels??catalog.descriptorPatterns.regular.map(pattern=>`${c.description} ${pattern}`)) as [string,string,string,string,string]})):[]
+  const eligibleAuthored = withDeliveryCriteria(baseAuthored.filter(item=>!mathTopic || input.includeAdditionalCandidates || !item.templateId.endsWith('-verification')),input.description??'',{instrumentType:chosenInstrument,...(technical||optativeScience?.grade===6?{includeFileFormats:true,requestedOnly:true,ignoreSelectedSourceArticle:technical?.module.moduleCode==='MF_060_3'}:{})})
   const authored: AuthoredCriterion[] = eligibleAuthored.flatMap<AuthoredCriterion>(item => item.progressionLevels
     ? formatAuthoredCriteria([{ ...item, progressionLevels: item.progressionLevels }], chosenInstrument) : [item])
   if (!input.includeAdditionalCandidates) assertInstrumentCapacity(authored.length)
@@ -386,9 +438,11 @@ export function recommend(input: RecommendationInput, context: AcademicContext |
     maxScore: authoredScores[index] / 100, maxScoreUnits: authoredScores[index],
     sourceType: 'CONTEXTUALIZED', sourceReferences: [],
     ...(item.progressionLevels ? {progressionLevels:[...item.progressionLevels]} : {}),
+    ...(item.fourLevelLowest ? {fourLevelLowest:item.fourLevelLowest} : {}),
     relativeWeight: item.weight,
+    ...(item.coveredTaskConditionIds?{taskConditionIds:item.coveredTaskConditionIds}:{}),
     descriptors: levels.map((level, levelIndex) => ({ levelId: level.id,
-      text: item.progressionLevels ? item.progressionLevels[(levelCount === 4 ? [0, 1, 2, 4] : [0, 1, 2, 3, 4])[levelIndex]]
+      text: levelCount===4&&levelIndex===3&&item.fourLevelLowest ? item.fourLevelLowest : item.progressionLevels ? item.progressionLevels[(levelCount === 4 ? [0, 1, 2, 4] : [0, 1, 2, 3, 4])[levelIndex]]
         : item.progression && levelCount === 4 ? levelIndex === 0 ? item.observable : item.progression[levelIndex - 1]
         : contextualDescriptors(item.observable, authoredPatternIndexes, item.title, item.templateId)[levelIndex],
       scoreUnits: Math.round(authoredScores[index] * level.proportion) })),
@@ -405,18 +459,27 @@ export function recommend(input: RecommendationInput, context: AcademicContext |
       ranking: ranking.slice(0, 24).map(r => ({ elementId: r.element.elementId, score: r.score, topicCoverage: r.topicCoverage, reasons: r.reasons })),
       curriculumStatus, lowCurriculumConfidence: confidence === 'LOW', consideredTypes: Object.keys(typeWeights) } }
   if (scienceTopic) result.internalTrace.reasons.push(`module=science-${scienceTopic}-${context?.grade}`)
+  if(technical)result.internalTrace.reasons.push(`module=${technical.module.id}`,'coverage=SOURCE_BACKED_TECHNICAL')
+  if(optativeScience)result.internalTrace.reasons.push(`module=${optativeScience.module.id}`,'coverage=SOURCE_BACKED_OPTATIVE_SCIENCE')
+  if(optativeMath)result.internalTrace.reasons.push(`module=${optativeMath.module.id}`,'coverage=SOURCE_BACKED_OPTATIVE_MATH')
+  if(socialOptative)result.internalTrace.reasons.push(`module=${socialOptative.module.id}`,'coverage=SOURCE_BACKED_OPTATIVE_SOCIAL')
+  if(optativeTask)result.internalTrace.reasons.push(`module=${optativeTask.module.id}`,'coverage=SOURCE_BACKED_OPTATIVE_LANGUAGE')
+  if(fhrTask)result.internalTrace.reasons.push(`module=formacion-humana-religiosa-comun-${fhrTask.grade}`,'coverage=OBSERVABLE_INTERPRETATION_NOT_PRIVATE_FAITH')
+  if(physicalTask)result.internalTrace.reasons.push(`module=educacion-fisica-comun-${physicalTask.grade}`,'coverage=DEFINED_ADAPTED_MOTOR_ACTIONS')
+  if (artTask) result.internalTrace.reasons.push(`module=educacion-artistica-comun-${artTask.grade}`, 'coverage=DEFINED_ARTISTIC_ACTIONS')
+  if(socialTask)result.internalTrace.reasons.push(`module=ciencias-sociales-comun-${socialTask.grade}`,'coverage=DEFINED_SOCIAL_ACTIONS')
   if(commonScience)result.internalTrace.reasons.push(`module=ciencias-naturaleza-comun-${commonScience.grade}`,`topics=${[...new Set(commonScience.actions.flatMap(a=>a.topics.map(t=>t.id)))].join(',')}`,'coverage=DEFINED_SCIENTIFIC_ACTIONS')
   if(frenchTask)result.internalTrace.reasons.push(`module=frances-comunicacion-${frenchTask.grade}`, 'coverage=DEFINED_FRENCH_COMMON_PATTERNS')
   if(mathTask)result.internalTrace.reasons.push(`module=matematica-comun-${mathTask.grade}`,`topics=${[...new Set(mathTask.actions.flatMap(action=>action.topics.map(topic=>topic.id)))].join(',')}`,mathTask.actions.every(action=>action.topics.every(topic=>topic.id==='arithmetic'))?'coverage=ACTION_ONLY':'coverage=REQUESTED_MATH_CONTENT')
-  if(englishTask)result.internalTrace.reasons.push(`module=ingles-comunicacion-${englishTaskGrade(englishTask)}`,`mode=${englishTask.mode}`,`functions=${englishTask.functions.join(',')}`,englishTaskGrade(englishTask)===1?'coverage=DEFINED_COMMON_FIRST_GRADE_FAMILIES':englishTaskGrade(englishTask)===2?'coverage=DEFINED_COMMON_SECOND_GRADE_PROVIDERS':englishTaskGrade(englishTask)===3?'coverage=DEFINED_COMMON_THIRD_GRADE_PROVIDERS':englishTaskGrade(englishTask)===4?'coverage=DEFINED_COMMON_FOURTH_GRADE_PROVIDERS':englishTaskGrade(englishTask)===5?'coverage=DEFINED_COMMON_FIFTH_GRADE_PROVIDERS':'coverage=DEFINED_COMMON_SIXTH_GRADE_PROVIDERS')
+  if(englishTask)result.internalTrace.reasons.push(optativeEnglishTask?`module=optativa-hlm-ingles-${englishTaskGrade(englishTask)}`:`module=ingles-comunicacion-${englishTaskGrade(englishTask)}`,`mode=${englishTask.mode}`,`functions=${englishTask.functions.join(',')}`,optativeEnglishTask?(englishTaskGrade(englishTask)===4?'coverage=DEFINED_OPTATIVE_HLM_INFORMATION_FAMILIES':englishTaskGrade(englishTask)===5?'coverage=DEFINED_OPTATIVE_HLM_BASIC_LITERATURE_FAMILIES':'coverage=DEFINED_OPTATIVE_HLM_CRITICAL_INFORMATION_FAMILIES'):englishTaskGrade(englishTask)===1?'coverage=DEFINED_COMMON_FIRST_GRADE_FAMILIES':englishTaskGrade(englishTask)===2?'coverage=DEFINED_COMMON_SECOND_GRADE_PROVIDERS':englishTaskGrade(englishTask)===3?'coverage=DEFINED_COMMON_THIRD_GRADE_PROVIDERS':englishTaskGrade(englishTask)===4?'coverage=DEFINED_COMMON_FOURTH_GRADE_PROVIDERS':englishTaskGrade(englishTask)===5?'coverage=DEFINED_COMMON_FIFTH_GRADE_PROVIDERS':'coverage=DEFINED_COMMON_SIXTH_GRADE_PROVIDERS')
   if(novelCriteria.length) result.internalTrace.reasons.push('module=novela-analisis-fragmento-5','coverage=TASK_DERIVED_PARTIAL',`task=${JSON.stringify(resolveEvaluationTask(input.activityTitle,input.description??''))}`)
   if(authored.some(row=>row.templateId.startsWith('task-'))) result.internalTrace.reasons.push('coverage=ACTION_ONLY')
   if (mathTopic) result.internalTrace.reasons.push(`module=math-${mathTopic}-${context?.grade}`,
     ...(mathTopic === 'trigonometry' ? ['La consigna de 6.º retoma razones trigonométricas documentadas en 5.º; no se atribuye respaldo específico de 6.º.'] : []))
-  const formatted = commonScience ? adaptScienceScale(result,input.description??'') : mathTask ? adaptMathScale(result,input.description??'') : context?.level==='SECONDARY' && area==='language' && authoredCriteria.length && !authored.some(row=>row.templateId.startsWith('task-'))
+  const formatted = technical ? adaptTechnicalScale(result,input.description??'',technical) : optativeScience ? adaptOptativeScienceScale(result,input.description??'',optativeScience) : optativeMath ? adaptMathScale(result,input.description??'') : socialOptative ? adaptSocialScale(result) : optativeTask ? adaptOptativeLanguageScale(result) : fhrTask ? adaptFhrScale(result,fhrTask) : physicalTask ? adaptPhysicalScale(result,physicalTask) : artTask ? adaptArtScale(result, artTask) : socialTask ? adaptSocialScale(result) : commonScience ? adaptScienceScale(result,input.description??'') : mathTask ? adaptMathScale(result,input.description??'') : context?.level==='SECONDARY' && area==='language' && authoredCriteria.length && !authored.some(row=>row.templateId.startsWith('task-'))
     ? adaptLanguageScale(result,input.description??'',frenchTask?'fr':undefined) : result
   assertValidRecommendation(formatted, Boolean(input.includeAdditionalCandidates))
-  return formatted
+  return markFirstGradeProvisional(markEnglishTaskProvisional(formatted,englishTask&&'preferences' in englishTask?englishTask.preferences?.note:englishTask&&'personal' in englishTask?englishTask.personal?.note:undefined),(transversal?.focused?.kind==='PROGRESS'||transversal?.community?.kind==='NEWS_UNCONFIRMED')&&transversal.activityType===activity.id,transversal?.community?.kind==='NEWS_UNCONFIRMED'?'Preparación provisional: confirmar fase y medio de difusión; la consigna no acredita publicación efectiva ni desempeño observado.':undefined)
 }
 
 export function assertValidRecommendation(result: InstrumentRecommendation, candidatePool = false) {

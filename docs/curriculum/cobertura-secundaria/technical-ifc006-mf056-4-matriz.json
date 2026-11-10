@@ -1,0 +1,2721 @@
+{
+  "moduleCode": "MF_056_3",
+  "subjectCode": "MF_056_3",
+  "programCode": "IFC006_3",
+  "subjectName": "Diseño y Desarrollo de Base de Datos",
+  "level": "SECONDARY",
+  "grade": 4,
+  "cycle": 2,
+  "modalityCode": "technical_professional",
+  "optativeExitName": null,
+  "qualificationLevel": 3,
+  "annualHours": 315,
+  "weeklyHours": 7,
+  "source": {
+    "url": "https://ministeriodeeducacion.gob.do/docs/direccion-de-educacion-tecnico-profesional/lR2c-ifc006-3-bt-desarrollo-y-administracion-de-aplicaciones-informaticaspdf.pdf",
+    "sha256": "70e6f9b44322610fadb7da3dc733e49d32d1abada73267da36f7e115e39817e9",
+    "pageCount": 74,
+    "editionYear": null,
+    "editionYearStatus": "NOT_PRINTED_ON_REVIEWED_PROGRAM_IDENTIFICATION",
+    "assignmentPdfPage": 14
+  },
+  "normativeValidation": {
+    "code": "06-2017",
+    "year": 2017,
+    "url": "https://ministeriodeeducacion.gob.do/transparencia/file/descarga?category=base-legal-de-la-institucion&fileExt=pdf&fileName=HWY-ordenanza-no-06-2017-por-la-que-se-validan-los-titulos-de-tecnico-basico-y-bachiller-tecnico-de-la-familia-profesional-informaticapdf.pdf&fileNombre=Ordenanza+No.+06-2017%2C+por+la+que+se+validan+los+T%C3%ADtulos+de+T%C3%A9cnico+B%C3%A1sico+y+Bachiller+T%C3%A9cnico+de+la+Familia+Profesional+Inform%C3%A1tica.pdf&subcategory=otras-normativas",
+    "sha256": "70494c664dc9e1b82ef80f8c042e5064c1a5a58f5a23084d6a89088d1a06e754",
+    "pageCount": 15,
+    "visuallyReviewedPdfPages": [
+      1,
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "moduleAssignmentPdfPage": 10,
+    "distinction": "Año de validación de la ordenanza; no se atribuye como fecha editorial impresa del PDF del programa."
+  },
+  "sourceVisualReview": {
+    "status": "REVIEWED",
+    "pages": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "boundary": "EnPDF24 desdeMÓDULO4 MF_056_3; enPDF29 hasta la última orientación antes deMÓDULO5 MF_057_3.",
+    "continuations": [
+      "Banda procedimentalDML27→28, sin contenido conceptual adicional en la celda vacía de28.",
+      "Banda conceptualAltaDisponibilidad28→29."
+    ]
+  },
+  "officialRecords": [
+    {
+      "id": "ifc006-mf056-RA4.1",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA4.1",
+      "literal": "RA4.1: Diseñar bases de datos para responder a los requerimientos de desarrollo bajo un modelo establecido, aplicando criterios de normalización de datos.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "RA4.1: Diseñar bases de datos para responder a los requerimientos de desarrollo bajo un modelo establecido, aplicando criterios de normalización de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-types",
+        "technical-mf056-records-fields-data",
+        "technical-mf056-entity-relationship",
+        "technical-mf056-database-managers",
+        "technical-mf056-data-model",
+        "technical-mf056-xml",
+        "technical-mf056-normalization",
+        "technical-mf056-sql-language",
+        "technical-mf056-statement-families",
+        "technical-mf056-transact-sql",
+        "technical-mf056-data-types",
+        "technical-mf056-relational-algebra",
+        "technical-mf056-database-creation",
+        "technical-mf056-tables",
+        "technical-mf056-indexes",
+        "technical-mf056-keys",
+        "technical-mf056-views",
+        "technical-mf056-database-forms",
+        "technical-mf056-database-functions",
+        "technical-mf056-stored-procedures",
+        "technical-mf056-triggers",
+        "technical-mf056-insert",
+        "technical-mf056-update",
+        "technical-mf056-delete",
+        "technical-mf056-table-relationships",
+        "technical-mf056-object-removal",
+        "technical-mf056-database-configuration",
+        "technical-mf056-select-syntax"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.1",
+      "literal": "CE4.1.1 Describir los diferentes tipos de sistemas de base de datos.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.1 Describir los diferentes tipos de sistemas de base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.2",
+      "literal": "CE4.1.2 Distinguir la diferencia entre registros, campos y datos.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.2 Distinguir la diferencia entre registros, campos y datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-records-fields-data"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.3",
+      "literal": "CE4.1.3 Describir el modelo Entidad-Relación.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.3 Describir el modelo Entidad-Relación."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-entity-relationship"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.4",
+      "literal": "CE4.1.4 Utilizar el modelo Entidad-Relación.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.4 Utilizar el modelo Entidad-Relación."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-entity-relationship"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.5",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.5",
+      "literal": "CE4.1.5 Describir gestores de base de datos.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.5 Describir gestores de base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-managers"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.6",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.6",
+      "literal": "CE4.1.6 Establecer modelo de datos seleccionado para la resolución del problema planteado. Entre los más comunes conocidos podemos encontrar: - Modelo relacional. - Modelo entidad-relación. - Modelo de datos jerárquico. - Modelo de datos en red.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.6 Establecer modelo de datos seleccionado para la resolución del problema planteado. Entre los más comunes conocidos podemos encontrar: - Modelo relacional. - Modelo entidad-relación. - Modelo de datos jerárquico. - Modelo de datos en red."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-data-model"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.7",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.7",
+      "literal": "CE4.1.7 Describir el Lenguaje de Marcas Extendido (XML).",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.7 Describir el Lenguaje de Marcas Extendido (XML)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-xml"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.8",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.8",
+      "literal": "CE4.1.8 Describir las reglas de normalización en el modelo de base de datos de las entidades definidas (Forma Normal de Boice Codd - FNBC). - Evitar la redundancia de los datos. - Evitar problemas de actualización de los datos en las tablas. - Proteger la integridad de los datos.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.8 Describir las reglas de normalización en el modelo de base de datos de las entidades definidas (Forma Normal de Boice Codd - FNBC). - Evitar la redundancia de los datos. - Evitar problemas de actualización de los datos en las tablas. - Proteger la integridad de los datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-normalization"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.9",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.9",
+      "literal": "CE4.1.9 Describir SQL.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.9 Describir SQL."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-sql-language"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.10",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.10",
+      "literal": "CE4.1.10 Describir las características del lenguaje de consultas SQL: - Tipos de datos. - Transact-SQL. - Lenguaje de Definición de Datos (DDL). - Lenguaje de Manipulación de Datos (DML). - Lenguaje de Control de Datos (DCL).",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.10 Describir las características del lenguaje de consultas SQL: - Tipos de datos. - Transact-SQL. - Lenguaje de Definición de Datos (DDL). - Lenguaje de Manipulación de Datos (DML). - Lenguaje de Control de Datos (DCL)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-statement-families",
+        "technical-mf056-transact-sql"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.11",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.11",
+      "literal": "CE4.1.11 Entender el álgebra relacional.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.11 Entender el álgebra relacional."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-relational-algebra"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.12",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.12",
+      "literal": "CE4.1.12 Aplicar las reglas de normalización en el modelo de base de datos de las entidades definidas (preferiblemente hasta el tercer nivel). - Evitar la redundancia de los datos. - Evitar problemas de actualización de los datos en las tablas. - Proteger la integridad de los datos.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.12 Aplicar las reglas de normalización en el modelo de base de datos de las entidades definidas (preferiblemente hasta el tercer nivel). - Evitar la redundancia de los datos. - Evitar problemas de actualización de los datos en las tablas. - Proteger la integridad de los datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-normalization"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.13",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.13",
+      "literal": "CE4.1.13 En un supuesto práctico, debidamente caracterizado: - Utilizar los diferentes tipos de datos que se aplican en una base de datos numéricos, carácter, fecha, lógico, etc. - Crear la base de datos. - Crear los objetos (tablas, índices o claves, consultas, formularios, funciones, procedimientos almacenados, disparador, etc.). - Realizar inserción de una o varias filas usando insert into. - Modificar una o varias filas usando Update . - Eliminar una o varias filas usando Delete . - Crear o eliminar índice utilizando create index o drop index. - Relacionar las tablas. - Eliminar objetos.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.13 En un supuesto práctico, debidamente caracterizado: - Utilizar los diferentes tipos de datos que se aplican en una base de datos numéricos, carácter, fecha, lógico, etc. - Crear la base de datos. - Crear los objetos (tablas, índices o claves, consultas, formularios, funciones, procedimientos almacenados, disparador, etc.). - Realizar inserción de una o varias filas usando insert into. - Modificar una o varias filas usando Update . - Eliminar una o varias filas usando Delete . - Crear o eliminar índice utilizando create index o drop index. - Relacionar las tablas. - Eliminar objetos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-data-types",
+        "technical-mf056-database-creation",
+        "technical-mf056-tables",
+        "technical-mf056-indexes",
+        "technical-mf056-keys",
+        "technical-mf056-views",
+        "technical-mf056-database-forms",
+        "technical-mf056-database-functions",
+        "technical-mf056-stored-procedures",
+        "technical-mf056-triggers",
+        "technical-mf056-insert",
+        "technical-mf056-update",
+        "technical-mf056-delete",
+        "technical-mf056-table-relationships",
+        "technical-mf056-object-removal",
+        "technical-mf056-select-syntax"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.1.14",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.1.14",
+      "literal": "CE4.1.14 Determinar la configuración de los dispositivos, procesos y espacio físico de acuerdo con las características del Sistema de Gestión de Base de Datos, Sistema Operativo, Hardware, necesidades de almacenamiento y requerimientos de servicio.",
+      "pdfPages": [
+        25
+      ],
+      "parts": [
+        {
+          "pdfPage": 25,
+          "text": "CE4.1.14 Determinar la configuración de los dispositivos, procesos y espacio físico de acuerdo con las características del Sistema de Gestión de Base de Datos, Sistema Operativo, Hardware, necesidades de almacenamiento y requerimientos de servicio."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-configuration"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-RA4.2",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA4.2",
+      "literal": "RA4.2: Diseñar diccionario de datos y documentación general para apoyar la gestión de administración de bases de datos, de acuerdo con el modelo establecido.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "RA4.2: Diseñar diccionario de datos y documentación general para apoyar la gestión de administración de bases de datos, de acuerdo con el modelo establecido."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-views",
+        "technical-mf056-database-functions",
+        "technical-mf056-stored-procedures",
+        "technical-mf056-data-dictionary",
+        "technical-mf056-dictionary-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.2.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.2.1",
+      "literal": "CE4.2.1 Fundamentar documentación de las propiedades de la base de datos.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.2.1 Fundamentar documentación de las propiedades de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-dictionary-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.2.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.2.2",
+      "literal": "CE4.2.2 Describir las funciones, los procedimientos almacenados y las vistas creadas en la base de datos según las características y datos de acuerdo con el modelo establecido.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.2.2 Describir las funciones, los procedimientos almacenados y las vistas creadas en la base de datos según las características y datos de acuerdo con el modelo establecido."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-views",
+        "technical-mf056-database-functions",
+        "technical-mf056-stored-procedures"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.2.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.2.3",
+      "literal": "CE4.2.3 Explicar las funciones, los procedimientos almacenados y las vistas creadas en la base de datos según las características y los datos, de acuerdo con el modelo establecido.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.2.3 Explicar las funciones, los procedimientos almacenados y las vistas creadas en la base de datos según las características y los datos, de acuerdo con el modelo establecido."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-views",
+        "technical-mf056-database-functions",
+        "technical-mf056-stored-procedures"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.2.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.2.4",
+      "literal": "CE4.2.4 Diseñar la estructura del diccionario de datos.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.2.4 Diseñar la estructura del diccionario de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-data-dictionary"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.2.5",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.2.5",
+      "literal": "CE4.2.5 En un supuesto práctico, debidamente caracterizado: - Crear los diccionarios de datos a cada una de las entidades de la base de datos. - Explicar los diccionarios de datos creados. - Elaborar la documentación necesaria a cada diccionario de datos, con las descripciones de lugar.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.2.5 En un supuesto práctico, debidamente caracterizado: - Crear los diccionarios de datos a cada una de las entidades de la base de datos. - Explicar los diccionarios de datos creados. - Elaborar la documentación necesaria a cada diccionario de datos, con las descripciones de lugar."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-data-dictionary",
+        "technical-mf056-dictionary-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-RA4.3",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA4.3",
+      "literal": "RA4.3: Crear consultas ( Queries ) de datos para apoyar el desarrollo de las aplicaciones, de acuerdo con los requerimientos del diseño establecido.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "RA4.3: Crear consultas ( Queries ) de datos para apoyar el desarrollo de las aplicaciones, de acuerdo con los requerimientos del diseño establecido."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-tables",
+        "technical-mf056-queries",
+        "technical-mf056-database-functions",
+        "technical-mf056-stored-procedures",
+        "technical-mf056-query-objective",
+        "technical-mf056-select-syntax",
+        "technical-mf056-query-clauses",
+        "technical-mf056-selection-query",
+        "technical-mf056-action-query",
+        "technical-mf056-union-query",
+        "technical-mf056-decision-query"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.3.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.3.1",
+      "literal": "CE4.3.1 Determinar el objetivo de las consultas ( Queries ) y sus relaciones con los datos (tablas, vistas), según los requerimientos establecidos en el diseño del modelo de datos asociado a la aplicación y al sistema de información.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.3.1 Determinar el objetivo de las consultas ( Queries ) y sus relaciones con los datos (tablas, vistas), según los requerimientos establecidos en el diseño del modelo de datos asociado a la aplicación y al sistema de información."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-query-objective"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.3.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.3.2",
+      "literal": "CE4.3.2 Describir las consultas ( Queries ) necesarias de acuerdo con los requerimientos establecidos en el diseño del modelo de datos asociado a la aplicación y al sistema de información establecidos.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.3.2 Describir las consultas ( Queries ) necesarias de acuerdo con los requerimientos establecidos en el diseño del modelo de datos asociado a la aplicación y al sistema de información establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-queries"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.3.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.3.3",
+      "literal": "CE4.3.3 Definir las consultas ( Queries ), funciones y los procedimientos almacenados que se operarán para el uso de los reportes o análisis de datos del sistema.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.3.3 Definir las consultas ( Queries ), funciones y los procedimientos almacenados que se operarán para el uso de los reportes o análisis de datos del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-queries",
+        "technical-mf056-database-functions",
+        "technical-mf056-stored-procedures"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.3.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.3.4",
+      "literal": "CE4.3.4 Describir select y su sintaxis.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.3.4 Describir select y su sintaxis."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-tables",
+        "technical-mf056-select-syntax"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.3.5",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.3.5",
+      "literal": "CE4.3.5 Describir cada una de las clausulas ( order by, distinct/all, top, where, group by ).",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.3.5 Describir cada una de las clausulas ( order by, distinct/all, top, where, group by )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-query-clauses"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.3.6",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.3.6",
+      "literal": "CE4.3.6 Crear consultas utilizando la sentencia select combinada con las clausulas ( from, order by, distinct/all, top, where, group by ).",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.3.6 Crear consultas utilizando la sentencia select combinada con las clausulas ( from, order by, distinct/all, top, where, group by )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-queries",
+        "technical-mf056-query-clauses"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.3.7",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.3.7",
+      "literal": "CE4.3.7 En un supuesto práctico, debidamente caracterizado, en la creación de consultas: - Crear consultas usando diferentes criterios de selección (filtrar, organizar). - Crear consultas usando diferentes criterios de acción (creación, eliminación, actualización). - Crear consultas multitablas mediante el operador unión. - Crear consultas para apoyar la toma de decisiones.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.3.7 En un supuesto práctico, debidamente caracterizado, en la creación de consultas: - Crear consultas usando diferentes criterios de selección (filtrar, organizar). - Crear consultas usando diferentes criterios de acción (creación, eliminación, actualización). - Crear consultas multitablas mediante el operador unión. - Crear consultas para apoyar la toma de decisiones."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-selection-query",
+        "technical-mf056-action-query",
+        "technical-mf056-union-query",
+        "technical-mf056-decision-query"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-RA4.4",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA4.4",
+      "literal": "RA4.4: Proponer estrategia de alta disponibilidad de los servicios de bases de datos para asegurar la continuidad del negocio, cumpliendo con los requerimientos establecidos.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "RA4.4: Proponer estrategia de alta disponibilidad de los servicios de bases de datos para asegurar la continuidad del negocio, cumpliendo con los requerimientos establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-scope",
+        "technical-mf056-availability-strategy",
+        "technical-mf056-availability-values"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.4.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.4.1",
+      "literal": "CE4.4.1 Determinar el alcance de la alta disponibilidad y tolerancia a fallos de los servicios de bases de datos de acuerdo con los requerimientos establecidos y los recursos presentes.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.4.1 Determinar el alcance de la alta disponibilidad y tolerancia a fallos de los servicios de bases de datos de acuerdo con los requerimientos establecidos y los recursos presentes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-scope"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.4.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.4.2",
+      "literal": "CE4.4.2 Describir la estrategia de alta disponibilidad de base datos, según los recursos disponibles y los requerimientos establecidos: - Failover Clustering. - Real Application Clustering. - Database Mirroring. - Database Replication. - Log Shipping. - Always On Availability Groups.",
+      "pdfPages": [
+        26
+      ],
+      "parts": [
+        {
+          "pdfPage": 26,
+          "text": "CE4.4.2 Describir la estrategia de alta disponibilidad de base datos, según los recursos disponibles y los requerimientos establecidos: - Failover Clustering. - Real Application Clustering. - Database Mirroring. - Database Replication. - Log Shipping. - Always On Availability Groups."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-strategy"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.4.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.4.3",
+      "literal": "CE4.4.3 Determinar la estrategia adecuada al escenario planteado de acuerdo con los requerimientos establecidos y recursos presentes. Los valores comunes de disponibilidad, típicamente enunciado como número de \"nueves\" para sistemas altamente disponibles, son: - 99,9% = 43.8 minutos/mes u 8,76 horas/año (\"tres nueves\"). - 99,99% = 4.38 minutos/mes o 52.6 minutos/año (\"cuatro nueves\"). - 99,999% = 0.44 minutos/mes o 5.26 minutos/año (\"cinco nueves\").",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "CE4.4.3 Determinar la estrategia adecuada al escenario planteado de acuerdo con los requerimientos establecidos y recursos presentes. Los valores comunes de disponibilidad, típicamente enunciado como número de \"nueves\" para sistemas altamente disponibles, son: - 99,9% = 43.8 minutos/mes u 8,76 horas/año (\"tres nueves\"). - 99,99% = 4.38 minutos/mes o 52.6 minutos/año (\"cuatro nueves\"). - 99,999% = 0.44 minutos/mes o 5.26 minutos/año (\"cinco nueves\")."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-strategy",
+        "technical-mf056-availability-values"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-CE4.4.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE4.4.4",
+      "literal": "CE4.4.4 En un supuesto práctico, debidamente caracterizado en la gestión de alta disponibilidad: - Analizar y determinar estrategia a utilizar según requerimientos de alta disponibilidad, hardware y software . - Aplicar estrategia de alta disponibilidad según selección y requerimiento.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "CE4.4.4 En un supuesto práctico, debidamente caracterizado en la gestión de alta disponibilidad: - Analizar y determinar estrategia a utilizar según requerimientos de alta disponibilidad, hardware y software . - Aplicar estrategia de alta disponibilidad según selección y requerimiento."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-strategy"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-c-databases",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Base de datos. - Tipos de bases de datos. - Gestores de bases de datos. - Modelo entidad/relación. Archivo. - Registro. - Campos. - Datos (tipos de datos). Información. Tablas. - Índice y clave. - Vistas. - Consultas ( query ). - Funciones. - Relaciones. SQL. - Transact-SQL (DML, DDL, DCL). - Sentencias o comandos. - Cláusulas. - Sentencia de definición de datos (DDL).",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Base de datos. - Tipos de bases de datos. - Gestores de bases de datos. - Modelo entidad/relación. Archivo. - Registro. - Campos. - Datos (tipos de datos). Información. Tablas. - Índice y clave. - Vistas. - Consultas ( query ). - Funciones. - Relaciones. SQL. - Transact-SQL (DML, DDL, DCL). - Sentencias o comandos. - Cláusulas. - Sentencia de definición de datos (DDL)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-records-fields-data",
+        "technical-mf056-transact-sql",
+        "technical-mf056-keys",
+        "technical-mf056-table-relationships"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-c-dml",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Sentencias de manipulación de datos (DML). - Insert . - Select. - Update. - Delete.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Sentencias de manipulación de datos (DML). - Insert . - Select. - Update. - Delete."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-c-queries-dictionary",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Consultas ( query ). - Procedimientos almacenados. - Disparadores ( Triggers ). - Funciones. Diccionario de datos. - Nombre. - Tipo de datos. - Tamaño del campo. - Alias. - Contenido. - Organización. Consultas de selección. - Filtrar (operadores: de relación, lógicos, aritméticos, etc.). - Organizar ( order bye, distinct/all, Group by, Having ). Criterios de acceso a datos. Consultas de acción.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Consultas ( query ). - Procedimientos almacenados. - Disparadores ( Triggers ). - Funciones. Diccionario de datos. - Nombre. - Tipo de datos. - Tamaño del campo. - Alias. - Contenido. - Organización. Consultas de selección. - Filtrar (operadores: de relación, lógicos, aritméticos, etc.). - Organizar ( order bye, distinct/all, Group by, Having ). Criterios de acceso a datos. Consultas de acción."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-triggers",
+        "technical-mf056-data-dictionary",
+        "technical-mf056-query-clauses"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-c-availability",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Alta disponibilidad. - Failover Clustering. - Real Application Clustering. - Database Mirroring. - Database Replication. - Log shipping. - Always On Availability Groups. Características. Confiabilidad. Ventajas y desventajas.",
+      "pdfPages": [
+        28,
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Alta disponibilidad. - Failover Clustering. - Real Application Clustering."
+        },
+        {
+          "pdfPage": 29,
+          "text": "- Database Mirroring. - Database Replication. - Log shipping. - Always On Availability Groups. Características. Confiabilidad. Ventajas y desventajas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-strategy"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-database-types",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de tipos de bases de datos.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Identificación de tipos de bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-managers-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los gestores de bases de datos para su implementación.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Identificación de los gestores de bases de datos para su implementación."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-managers"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-managers-functions",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Diferenciación y funcionalidad de gestores de bases de datos.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Diferenciación y funcionalidad de gestores de bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-managers"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-feasibility",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Determinación de factibilidad dependiendo de la necesidad y configuración de los dispositivos.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Determinación de factibilidad dependiendo de la necesidad y configuración de los dispositivos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-configuration"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-entity-relationship",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Utilización del modelo entidad/relación.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Utilización del modelo entidad/relación."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-entity-relationship"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-data-types",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Comparación de diferentes tipos de datos que conforman la información.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Comparación de diferentes tipos de datos que conforman la información."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-data-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-database-structure",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Estructura básica de una base de datos.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Estructura básica de una base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-structure"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-statement-types",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Clasificación de los comandos o sentencias (DML, DDL, DCL).",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Clasificación de los comandos o sentencias (DML, DDL, DCL)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-statement-families"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-statements-clauses",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Comparación entre sentencias y cláusulas.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Comparación entre sentencias y cláusulas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-statements-clauses"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-database-creation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de bases de datos, tablas, índices, funciones, procedimientos.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Creación de bases de datos, tablas, índices, funciones, procedimientos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-database-creation",
+        "technical-mf056-stored-procedures"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-structure-changes",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Realización de cambios en la estructura de la base de datos (modificar, agregar, eliminar).",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Realización de cambios en la estructura de la base de datos (modificar, agregar, eliminar)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-object-removal"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-normalization",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Sigue las reglas de normalización para evitar la redundancia de datos.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Sigue las reglas de normalización para evitar la redundancia de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-normalization"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-objects",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de los diferentes objetos que se manipularán en la base de datos (tablas, relación, vistas y formularios).",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Creación de los diferentes objetos que se manipularán en la base de datos (tablas, relación, vistas y formularios)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-views",
+        "technical-mf056-database-forms"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-data-maintenance",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de mantenimiento a los datos en la base de datos (agregar, modificar, eliminar, visualizar).",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Aplicación de mantenimiento a los datos en la base de datos (agregar, modificar, eliminar, visualizar)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-insert",
+        "technical-mf056-update"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-document-database",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los criterios necesarios para desarrollar y diseñar una base de datos de gestión documental.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Identificación de los criterios necesarios para desarrollar y diseñar una base de datos de gestión documental."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-document-database"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-institutional-processes",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Procesos institucionales, sus principales necesidades y propuestasde uso de bases de datos.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Procesos institucionales, sus principales necesidades y propuestasde uso de bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-institutional-needs"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-query-type",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Tipo de consulta a crear según la información solicitada.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Tipo de consulta a crear según la información solicitada."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-queries"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-query-objective",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Determinación del objetivo de las consultas.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Determinación del objetivo de las consultas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-query-objective"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-data-organization",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Organización de los datos a partir de un criterio específico o solicitud de información.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Organización de los datos a partir de un criterio específico o solicitud de información."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-selection-query"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-query-maintenance",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de mantenimiento a la base de datos según los resultados de la consulta ( update, insert, delete, select ).",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Aplicación de mantenimiento a la base de datos según los resultados de la consulta ( update, insert, delete, select )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-query-maintenance"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-tables",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación o eliminación de tablas ( Create, drop ).",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Creación o eliminación de tablas ( Create, drop )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-tables"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-record-deletion",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Eliminación de registros.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Eliminación de registros."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-delete"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-access",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de los criterios de acceso a datos: - Creación usuarios y roles. - Login. - Niveles de acceso. - Seguridad de acceso.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Aplicación de los criterios de acceso a datos: - Creación usuarios y roles. - Login. - Niveles de acceso. - Seguridad de acceso."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-users-roles",
+        "technical-mf056-database-login",
+        "technical-mf056-access-levels",
+        "technical-mf056-access-security"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-action-queries",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de consultas de acción: - Create, drop, delete. - Actualización ( Update ). - De unión interna ( Select … from … inner join … on … ) - De unión externa ( select … from … where … union select … .from … where ). - Referencias cruzadas ( join, Inner join, union, group by ).",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Aplicación de consultas de acción: - Create, drop, delete. - Actualización ( Update ). - De unión interna ( Select … from … inner join … on … ) - De unión externa ( select … from … where … union select … .from … where ). - Referencias cruzadas ( join, Inner join, union, group by )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-action-query",
+        "technical-mf056-inner-join",
+        "technical-mf056-union-query"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-availability",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Alta disponibilidad y tolerancia a fallos de los servicios de la base de datos.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Alta disponibilidad y tolerancia a fallos de los servicios de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-scope"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-availability-selection",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Selección de la estrategia a utilizar según los recursos disponibles y los requerimientos definidos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Selección de la estrategia a utilizar según los recursos disponibles y los requerimientos definidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-strategy"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-availability-feasibility",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Demostración de la factibilidad de la estrategia seleccionada y explicación de por qué descarta a las demás.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Demostración de la factibilidad de la estrategia seleccionada y explicación de por qué descarta a las demás."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-feasibility"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-p-availability-application",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de la estrategia seleccionada según los recursos disponibles y requerimientos establecidos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Aplicación de la estrategia seleccionada según los recursos disponibles y requerimientos establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf056-availability-strategy"
+      ]
+    },
+    {
+      "id": "ifc006-mf056-a-manager-usefulness",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la utilidad de un sistema gestor de bases de datos.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Valoración de la utilidad de un sistema gestor de bases de datos."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-organization",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración y reconocimiento y de las técnicas de organización y gestión.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Valoración y reconocimiento y de las técnicas de organización y gestión."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-distributed-usefulness",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la utilidad de las bases de datos distribuidas.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Valoración de la utilidad de las bases de datos distribuidas."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-adaptation",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Asimilación para adaptarse a nuevas situaciones.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Asimilación para adaptarse a nuevas situaciones."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-security-interest",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Interés por el cumplimiento de los requisitos de seguridad.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Interés por el cumplimiento de los requisitos de seguridad."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-query-options",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de las ventajas e inconvenientes de las distintas opciones válidas para llevar a cabo una consulta determinada.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Valoración de las ventajas e inconvenientes de las distintas opciones válidas para llevar a cabo una consulta determinada."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-risk-prevention",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de normas de seguridad y prevención de riesgos laborales.",
+      "pdfPages": [
+        27
+      ],
+      "parts": [
+        {
+          "pdfPage": 27,
+          "text": "Valoración de normas de seguridad y prevención de riesgos laborales."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-analysis",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Disposición al desarrollo de la capacidad de análisis y de síntesis.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Disposición al desarrollo de la capacidad de análisis y de síntesis."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-integrity",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la importancia que tiene en un sistema informático la integridad y seguridad de los datos.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Valoración de la importancia que tiene en un sistema informático la integridad y seguridad de los datos."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-a-collection",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de los instrumentos en la recopilación de información.",
+      "pdfPages": [
+        28
+      ],
+      "parts": [
+        {
+          "pdfPage": 28,
+          "text": "Valoración de los instrumentos en la recopilación de información."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-m-prior",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Detección de conocimientos, capacidades y competencias del estudiante sobre programa de aplicación relacionada con base de datos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Detección de conocimientos, capacidades y competencias del estudiante sobre programa de aplicación relacionada con base de datos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-m-dictionary-practice",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de prácticas en grupos reducidos, en donde el estudiante crea diccionarios de datos a cada una de las entidades de la base de datos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Realización de prácticas en grupos reducidos, en donde el estudiante crea diccionarios de datos a cada una de las entidades de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-m-database-project",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización proyecto sobre la elaboración y modificación de bases de datos y los diferentes objetos que la componen.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Realización proyecto sobre la elaboración y modificación de bases de datos y los diferentes objetos que la componen."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-m-visits",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Visita del estudiante a empresas de su entorno para que analicen sus necesidades y diseñen bases de datos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Visita del estudiante a empresas de su entorno para que analicen sus necesidades y diseñen bases de datos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-m-laboratory",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de prácticas en el laboratorio de informática relacionado con programa de aplicación de base de datos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Realización de prácticas en el laboratorio de informática relacionado con programa de aplicación de base de datos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf056-m-internet",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Utilización del internet para la investigación, con el entorno de base de datos, tanto en el diseño como para la implementación.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "Utilización del internet para la investigación, con el entorno de base de datos, tanto en el diseño como para la implementación."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "database-types",
+      "grade": 4,
+      "label": "Tipos de bases de datos",
+      "match": "tipos? de bases? de datos",
+      "relation": "las características del tipo de base de datos y la organización de la información descrita en la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.1",
+        "ifc006-mf056-p-database-types",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "records-fields-data",
+      "grade": 4,
+      "label": "Registros, campos y datos",
+      "match": "registros?,? campos? y datos",
+      "relation": "la distinción entre cada registro, sus campos y los valores de la tabla dada",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.2",
+        "ifc006-mf056-c-databases",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "entity-relationship",
+      "grade": 4,
+      "label": "Modelo entidad-relación",
+      "match": "modelo entidad[ -]relacion",
+      "relation": "la correspondencia entre entidades, atributos, relaciones y requisitos del caso",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.3",
+        "ifc006-mf056-CE4.1.4",
+        "ifc006-mf056-p-entity-relationship",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "database-managers",
+      "grade": 4,
+      "label": "Gestores de bases de datos",
+      "match": "gestores? de bases? de datos",
+      "relation": "las funciones de administración de datos del gestor descritas en la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.5",
+        "ifc006-mf056-p-managers-identification",
+        "ifc006-mf056-p-managers-functions",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "data-model",
+      "grade": 4,
+      "label": "Modelo de datos",
+      "match": "modelo de datos (?:relacional|jerarquico|en red)",
+      "relation": "la organización de los datos y sus vínculos en el modelo solicitado, de acuerdo con los requisitos del caso",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.6",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25
+      ],
+      "facets": [
+        {
+          "id": "relational",
+          "match": "relacional",
+          "label": "Modelo de datos relacional",
+          "relation": "la organización en tablas y la correspondencia entre sus claves y los requisitos del caso"
+        },
+        {
+          "id": "hierarchical",
+          "match": "jerarquico",
+          "label": "Modelo de datos jerárquico",
+          "relation": "la estructura de árbol y los vínculos entre padre e hijos de acuerdo con los requisitos del caso"
+        },
+        {
+          "id": "network",
+          "match": "en red",
+          "label": "Modelo de datos en red",
+          "relation": "la organización de registros y sus múltiples vínculos de acuerdo con los requisitos del caso"
+        }
+      ]
+    },
+    {
+      "id": "xml",
+      "grade": 4,
+      "label": "Documento XML",
+      "match": "\\bxml\\b",
+      "relation": "la correspondencia entre los elementos, atributos y anidamiento del documento XML y la estructura solicitada",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.7",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25
+      ]
+    },
+    {
+      "id": "normalization",
+      "grade": 4,
+      "label": "Normalización del modelo",
+      "match": "normalizacion|boyce[ -]codd|formas? normales?",
+      "relation": "la correspondencia entre las dependencias, claves y descomposición de las relaciones y la forma normal expresamente solicitada",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.8",
+        "ifc006-mf056-CE4.1.12",
+        "ifc006-mf056-p-normalization",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "sql-language",
+      "grade": 4,
+      "label": "Lenguaje SQL",
+      "match": "lenguaje sql",
+      "relation": "la función del lenguaje SQL en las operaciones sobre datos descritas por el ejemplo dado",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.9",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25
+      ]
+    },
+    {
+      "id": "statement-families",
+      "grade": 4,
+      "label": "Sentencias DDL, DML y DCL",
+      "match": "sentencias? sql",
+      "relation": "la función de cada sentencia dada en la definición, manipulación o control de datos",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.10",
+        "ifc006-mf056-p-statement-types",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ],
+      "requires": "\\b(?:ddl|dml|dcl)\\b"
+    },
+    {
+      "id": "transact-sql",
+      "grade": 4,
+      "label": "Transact-SQL",
+      "match": "transact[ -]sql",
+      "relation": "las características de Transact-SQL que se reconocen en los ejemplos de la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.10",
+        "ifc006-mf056-c-databases",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "data-types",
+      "grade": 4,
+      "label": "Tipos de datos",
+      "match": "tipos? de datos",
+      "relation": "la correspondencia entre el tipo de cada campo y la información que debe conservar el modelo",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-data-types",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "relational-algebra",
+      "grade": 4,
+      "label": "Álgebra relacional",
+      "match": "algebra relacional",
+      "relation": "la relación entre las operaciones del álgebra relacional, las relaciones de entrada y el resultado del ejemplo",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.11",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25
+      ]
+    },
+    {
+      "id": "database-creation",
+      "grade": 4,
+      "label": "Base de datos de práctica",
+      "match": "crea (?:la|una) base de datos",
+      "relation": "la correspondencia entre la base de datos creada y los requisitos de estructura y almacenamiento proporcionados",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-database-creation",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "tables",
+      "grade": 4,
+      "label": "Tabla del modelo",
+      "match": "tablas?",
+      "relation": "la correspondencia entre los campos, tipos y restricciones de la tabla y el modelo dado",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-tables",
+        "ifc006-mf056-CE4.3.4",
+        "ifc006-mf056-RA4.1",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        25,
+        26,
+        28
+      ],
+      "exclude": "\\b(?:inner join|relaciona)\\b|registros?,? campos? y datos|clausula|indice|claves? de la tabla"
+    },
+    {
+      "id": "indexes",
+      "grade": 4,
+      "label": "Índice de la tabla",
+      "match": "indices?",
+      "relation": "la correspondencia entre el índice expresamente indicado, sus campos y la necesidad de acceso descrita",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25
+      ],
+      "facets": [
+        {
+          "id": "removal",
+          "match": "elimin|drop index",
+          "label": "Índice eliminado",
+          "relation": "la ausencia del índice indicado tras su eliminación y la conservación de los demás objetos de la base de datos de práctica"
+        }
+      ]
+    },
+    {
+      "id": "keys",
+      "grade": 4,
+      "label": "Claves del modelo",
+      "match": "claves?",
+      "relation": "la correspondencia entre las claves, unicidad y referencias del modelo y las reglas proporcionadas",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-c-databases",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ],
+      "exclude": "\\binner join\\b|relaciona"
+    },
+    {
+      "id": "views",
+      "grade": 4,
+      "label": "Vista de la base de datos",
+      "match": "vistas?",
+      "relation": "la correspondencia entre los datos y restricciones de la vista y la información requerida por el caso",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-objects",
+        "ifc006-mf056-CE4.2.2",
+        "ifc006-mf056-CE4.2.3",
+        "ifc006-mf056-RA4.1",
+        "ifc006-mf056-RA4.2"
+      ],
+      "pages": [
+        25,
+        26,
+        28
+      ]
+    },
+    {
+      "id": "queries",
+      "grade": 4,
+      "label": "Consulta SQL",
+      "match": "consultas?|queries",
+      "relation": "la correspondencia entre los datos consultados, las condiciones del modelo y la información solicitada",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.6",
+        "ifc006-mf056-p-query-type",
+        "ifc006-mf056-CE4.3.2",
+        "ifc006-mf056-CE4.3.3",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        26,
+        28
+      ]
+    },
+    {
+      "id": "database-forms",
+      "grade": 4,
+      "label": "Formulario de datos",
+      "match": "formularios?",
+      "relation": "la correspondencia entre los campos y controles del formulario y las reglas de captura dadas",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-objects",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        28
+      ]
+    },
+    {
+      "id": "database-functions",
+      "grade": 4,
+      "label": "Función de la base de datos",
+      "match": "funcion(?:es)?",
+      "relation": "la correspondencia entre los parámetros, operaciones y resultado de la función y los requisitos dados",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-CE4.2.2",
+        "ifc006-mf056-CE4.2.3",
+        "ifc006-mf056-CE4.3.3",
+        "ifc006-mf056-RA4.1",
+        "ifc006-mf056-RA4.2",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        25,
+        26
+      ],
+      "requires": "base de datos|modelo de datos|sistema ficticio",
+      "exclude": "gestores? de bases? de datos|segun su funcion"
+    },
+    {
+      "id": "stored-procedures",
+      "grade": 4,
+      "label": "Procedimiento almacenado",
+      "match": "procedimientos? almacenados?",
+      "relation": "la correspondencia entre los parámetros, operaciones y efectos del procedimiento almacenado y los requisitos dados",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-database-creation",
+        "ifc006-mf056-CE4.2.2",
+        "ifc006-mf056-CE4.2.3",
+        "ifc006-mf056-CE4.3.3",
+        "ifc006-mf056-RA4.1",
+        "ifc006-mf056-RA4.2",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "triggers",
+      "grade": 4,
+      "label": "Disparador de datos",
+      "match": "disparador(?:es)?|triggers?",
+      "relation": "la correspondencia entre el evento, las condiciones y la acción del disparador y las reglas dadas",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-c-queries-dictionary",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        28
+      ]
+    },
+    {
+      "id": "insert",
+      "grade": 4,
+      "label": "Inserción de filas",
+      "match": "\\binsert into\\b|inserta[^.;]*filas",
+      "relation": "la incorporación de las filas ficticias expresamente dadas, respetando los campos y restricciones de la tabla",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-data-maintenance",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        28
+      ],
+      "suppresses": [
+        "tables"
+      ]
+    },
+    {
+      "id": "update",
+      "grade": 4,
+      "label": "Actualización de filas",
+      "match": "\\bupdate\\b",
+      "relation": "la modificación de los valores expresamente solicitados solo en las filas que cumplen la condición dada",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-data-maintenance",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        28
+      ]
+    },
+    {
+      "id": "delete",
+      "grade": 4,
+      "label": "Eliminación de registros",
+      "match": "\\bdelete\\b",
+      "relation": "la eliminación únicamente de los registros ficticios que cumplen la condición solicitada, conservando los demás",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-record-deletion",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        28
+      ],
+      "suppresses": [
+        "tables"
+      ]
+    },
+    {
+      "id": "table-relationships",
+      "grade": 4,
+      "label": "Relaciones entre tablas",
+      "match": "relaciona[^.;]*tablas",
+      "relation": "la correspondencia entre las claves y restricciones de las relaciones y el modelo proporcionado",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-c-databases",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ],
+      "suppresses": [
+        "tables",
+        "keys"
+      ]
+    },
+    {
+      "id": "object-removal",
+      "grade": 4,
+      "label": "Eliminación de objetos",
+      "match": "elimina[^.;]*objetos",
+      "relation": "la eliminación solo de los objetos de práctica expresamente indicados, conservando los restantes",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-p-structure-changes",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "database-configuration",
+      "grade": 4,
+      "label": "Configuración del gestor",
+      "match": "configuracion[^.;]*(?:dispositivos|procesos|espacio fisico)",
+      "relation": "la correspondencia entre los dispositivos, procesos y espacio previstos y los recursos y necesidades dados",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.1.14",
+        "ifc006-mf056-p-feasibility",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "data-dictionary",
+      "grade": 4,
+      "label": "Diccionario de datos",
+      "match": "diccionarios? de datos",
+      "relation": "la correspondencia entre las propiedades solicitadas de los campos y el modelo de datos proporcionado",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.2.4",
+        "ifc006-mf056-c-queries-dictionary",
+        "ifc006-mf056-CE4.2.5",
+        "ifc006-mf056-RA4.2"
+      ],
+      "pages": [
+        26,
+        28
+      ],
+      "facets": [
+        {
+          "id": "name",
+          "match": "\\bnombres?\\b",
+          "label": "Nombre en el diccionario",
+          "relation": "la correspondencia entre el identificador del campo y su nombre en el modelo dado"
+        },
+        {
+          "id": "type",
+          "match": "\\btipos?\\b",
+          "label": "Tipo en el diccionario",
+          "relation": "la correspondencia entre el tipo del campo y los valores admitidos por el modelo dado"
+        },
+        {
+          "id": "size",
+          "match": "\\btamanos?\\b",
+          "label": "Tamaño en el diccionario",
+          "relation": "la correspondencia entre la capacidad del campo y el tamaño especificado en el modelo dado"
+        },
+        {
+          "id": "alias",
+          "match": "\\balias\\b",
+          "label": "Alias en el diccionario",
+          "relation": "la correspondencia entre el nombre alternativo y el campo al que designa en el modelo dado"
+        },
+        {
+          "id": "content",
+          "match": "\\bcontenidos?\\b",
+          "label": "Contenido en el diccionario",
+          "relation": "el significado de los valores del campo de acuerdo con su contenido en el modelo dado"
+        },
+        {
+          "id": "organization",
+          "match": "\\borganizacion\\b",
+          "label": "Organización en el diccionario",
+          "relation": "la organización de los campos y sus relaciones de acuerdo con el modelo dado"
+        }
+      ]
+    },
+    {
+      "id": "dictionary-documentation",
+      "grade": 4,
+      "label": "Documentación del diccionario",
+      "match": "documentacion[^.;]*diccionarios? de datos",
+      "relation": "la fidelidad de la documentación a las propiedades y campos del diccionario dado",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.2.1",
+        "ifc006-mf056-CE4.2.5",
+        "ifc006-mf056-RA4.2"
+      ],
+      "pages": [
+        26
+      ],
+      "suppresses": [
+        "data-dictionary"
+      ]
+    },
+    {
+      "id": "query-objective",
+      "grade": 4,
+      "label": "Objetivo de la consulta",
+      "match": "objetivo de la consulta",
+      "relation": "la relación entre el objetivo de información, las tablas o vistas disponibles y el resultado requerido",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.1",
+        "ifc006-mf056-p-query-objective",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        26,
+        28
+      ],
+      "suppresses": [
+        "queries",
+        "tables",
+        "views"
+      ]
+    },
+    {
+      "id": "select-syntax",
+      "grade": 4,
+      "label": "Sintaxis de SELECT",
+      "match": "sentencia select",
+      "relation": "la correspondencia entre las partes de la sentencia SELECT y su función en la consulta proporcionada",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.4",
+        "ifc006-mf056-CE4.1.13",
+        "ifc006-mf056-RA4.3",
+        "ifc006-mf056-RA4.1"
+      ],
+      "pages": [
+        25,
+        26
+      ],
+      "suppresses": [
+        "queries"
+      ]
+    },
+    {
+      "id": "query-clauses",
+      "grade": 4,
+      "label": "Cláusula SQL solicitada",
+      "match": "clausula (?:from|order by|distinct|all|top|where|group by|having)",
+      "relation": "el efecto de la cláusula solicitada sobre los datos y resultados de la consulta dada",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.6",
+        "ifc006-mf056-CE4.3.5",
+        "ifc006-mf056-c-queries-dictionary",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        26,
+        28
+      ],
+      "suppresses": [
+        "queries"
+      ],
+      "facets": [
+        {
+          "id": "from",
+          "label": "Cláusula FROM",
+          "match": "\\bfrom\\b",
+          "relation": "el origen de los datos en las tablas o vistas indicadas para la consulta"
+        },
+        {
+          "id": "order-by",
+          "label": "Cláusula ORDER BY",
+          "match": "\\border by\\b",
+          "relation": "el orden de las filas del resultado según los campos y sentido de ordenación dados"
+        },
+        {
+          "id": "distinct",
+          "label": "Cláusula DISTINCT",
+          "match": "\\bdistinct\\b",
+          "relation": "la eliminación de filas duplicadas del resultado según las columnas seleccionadas"
+        },
+        {
+          "id": "all",
+          "label": "Cláusula ALL",
+          "match": "\\ball\\b",
+          "relation": "la conservación de las filas duplicadas del resultado según la consulta dada"
+        },
+        {
+          "id": "top",
+          "label": "Cláusula TOP",
+          "match": "\\btop\\b",
+          "relation": "la limitación de filas del resultado según la cantidad y orden expresamente dados"
+        },
+        {
+          "id": "where",
+          "label": "Cláusula WHERE",
+          "match": "\\bwhere\\b",
+          "relation": "el filtrado de filas según la condición dada"
+        },
+        {
+          "id": "group-by",
+          "label": "Cláusula GROUP BY",
+          "match": "\\bgroup by\\b",
+          "relation": "la agrupación de las filas por los campos indicados y su relación con los agregados solicitados"
+        },
+        {
+          "id": "having",
+          "label": "Cláusula HAVING",
+          "match": "\\bhaving\\b",
+          "relation": "el filtrado de los grupos según la condición indicada sobre los resultados agrupados"
+        }
+      ]
+    },
+    {
+      "id": "selection-query",
+      "grade": 4,
+      "label": "Consulta de selección",
+      "match": "consulta de seleccion",
+      "relation": "la correspondencia entre el filtro y la organización de los datos y los requisitos de información dados",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.7",
+        "ifc006-mf056-p-data-organization",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        26,
+        28
+      ],
+      "suppresses": [
+        "queries"
+      ]
+    },
+    {
+      "id": "action-query",
+      "grade": 4,
+      "label": "Consulta de acción",
+      "match": "consulta de accion",
+      "relation": "la correspondencia entre la acción y los cambios de datos expresamente solicitados, conservando los datos ajenos a la condición",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.7",
+        "ifc006-mf056-p-action-queries",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        26,
+        28
+      ],
+      "suppresses": [
+        "queries"
+      ]
+    },
+    {
+      "id": "inner-join",
+      "grade": 4,
+      "label": "Consulta INNER JOIN",
+      "match": "inner join",
+      "relation": "la correspondencia entre las claves de unión y las filas coincidentes que debe obtener la consulta del modelo",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-action-queries"
+      ],
+      "pages": [
+        28
+      ],
+      "suppresses": [
+        "queries",
+        "tables",
+        "keys"
+      ]
+    },
+    {
+      "id": "union-query",
+      "grade": 4,
+      "label": "Consulta UNION",
+      "match": "\\bunion\\b",
+      "relation": "la correspondencia entre las columnas compatibles de los resultados combinados y las filas que debe producir UNION según la consigna",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.7",
+        "ifc006-mf056-p-action-queries",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        26,
+        28
+      ],
+      "suppresses": [
+        "queries"
+      ]
+    },
+    {
+      "id": "decision-query",
+      "grade": 4,
+      "label": "Consulta para la decisión",
+      "match": "consulta[^.;]*decision",
+      "relation": "la correspondencia entre la información obtenida y la necesidad de decisión del caso",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.3.7",
+        "ifc006-mf056-RA4.3"
+      ],
+      "pages": [
+        26
+      ],
+      "suppresses": [
+        "queries"
+      ]
+    },
+    {
+      "id": "document-database",
+      "grade": 4,
+      "label": "Base de gestión documental",
+      "match": "base de datos de gestion documental",
+      "relation": "la relación entre los criterios de diseño y los documentos, usos y necesidades del caso ficticio",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-document-database"
+      ],
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "institutional-needs",
+      "grade": 4,
+      "label": "Necesidades de información",
+      "match": "procesos y necesidades de informacion",
+      "relation": "la relación entre los procesos de la institución ficticia, sus necesidades de información y el uso propuesto de la base de datos",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-institutional-processes"
+      ],
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "users-roles",
+      "grade": 4,
+      "label": "Usuarios y roles de práctica",
+      "match": "usuarios y roles",
+      "relation": "la correspondencia entre los usuarios y roles ficticios y los permisos expresamente dados",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-access"
+      ],
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "database-login",
+      "grade": 4,
+      "label": "Acceso de prueba",
+      "match": "\\blogin\\b",
+      "relation": "la correspondencia entre el acceso de prueba y las reglas de identificación y autenticación proporcionadas",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-access"
+      ],
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "access-levels",
+      "grade": 4,
+      "label": "Niveles de acceso",
+      "match": "niveles? de acceso",
+      "relation": "la correspondencia entre cada nivel y los permisos proporcionados para los datos ficticios",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-access"
+      ],
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "access-security",
+      "grade": 4,
+      "label": "Seguridad de acceso",
+      "match": "seguridad de acceso",
+      "relation": "la correspondencia entre los controles aplicados y la política de acceso a los datos ficticios dada",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-access"
+      ],
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "availability-scope",
+      "grade": 4,
+      "label": "Alcance de la disponibilidad",
+      "match": "alcance[^.;]*(?:alta disponibilidad|tolerancia a fallos)",
+      "relation": "la delimitación de los servicios y fallos contemplados de acuerdo con los requisitos del escenario ficticio",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.4.1",
+        "ifc006-mf056-p-availability",
+        "ifc006-mf056-RA4.4"
+      ],
+      "pages": [
+        26,
+        28
+      ]
+    },
+    {
+      "id": "availability-strategy",
+      "grade": 4,
+      "label": "Estrategia de disponibilidad",
+      "match": "estrategia[^.;]*alta disponibilidad|alta disponibilidad[^.;]*estrategia|failover clustering|real application clustering|database mirroring|database replication|log shipping|always on availability groups",
+      "relation": "la correspondencia entre el funcionamiento de la estrategia solicitada y los recursos y requisitos de disponibilidad proporcionados",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.4.2",
+        "ifc006-mf056-c-availability",
+        "ifc006-mf056-CE4.4.3",
+        "ifc006-mf056-p-availability-selection",
+        "ifc006-mf056-CE4.4.4",
+        "ifc006-mf056-p-availability-application",
+        "ifc006-mf056-RA4.4"
+      ],
+      "pages": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "facets": [
+        {
+          "id": "failover",
+          "match": "failover clustering",
+          "label": "Failover Clustering",
+          "relation": "la relación entre los nodos y la conmutación del servicio ante el fallo previsto en el escenario"
+        },
+        {
+          "id": "rac",
+          "match": "real application cluster(?:ing|s)|\\brac\\b",
+          "label": "Real Application Clusters",
+          "relation": "la coordinación de instancias que acceden a una base de datos compartida según el escenario"
+        },
+        {
+          "id": "mirroring",
+          "match": "database mirroring",
+          "label": "Database Mirroring",
+          "relation": "la relación entre la base principal y su copia en espejo según el escenario"
+        },
+        {
+          "id": "replication",
+          "match": "database replication",
+          "label": "Database Replication",
+          "relation": "la distribución y sincronización de los datos entre origen y destinos indicados en el escenario"
+        },
+        {
+          "id": "log-shipping",
+          "match": "log shipping",
+          "label": "Log Shipping",
+          "relation": "el envío de copias de los registros de transacciones y su restauración en la base secundaria del escenario"
+        },
+        {
+          "id": "always-on",
+          "match": "always on availability groups",
+          "label": "Always On Availability Groups",
+          "relation": "la relación entre el grupo de disponibilidad y sus réplicas primaria y secundarias según el escenario"
+        }
+      ]
+    },
+    {
+      "id": "availability-feasibility",
+      "grade": 4,
+      "label": "Factibilidad de la estrategia",
+      "match": "factibilidad[^.;]*alta disponibilidad",
+      "relation": "la relación entre la estrategia elegida, los recursos disponibles y los motivos dados para descartar las otras opciones",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-availability-feasibility"
+      ],
+      "pages": [
+        29
+      ],
+      "suppresses": [
+        "availability-strategy"
+      ]
+    },
+    {
+      "id": "availability-values",
+      "grade": 4,
+      "label": "Valores de disponibilidad",
+      "match": "porcentajes y tiempos de disponibilidad",
+      "relation": "la interpretación de los porcentajes y tiempos de disponibilidad proporcionados de acuerdo con el escenario, sin inferir una configuración real",
+      "sourceRecordIds": [
+        "ifc006-mf056-CE4.4.3",
+        "ifc006-mf056-RA4.4"
+      ],
+      "pages": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": "database-structure",
+      "grade": 4,
+      "label": "Estructura básica de datos",
+      "match": "estructura basica[^.;]*base de datos",
+      "relation": "la correspondencia entre los componentes y vínculos de la estructura básica y los requisitos de información dados",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-database-structure"
+      ],
+      "pages": [
+        27
+      ]
+    },
+    {
+      "id": "statements-clauses",
+      "grade": 4,
+      "label": "Sentencias y cláusulas",
+      "match": "sentencias y clausulas",
+      "relation": "la distinción entre una sentencia completa y las cláusulas que la componen, según su función en los ejemplos",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-statements-clauses"
+      ],
+      "pages": [
+        27
+      ],
+      "suppresses": [
+        "queries"
+      ]
+    },
+    {
+      "id": "query-maintenance",
+      "grade": 4,
+      "label": "Mantenimiento según consulta",
+      "match": "mantenimiento[^.;]*resultados de la consulta",
+      "relation": "la correspondencia entre los resultados de la consulta y los cambios de datos expresamente solicitados, conservando la información ajena a ellos",
+      "sourceRecordIds": [
+        "ifc006-mf056-p-query-maintenance"
+      ],
+      "pages": [
+        28
+      ],
+      "suppresses": [
+        "queries"
+      ]
+    }
+  ],
+  "implementation": {
+    "status": "CONNECTED_PERSONAL_VERIFIED_HTTP_PARTIAL",
+    "provider": "packages/shared/src/secondary-technical.ts",
+    "catalog": "evaluation-2026.145",
+    "instrumentReview": "REVIEWED",
+    "httpDb": "PARTIAL_CONNECTION_LOSS_AFTER_VERIFIED_VERSION_FILTER",
+    "browser": "PERSONAL_RUBRIC_SAVED_REOPENED_STRATEGY_ONLY_EXACT",
+    "installation": "technical-mf056-4-instalacion.json"
+  },
+  "limits": [
+    "Operaciones de datos y acceso solo con datos ficticios y bases de práctica expresamente indicadas; no operaciones destructivas en producción ni cuentas personales.",
+    "Diseñar, describir o proponer no exige aplicar una estrategia real de alta disponibilidad ni contratar infraestructura.",
+    "No imponer todos los gestores, modelos, objetos, consultas y estrategias en cada consigna.",
+    "Actitudes privadas y orientaciones docentes son documentación; visitas a empresas o internet no son entregables por defecto.",
+    "Preservar erratas literales como Boice Codd, order bye y propuestasde. Las adaptaciones deberán distinguirlas del contenido técnico enseñado.",
+    "El ejemplo union bajo De unión externa se conserva literalmente; no atribuir equivalencia de operaciones ni tratar el pseudocódigo con puntos suspensivos comoSQL ejecutable.",
+    "Las cifras impresas de disponibilidad conservan sus puntos y comas; no corregir silenciosamente la fuente."
+  ],
+  "contextReview": {
+    "proof": "docs/curriculum/cobertura-secundaria/technical-mf056-4-contexto.json",
+    "focusedPassed": 108,
+    "backendPassed": 91667,
+    "provider": null
+  },
+  "verification": {
+    "fullReview": {
+      "status": "REVIEWED",
+      "instruments": 368,
+      "pending": 0,
+      "evidence": "technical-mf056-4-revision.json"
+    },
+    "automated": "BACKEND_92531_FRONTEND_ACTIVITIES_90811_BUILDS_GREEN",
+    "httpDb": "PARTIAL_CONNECTION_LOSS_AFTER_VERIFIED_VERSION_FILTER",
+    "browser": "PERSONAL_RUBRIC_SAVED_REOPENED_STRATEGY_ONLY_EXACT",
+    "httpEvidence": "technical-mf056-4-verificacion-http.json",
+    "browserEvidence": "technical-mf056-4-navegador-personal.json",
+    "performanceEvidence": "technical-mf056-4-busqueda-versiones.json"
+  },
+  "localVerification": "technical-mf056-4-comprobaciones-locales.json"
+}

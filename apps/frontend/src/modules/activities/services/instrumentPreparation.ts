@@ -1,8 +1,19 @@
+import {markEnglishTaskProvisional} from '@aula/shared'
+import {composePilotInstrument,extractTaskRequirements,scienceReportGeneratorVersion} from '@aula/shared'
+import {resolveOptativeSocialTask,optativeSocialCriteria} from '@aula/shared'
+import {resolveCommonPhysicalTask,commonPhysicalCriteria,adaptPhysicalScale} from '@aula/shared'
+import {resolveCommonFhrTask,commonFhrCriteria,adaptFhrScale} from '@aula/shared'
+import {resolveOptativeLanguageTask,optativeLanguageCriteria,adaptOptativeLanguageScale} from '@aula/shared'
+import { resolveCommonArtTask, commonArtCriteria, adaptArtScale } from '@aula/shared'
+import {resolveCommonSocialTask,commonSocialCriteria,adaptSocialScale} from '@aula/shared'
+import {resolveTechnicalTask,technicalCriteria,adaptTechnicalScale} from '@aula/shared'
+import {resolveOptativeScienceTask,optativeScienceCriteria,adaptOptativeScienceScale} from '@aula/shared'
 import {resolveCommonScienceTask,commonScienceCriteria,adaptScienceScale} from '@aula/shared'
 import { resolveCommonFrenchTask, commonFrenchCriteria } from '@aula/shared'
+import {resolveOptativeMathTask,optativeMathCriteria} from '@aula/shared'
 import {resolveCommonMathTask,commonMathCriteria,adaptMathScale} from '@aula/shared'
 import type { InstrumentRecommendation } from '@aula/shared'
-import {resolveEvaluationTask,secondaryNovelAnalysisCriteria,actionContentCriteria,commonSecondaryLanguageGrade,resolveCommonEnglishTask,commonEnglishCriteria,englishTaskGrade} from '@aula/shared'
+import {resolveEvaluationTask,secondaryNovelAnalysisCriteria,actionContentCriteria,commonSecondaryLanguageGrade,resolveCommonEnglishTask,commonEnglishCriteria,englishTaskGrade,resolveOptativeEnglishTask,optativeEnglishModules,adaptLanguageScale} from '@aula/shared'
 import { distributeScoreUnits, instrumentEvaluationConfiguration, validateInstrumentDefinition } from '@aula/shared'
 import { editableAuthoredRecommendation, editableSecondaryTopicRecommendation, findSecondaryLanguageTopic, secondGradeNewsCriteria, withoutResources } from '@aula/shared'
 import { findSecondaryScienceTopic, secondaryScienceCriteria, scientificTaskType, type InstrumentAcademicContext } from '@aula/shared'
@@ -12,6 +23,8 @@ import { firstGradePosterCriteria, isFirstGradePosterActivity } from '@aula/shar
 import { firstGradeDetectiveCriteria, isFirstGradeDetectiveActivity } from '@aula/shared'
 import { firstGradeCalligramCriteria, isFirstGradeCalligramActivity } from '@aula/shared'
 import { firstGradeReadingReportCriteria } from '@aula/shared'
+import {resolveFirstGradeHealthGenre,firstGradeHealthGenreCriteria} from '@aula/shared'
+import {resolveFirstGradeTransversalTask,firstGradeTransversalCriteria,markFirstGradeProvisional} from '@aula/shared'
 import { findSecondaryMathTopic, secondaryMathCriteria } from '@aula/shared'
 import { api } from '@/services/apiClient'
 
@@ -50,18 +63,48 @@ export function preparationFingerprint(input: InstrumentPreparationContext & { n
     input.evaluationTechnique ?? '', input.evidenceInstructions ?? '', input.resources ?? [], input.evaluationPriorities ?? [], input.observations ?? '', input.organizationMode ?? '', input.planningMoment ?? '', input.teamIds ?? []])
 }
 
-export function editableFallbackRecommendation(input: InstrumentPreparationContext & { activityTitle: string; description?: string; maxScore: number; instrumentType: InstrumentRecommendation['instrumentType']; participationMode: 'INDIVIDUAL' | 'GROUP'; activityType?: string; variation?: number; secondaryLanguageGrade?: number; academicContext?: InstrumentAcademicContext | null; includeAdditionalCandidates?: boolean }): InstrumentRecommendation {
+export function editableFallbackRecommendation(input: InstrumentPreparationContext & { activityTitle: string; description?: string; maxScore: number; instrumentType: InstrumentRecommendation['instrumentType']; participationMode: 'INDIVIDUAL' | 'GROUP'; activityType?: string; variation?: number; secondaryLanguageGrade?: number; academicContext?: InstrumentAcademicContext | null; includeAdditionalCandidates?: boolean;levelCount?:4|5;compositionMode?:'SHARED'|'LEGACY' }): InstrumentRecommendation {
   if (input.evidenceInstructions?.trim()) input = { ...input, description: [input.description, input.evidenceInstructions].filter(Boolean).join('\n') }
+  const pilot=input.compositionMode!=='LEGACY'?composePilotInstrument({...input,description:input.description??'',context:input.academicContext}):null
+  if(pilot)return pilot
   const authorizedGrade=input.academicContext?commonSecondaryLanguageGrade(input.academicContext):input.secondaryLanguageGrade
   if(authorizedGrade)input={...input,secondaryLanguageGrade:authorizedGrade}
+  const transversal=resolveFirstGradeTransversalTask(input.activityTitle,input.description??'',input.academicContext)
+  if(transversal&&(!input.activityType||input.activityType===transversal.activityType))return markFirstGradeProvisional(editableAuthoredRecommendation(firstGradeTransversalCriteria(transversal),input,input.activityType??transversal.activityType,'lengua-secundaria-1-transversal'),transversal.focused?.kind==='PROGRESS'||transversal.community?.kind==='NEWS_UNCONFIRMED',transversal.community?.kind==='NEWS_UNCONFIRMED'?'Preparación provisional: confirmar fase y medio de difusión; la consigna no acredita publicación efectiva ni desempeño observado.':undefined)
+  const healthGenre=resolveFirstGradeHealthGenre(input.activityTitle,input.description??'',input.academicContext)
+  if(healthGenre&&(!input.activityType||input.activityType===healthGenre.activityType))return editableAuthoredRecommendation(firstGradeHealthGenreCriteria(healthGenre),input,input.activityType??healthGenre.activityType,'lengua-secundaria-1-generos-indicador-salud')
+  const socialOptative=resolveOptativeSocialTask(input.activityTitle,input.description??'',input.academicContext)
+  if(socialOptative)return adaptSocialScale(editableAuthoredRecommendation(optativeSocialCriteria(socialOptative),input,input.activityType??socialOptative.activityType,socialOptative.module.id))
+  const optative=resolveOptativeLanguageTask(input.activityTitle,input.description??'',input.academicContext)
+  if(optative)return adaptOptativeLanguageScale(editableAuthoredRecommendation(optativeLanguageCriteria(optative),input,input.activityType??optative.activityType,optative.module.id))
+  const fhr=resolveCommonFhrTask(input.activityTitle,input.description??'',input.academicContext)
+  if(fhr)return adaptFhrScale(editableAuthoredRecommendation(commonFhrCriteria(fhr),input,input.activityType??fhr.activityType,`formacion-humana-religiosa-comun-${fhr.grade}`),fhr)
+  const physical=resolveCommonPhysicalTask(input.activityTitle,input.description??'',input.academicContext)
+  if(physical)return adaptPhysicalScale(editableAuthoredRecommendation(commonPhysicalCriteria(physical),input,input.activityType??physical.activityType,`educacion-fisica-comun-${physical.grade}`),physical)
+  const art = resolveCommonArtTask(input.activityTitle, input.description ?? '', input.academicContext)
+  if (art) return adaptArtScale(editableAuthoredRecommendation(commonArtCriteria(art), input, input.activityType ?? art.activityType, `educacion-artistica-comun-${art.grade}`), art)
+  const social=resolveCommonSocialTask(input.activityTitle,input.description??'',input.academicContext)
+  if(social)return adaptSocialScale(editableAuthoredRecommendation(commonSocialCriteria(social),input,input.activityType??social.activityType,`ciencias-sociales-comun-${social.grade}`))
+  const technical=resolveTechnicalTask(input.activityTitle,input.description??'',input.academicContext)
+  if(technical)return adaptTechnicalScale(editableAuthoredRecommendation(technicalCriteria(technical,input.description),input,input.activityType??technical.activityType,technical.module.id,{includeFileFormats:true,requestedOnly:true,ignoreSelectedSourceArticle:technical.module.moduleCode==='MF_060_3'}),input.description??'',technical)
+  const optativeScience=resolveOptativeScienceTask(input.activityTitle,input.description??'',input.academicContext)
+  if(optativeScience)return adaptOptativeScienceScale(editableAuthoredRecommendation(optativeScienceCriteria(optativeScience),input,input.activityType??optativeScience.activityType,optativeScience.module.id,optativeScience.grade===6?{includeFileFormats:true,requestedOnly:true}:undefined),input.description??'',optativeScience)
   const commonScience=resolveCommonScienceTask(input.activityTitle,input.description??'',input.academicContext)
-  if(commonScience)return adaptScienceScale(editableAuthoredRecommendation(commonScienceCriteria(commonScience),input,input.activityType??commonScience.activityType,`ciencias-naturaleza-comun-${commonScience.grade}`),input.description??'')
+  if(commonScience){
+    const result=adaptScienceScale(editableAuthoredRecommendation(commonScienceCriteria(commonScience),input,input.activityType??commonScience.activityType,`ciencias-naturaleza-comun-${commonScience.grade}`),input.description??'')
+    if(commonScience.reportPurpose==='DESCRIPTIVE')result.internalTrace.generatorVersion=scienceReportGeneratorVersion
+    return result
+  }
+  const optativeMath=resolveOptativeMathTask(input.activityTitle,input.description??'',input.academicContext)
+  if(optativeMath)return adaptMathScale(editableAuthoredRecommendation(optativeMathCriteria(optativeMath),input,input.activityType??optativeMath.activityType,optativeMath.module.id),input.description??'')
   const commonMath=resolveCommonMathTask(input.activityTitle,input.description??'',input.academicContext)
   if(commonMath)return adaptMathScale(editableAuthoredRecommendation(commonMathCriteria(commonMath),input,input.activityType??commonMath.activityType,`matematica-comun-${commonMath.grade}`),input.description??'')
   const french=resolveCommonFrenchTask(input.activityTitle,input.description??'',input.academicContext)
   if(french)return editableAuthoredRecommendation(commonFrenchCriteria(french),input,input.activityType??french.activityType,`frances-comunicacion-${french.grade}`)
+  const optativeEnglish=resolveOptativeEnglishTask(input.activityTitle,input.description??'',input.academicContext)
+  if(optativeEnglish)return adaptLanguageScale(editableAuthoredRecommendation(commonEnglishCriteria(optativeEnglish),input,input.activityType??optativeEnglish.activityType,optativeEnglishModules.find(m=>m.grade===englishTaskGrade(optativeEnglish))!.id),input.description??'')
   const english=resolveCommonEnglishTask(input.activityTitle,input.description??'',input.academicContext)
-  if(english)return editableAuthoredRecommendation(commonEnglishCriteria(english),input,input.activityType??english.activityType,`ingles-comunicacion-${englishTaskGrade(english)}`)
+  if(english)return markEnglishTaskProvisional(editableAuthoredRecommendation(commonEnglishCriteria(english),input,input.activityType??english.activityType,`ingles-comunicacion-${englishTaskGrade(english)}`),'preferences' in english?english.preferences?.note:'personal' in english?english.personal?.note:undefined)
   const resolvedActivity=input.activityType??resolveEvaluationTask(input.activityTitle,input.description??'').action??'OTHER'
   const novel=secondaryNovelAnalysisCriteria(input.activityTitle,input.description??'',input.academicContext,resolvedActivity,input.includeAdditionalCandidates)
   if(novel.length&&!findSecondaryLanguageTopic(input.activityTitle,input.description??'',input.academicContext??null)) return editableAuthoredRecommendation(novel,input,resolvedActivity,'novela-analisis-fragmento-5')
@@ -343,15 +386,23 @@ export function editableFallbackRecommendation(input: InstrumentPreparationConte
     'Conclusión argumentada': ['Expresa una interpretación propia con una referencia pertinente al cuento.', 'Incluye una opinión personal sin apoyarla en el análisis.', 'No formula todavía una conclusión personal.'],
     'Organización y revisión': ['Ordena las secciones y corrige la mayoría de los errores formales.', 'Presenta secciones desordenadas o errores que dificultan algunos pasajes.', 'No organiza ni revisa todavía el informe.'],
   }
+  const fallbackProgression=(title:string,description:string,index:number):[string,string,string,string]=>{
+    const progression=readingReport?reportProgressions[title]:undefined
+    return generic?generic[index].descriptors:[description,
+      progression?.[0]??(input.variation?`${description} Cumple la mayor parte de lo solicitado; necesita precisar un detalle.`:`${description} Incluye la evidencia principal, con detalles por precisar.`),
+      progression?.[1]??(input.variation?`${description} Desarrolla un aspecto reconocible, pero omite otros necesarios.`:`${description} Incluye solo parte de la evidencia o presenta errores que afectan su sentido.`),
+      progression?.[2]??(input.variation?`${description} La evidencia presentada todavía no permite comprobarlo.`:`${description} Aún no aporta evidencia suficiente de este criterio.`)]
+  }
+  // Reuse the original topic-specific progression, including checklist/weighted proposals without exposed levels.
+  if(extractTaskRequirements(input.description??'').conditions.length)return editableAuthoredRecommendation(authored.map(([title,observable],index)=>{
+    const p=fallbackProgression(title,observable,index)
+    return {templateId:generic?.[index].id??`fallback-${index}`,title,observable,weight:3,progressionLevels:[p[0],p[1],p[2],p[2],p[3]]}
+  }),input,input.activityType??genericActivity,'generic-task-requirements')
   const criteria = authored.map(([title, description], index) => {
     const maxScoreUnits = base + (index < totalUnits - base * authored.length ? 1 : 0)
-    const progression = readingReport ? reportProgressions[title] : undefined
     return { id: `fallback:${generic?.[index].id ?? index}`, templateId: generic?.[index].id ?? 'editable-fallback', title, description, maxScore: maxScoreUnits / 100, maxScoreUnits,
       sourceType: 'ACTIVITY_TEMPLATE' as const, sourceReferences: [], descriptors: levels.map(level => ({ levelId: level.id,
-        text: generic ? generic[index].descriptors[4 - Number(level.id.slice(1))] : level.id === 'L4' ? description : progression ? progression[level.id === 'L3' ? 0 : level.id === 'L2' ? 1 : 2]
-          : level.id === 'L3' ? input.variation ? `${description} Cumple la mayor parte de lo solicitado; necesita precisar un detalle.` : `${description} Incluye la evidencia principal, con detalles por precisar.`
-            : level.id === 'L2' ? input.variation ? `${description} Desarrolla un aspecto reconocible, pero omite otros necesarios.` : `${description} Incluye solo parte de la evidencia o presenta errores que afectan su sentido.`
-              : input.variation ? `${description} La evidencia presentada todavía no permite comprobarlo.` : `${description} Aún no aporta evidencia suficiente de este criterio.`,
+        text:fallbackProgression(title,description,index)[4-Number(level.id.slice(1))],
         scoreUnits: Math.round(maxScoreUnits * level.proportion) })) }
   })
   return { kind: 'RECOMMENDATION', catalogVersion: 'editable-fallback-v1', instrumentType: input.instrumentType, confidence: 'LOW', activityType: input.activityType || (generic ? genericActivity : 'OTHER'), evidenceTypes: ['KNOWLEDGE', 'PERFORMANCE', 'PRODUCT'], participationMode: input.participationMode,

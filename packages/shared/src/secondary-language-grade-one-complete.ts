@@ -1,11 +1,16 @@
-import {firstGradeNewsCriteria as news} from './secondary-news-grade-one'
+import {firstGradeNewsCriteria as news, refineFirstGradeNewsRequirements} from './secondary-news-grade-one'
 import {firstGradeGuideCriteria as guide} from './secondary-guide-grade-one'
+import {refineFirstGradeGuideRequirements} from './secondary-guide-grade-one-requirements'
 import {firstGradeReadingReportCriteria as report} from './secondary-reading-report-grade-one'
+import {refineFirstGradeReadingReportRequirements} from './secondary-reading-report-grade-one-requirements'
 import {firstGradePosterCriteria as poster} from './secondary-poster-grade-one'
+import {refineFirstGradePosterRequirements} from './secondary-poster-grade-one-requirements'
 import {firstGradeDetectiveCriteria as detective} from './secondary-detective-grade-one'
+import {refineFirstGradeDetectiveRequirements} from './secondary-detective-grade-one-requirements'
 import {firstGradeCalligramCriteria as calligram} from './secondary-calligram-grade-one'
+import {refineFirstGradeCalligramRequirements} from './secondary-calligram-grade-one-requirements'
 import {normalizedTask} from './evaluation-task-text'
-import {explicitWritingProcess, languageFeatureCriterion, requestedLanguageFeatures, type LanguageFeature} from './language-feature-criteria'
+import {affirmativeLanguageTask, explicitWritingProcess, languageFeatureCriterion, requestedLanguageFeatures, type LanguageFeature} from './language-feature-criteria'
 import {firstGradeLanguageProcedureFeatures,firstGradeLanguageFeatureTerms,languageReadingProcedures,languageWritingProcedures,languagePlaceClassification} from './language-procedure-criteria'
 import {firstGradeLanguageCompletionFeatures,specializePunctuation} from './language-procedure-completion'
 import type {ContextualTopicCriterion} from './secondary-topic-criteria'
@@ -104,15 +109,33 @@ const comparisonFocus: Record<string,LanguageFeature[]>={
 
 function complete(genre:string,activity:string,description:string,base:ContextualTopicCriterion[]) {
   const scope=({noticia:'news','guía turística':'guide','informe de lectura':'report',afiche:'poster','cuento policíaco':'detective',caligrama:'calligram'} as Record<string,string>)[genre]
-  const task=normalizedTask(description)
+  const task=['guía turística','informe de lectura','afiche','cuento policíaco','caligrama'].includes(genre)?affirmativeLanguageTask(description):normalizedTask(description)
   const compare=activity.includes('COMPARISON')
   const analyze=activity.includes('ANALYSIS') || ['ANALYSIS','OBSERVATION','REPORT'].includes(activity) && genre!=='informe de lectura'
   const recitation=activity.includes('RECITATION')
   const production=/WRITING|CREATION|WRITTEN_PRODUCTION/.test(activity) || activity==='REPORT' && genre==='informe de lectura'
   const oral=['NEWSCAST','DETECTIVE_STORY_NARRATION','TOURIST_GUIDE_PRESENTATION','READING_REPORT_PRESENTATION','ORAL_PRESENTATION','EXPOSITION'].includes(activity)
-  const oralProduction=oral && (['NEWSCAST','DETECTIVE_STORY_NARRATION'].includes(activity)||/emple|utiliz|us(?:ar|aran|ando)/.test(task))
-  let features=requestedLanguageFeatures([...firstGradeLanguageFeatures[genre].map(feature=>({...feature,terms:firstGradeLanguageFeatureTerms[genre]?.[feature.id]??feature.terms})),...firstGradeLanguageProcedureFeatures[genre],...firstGradeLanguageCompletionFeatures[genre]??[]],description)
-  if(features.some(f=>f.id==='adjective-degree'))features=features.filter(f=>f.id!=='adjectives')
+  const oralProduction=oral && (genre==='guía turística'||['NEWSCAST','DETECTIVE_STORY_NARRATION'].includes(activity)||/emple|utiliz|us(?:ar|aran|ando)/.test(task))
+  // Keep the exported definitions used by historical catalogs immutable.
+  let features=requestedLanguageFeatures([...firstGradeLanguageFeatures[genre].map(feature=>({...feature,
+    ...(genre==='noticia'&&feature.id==='paratext'?{match:'paratext|pie de foto|aportan? la fotografia|funcion de la fotografia'}:{}),
+    ...(genre==='cuento policíaco'&&feature.id==='actants'?{match:'actan'}:{}),
+    ...(genre==='cuento policíaco'&&feature.id==='dialogue'?{match:'dialogo|descri[bp]'}:{}),
+    ...(genre==='cuento policíaco'&&feature.id==='literary'?{match:feature.match+'|comparacion literaria|figura de comparacion'}:{}),
+    ...(genre==='caligrama'&&feature.id==='literary'?{match:feature.match+'|comparacion'}:{}),
+    ...(genre==='guía turística'&&feature.id==='indicative'&&/presente/.test(task)?{function:'expresar las características actuales o habituales de los lugares',error:'el tiempo verbal cambia una característica actual o habitual del lugar'}:{}),
+    ...(genre==='guía turística'&&feature.id==='noun-group'&&/directo/.test(task)?{name:'el núcleo y los modificadores directo e indirecto del sintagma nominal'}:{}),
+    ...(genre==='guía turística'&&feature.id==='signs'&&/oraciones interrogativas.*exclamativas/.test(task)?{
+      name:'las oraciones interrogativas y exclamativas',function:'invitar a considerar la visita y destacar atractivos que los datos del lugar sostienen',error:'la pregunta o el énfasis atribuye al lugar cualidades contrarias a la información disponible'}:{}),
+    terms:firstGradeLanguageFeatureTerms[genre]?.[feature.id]??feature.terms})),...firstGradeLanguageProcedureFeatures[genre],...firstGradeLanguageCompletionFeatures[genre]??[]],description)
+  if(genre==='guía turística'&&/adjetiv.*(?:sus|los) grados/.test(task)&&!features.some(f=>f.id==='adjective-degree')){
+    const degrees=firstGradeLanguageCompletionFeatures[genre].find(f=>f.id==='adjective-degree')!
+    features.push(degrees)
+  }
+  if(features.some(f=>f.id==='adjective-degree')){
+    const adjective=features.find(f=>f.id==='adjectives')
+    features=features.filter(f=>f.id!=='adjectives').map(f=>f.id==='adjective-degree'&&adjective?{...f,name:`${adjective.name} y sus grados`}:f)
+  }
   if(features.some(f=>f.id==='punctuation'))features=features.filter(f=>f.id!=='signs')
   features=features.map(feature=>specializePunctuation(feature,description))
   let rows=base
@@ -137,13 +160,15 @@ function complete(genre:string,activity:string,description:string,base:Contextua
     if(!broad) rows=[]
     else rows=rows.filter(row=>!/-resources$|-language$|-revision$/.test(row.templateId))
   }
-  if(features.length && (production||oralProduction)) rows=rows.filter(row=>!/-resources$|-language$/.test(row.templateId))
+  // Un recurso puntual no sustituye toda la adecuación lingüística del producto.
+  if(features.length && (production||oralProduction)) rows=rows.filter(row=>!/-resources$/.test(row.templateId))
+  if(genre==='noticia'&&production&&features.some(f=>f.id==='connectors'))rows=rows.filter(r=>r.templateId!=='news-sequence')
   if(features.length && production && /solo|unicamente|exclusivamente/.test(task) && /revis|correg/.test(task))rows=[]
   rows=[...rows,...features.map(feature=>languageFeatureCriterion(feature,scope,genre,compare?'comparison':production?'production':oralProduction?'oral-production':recitation?'recitation':'analysis'))]
   if(production) {
     const focusedCorrection=features.length && /solo|unicamente|exclusivamente/.test(task) && /revis|correg/.test(task) && !/borrador|versiones|cambios|public/.test(task)
     const process=focusedCorrection?[]:explicitWritingProcess(description,scope,genre)
-    if(process.length) rows=rows.filter(row=>!/-revision$/.test(row.templateId))
+    if(process.some(row=>row.templateId.endsWith('-process-revision'))) rows=rows.filter(row=>!/-revision$/.test(row.templateId))
     rows.push(...process)
     if(genre==='guía turística') rows=rows.map(row=>row.templateId==='guide-revision'?{
       ...row,title:'Claridad y convenciones de la guía',observable:'Presenta la guía con escritura legible, puntuación y ortografía que permiten comprender la información de los lugares.',
@@ -213,7 +238,8 @@ function complete(genre:string,activity:string,description:string,base:Contextua
   if(analyze) {
     const reading=languageReadingProcedures(description,scope,genre)
     if(reading.length) {
-      if(!/analiz\w*.*(?:estructura|narrador|personajes|recursos)|identific\w*.*(?:estructura|narrador|personajes|recursos)/.test(task)) rows=rows.filter(row=>row.templateId.includes('-feature-'))
+      if(!/analiz\w*.*(?:estructura|narrador|personajes|recursos)|identific\w*.*(?:estructura|narrador|personajes|recursos)/.test(task)) rows=rows.filter(row=>row.templateId.includes('-feature-')
+        ||genre==='guía turística'&&Boolean(focus[genre][row.templateId.replace('guide-','')]?.test(task)))
       rows.push(...reading)
     }
   }
@@ -224,15 +250,20 @@ function complete(genre:string,activity:string,description:string,base:Contextua
   }
   if(genre==='guía turística') {
     const classification=languagePlaceClassification(description)
-    if(classification.length && analyze && !/analiz\w*.*(?:estructura|recursos|proposito)/.test(task)) rows=rows.filter(row=>/-feature-|-procedure-/.test(row.templateId))
+    if(classification.length && analyze && !/analiz\w*.*(?:estructura|recursos|proposito)/.test(task)) rows=rows.filter(row=>/-feature-|-procedure-/.test(row.templateId)||Boolean(focus[genre][row.templateId.replace('guide-','')]?.test(task)))
     rows.push(...classification)
   }
-  return rows
+  return genre==='noticia'?refineFirstGradeNewsRequirements(activity,description,rows)
+    :genre==='guía turística'?refineFirstGradeGuideRequirements(activity,description,rows)
+      :genre==='informe de lectura'?refineFirstGradeReadingReportRequirements(activity,description,rows)
+        :genre==='afiche'?refineFirstGradePosterRequirements(activity,description,rows)
+          :genre==='cuento policíaco'?refineFirstGradeDetectiveRequirements(activity,description,rows)
+            :genre==='caligrama'?refineFirstGradeCalligramRequirements(activity,description,rows):rows
 }
 
 export const completeFirstGradeNewsCriteria=(activity:string,description:string)=>complete('noticia',activity,description,news(activity==='RESEARCH'?'NEWS_ANALYSIS':activity,description))
 export const completeFirstGradeGuideCriteria=(activity:string,description:string)=>complete('guía turística',activity,description,guide(activity==='RESEARCH'?'TOURIST_GUIDE_ANALYSIS':activity,description))
 export const completeFirstGradeReadingReportCriteria=(activity:string,description:string)=>complete('informe de lectura',activity,description,report(activity,description))
-export const completeFirstGradePosterCriteria=(activity:string,title:string,description:string)=>complete('afiche',activity,description,poster(activity==='REPORT'?'POSTER_ANALYSIS':activity,title,description))
-export const completeFirstGradeDetectiveCriteria=(activity:string,description:string)=>complete('cuento policíaco',activity,description,detective(activity==='REPORT'?'DETECTIVE_STORY_ANALYSIS':activity,description))
-export const completeFirstGradeCalligramCriteria=(activity:string,description:string)=>complete('caligrama',activity,description,calligram(activity==='REPORT'?'CALLIGRAM_ANALYSIS':activity,description))
+export const completeFirstGradePosterCriteria=(activity:string,title:string,description:string)=>complete('afiche',activity,description,poster(activity==='REPORT'?'POSTER_ANALYSIS':activity,title,affirmativeLanguageTask(description)))
+export const completeFirstGradeDetectiveCriteria=(activity:string,description:string)=>complete('cuento policíaco',activity,description,detective(activity==='REPORT'?'DETECTIVE_STORY_ANALYSIS':activity,affirmativeLanguageTask(description)))
+export const completeFirstGradeCalligramCriteria=(activity:string,description:string)=>complete('caligrama',activity,description,calligram(activity==='REPORT'?'CALLIGRAM_ANALYSIS':activity,affirmativeLanguageTask(description)))
