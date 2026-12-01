@@ -285,12 +285,16 @@ export function validateDraft(draft: ScheduleDraft): DraftIssue[] {
 
 /* ───────────────────────── Serialización ───────────────────────── */
 
+function isActiveStatus(status: string | null | undefined): boolean {
+  return (status ?? "").trim().toUpperCase() === "ACTIVE";
+}
+
 /** Sólo una identidad explícita del mismo día y jornada puede conservar clases. */
 function attachExistingIds(blocks: DraftBlock[], day: number, existing: TimeSlot[]): DraftBlock[] {
   const used = new Set<string>();
   return blocks.map((block) => {
     const match = existing.find((slot) => slot.id === block.id && !used.has(slot.id) &&
-      slot.status === "ACTIVE" && slot.dayOfWeek === day &&
+      isActiveStatus(slot.status) && slot.dayOfWeek === day &&
       (slot.journeyId === block.journeyKey || slot.journeyId === null) &&
       (slot.blockType !== "CLASS" || block.blockType === "CLASS"));
     if (match) used.add(match.id);
@@ -375,7 +379,7 @@ export function structureImpact(input: SaveScheduleStructureInput, workspace: Sc
 export function draftFromWorkspace(workspace: ScheduleWorkspace | null): ScheduleDraft {
   if (!workspace || workspace.timeSlots.length === 0) return createEmptyDraft();
   const slots = workspace.timeSlots
-    .filter((s) => s.status === "ACTIVE")
+    .filter((s) => isActiveStatus(s.status))
     .map((s) => ({ ...s, startTime: normalizeTime(s.startTime), endTime: normalizeTime(s.endTime) }));
   if (slots.length === 0) return createEmptyDraft();
   const explicit = Array.from(new Set(slots.map((s) => s.dayOfWeek).filter((d): d is number => d !== null)));
@@ -385,7 +389,7 @@ export function draftFromWorkspace(workspace: ScheduleWorkspace | null): Schedul
       .filter((s) => s.dayOfWeek === day || (s.dayOfWeek === null && !explicit.includes(day)))
       .sort((a, b) => toMinutes(a.startTime) - toMinutes(b.startTime));
 
-  const persistedJourneys = (workspace.journeys ?? []).filter((j) => j.status === "ACTIVE");
+  const persistedJourneys = (workspace.journeys ?? []).filter((j) => isActiveStatus(j.status));
   const slotJourney = (slot: TimeSlot) => persistedJourneys.some((j) => j.id === slot.journeyId)
     ? slot.journeyId : persistedJourneys[0]?.id;
   let journeys: DraftJourney[] = persistedJourneys

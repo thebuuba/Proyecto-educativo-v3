@@ -18,6 +18,7 @@ import type {
   ScheduleBlockType,
   ScheduleJourneyKind,
 } from "@/modules/schedule/polymet/lib/schedule-types";
+import { getSubjectPalette } from "@/utils/subjectPalette";
 
 /* ───────────────────────────── Tiempo ───────────────────────────── */
 
@@ -163,30 +164,8 @@ export const JOURNEY_KINDS: ScheduleJourneyKind[] = [
 
 /* ───────────────────────── Color de asignatura ───────────────────────── */
 
-/**
- * Acentos para identificar asignaturas. Se evitan azul (selección), verde (éxito),
- * ámbar (aviso) y coral (error) para no confundir asignaturas con estados.
- */
-const SUBJECT_ACCENTS = [
-  "#8b5cf6", // violet
-  "#14b8a6", // teal
-  "#f97316", // orange
-  "#0ea5e9", // sky
-  "#6366f1", // indigo
-  "#d946ef", // fuchsia
-  "#06b6d4", // cyan
-  "#64748b", // slate
-];
-
 export function subjectAccent(subjectName: string, appearanceColor?: string | null): string {
-  if (appearanceColor && /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(appearanceColor)) {
-    return appearanceColor;
-  }
-  let hash = 0;
-  for (let i = 0; i < subjectName.length; i++) {
-    hash = (hash * 31 + subjectName.charCodeAt(i)) >>> 0;
-  }
-  return SUBJECT_ACCENTS[hash % SUBJECT_ACCENTS.length];
+  return getSubjectPalette(subjectName, appearanceColor).color;
 }
 
 export function tint(color: string, percent: number): string {

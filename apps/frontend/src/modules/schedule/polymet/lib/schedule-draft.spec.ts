@@ -71,6 +71,24 @@ describe('Polymet draft persistence', () => {
     expect(toStructureInput(draft, source.timeSlots).blocks.every(b => draft.journeys.some(j => j.key === b.journeyKey))).toBe(true);
   });
 
+  it('normalizes lowercase API statuses when loading drafts and preserving existing slot IDs', () => {
+    const lowercaseSlot = slot('slot-lower', { name: 'Período API', status: 'active' });
+    const inactiveSlot = slot('slot-inactive', { status: 'inactive', dayOfWeek: 4 });
+    const source: ScheduleWorkspace = {
+      ...workspace([lowercaseSlot, inactiveSlot]),
+      journeys: [
+        { id: 'morning', name: 'Mañana', kind: 'MORNING', startTime: '08:00:00', endTime: '08:45:00', sequence: 1, status: 'active' },
+        { id: 'old-journey', name: 'Archivada', kind: 'AFTERNOON', startTime: '14:00:00', endTime: '15:00:00', sequence: 2, status: 'inactive' },
+      ],
+    };
+
+    const draft = draftFromWorkspace(source);
+    expect(draft.days).toEqual([2]);
+    expect(draft.journeys.map(j => j.key)).toEqual(['morning']);
+    expect(resolveDayBlocks(draft, 2)[0]).toMatchObject({ id: 'slot-lower', name: 'Período API' });
+    expect(toStructureInput(draft, source.timeSlots).blocks[0].id).toBe('slot-lower');
+  });
+
   it('uses generated GAP provenance only for a valid adjacent journey pair', () => {
     const morning = { ...createJourney('MORNING', [2]), key: 'morning', startTime: '08:00', endTime: '08:45', breaks: [] };
     const afternoon = { ...morning, key: 'afternoon', startTime: '10:00', endTime: '10:45' };
