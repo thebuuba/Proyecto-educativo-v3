@@ -1,0 +1,4001 @@
+{
+  "moduleCode": "MF_057_3",
+  "subjectCode": "MF_057_3",
+  "programCode": "IFC006_3",
+  "subjectName": "Administración de Base de Datos",
+  "level": "SECONDARY",
+  "grade": 5,
+  "cycle": 2,
+  "modalityCode": "technical_professional",
+  "optativeExitName": null,
+  "qualificationLevel": 3,
+  "annualHours": 405,
+  "weeklyHours": 9,
+  "source": {
+    "url": "https://ministeriodeeducacion.gob.do/docs/direccion-de-educacion-tecnico-profesional/lR2c-ifc006-3-bt-desarrollo-y-administracion-de-aplicaciones-informaticaspdf.pdf",
+    "sha256": "70e6f9b44322610fadb7da3dc733e49d32d1abada73267da36f7e115e39817e9",
+    "pageCount": 74,
+    "editionYear": null,
+    "editionYearStatus": "NOT_PRINTED_ON_REVIEWED_PROGRAM_IDENTIFICATION",
+    "assignmentPdfPage": 14
+  },
+  "normativeValidation": {
+    "code": "06-2017",
+    "year": 2017,
+    "url": "https://ministeriodeeducacion.gob.do/transparencia/file/descarga?category=base-legal-de-la-institucion&fileExt=pdf&fileName=HWY-ordenanza-no-06-2017-por-la-que-se-validan-los-titulos-de-tecnico-basico-y-bachiller-tecnico-de-la-familia-profesional-informaticapdf.pdf&fileNombre=Ordenanza+No.+06-2017%2C+por+la+que+se+validan+los+T%C3%ADtulos+de+T%C3%A9cnico+B%C3%A1sico+y+Bachiller+T%C3%A9cnico+de+la+Familia+Profesional+Inform%C3%A1tica.pdf&subcategory=otras-normativas",
+    "sha256": "70494c664dc9e1b82ef80f8c042e5064c1a5a58f5a23084d6a89088d1a06e754",
+    "pageCount": 15,
+    "visuallyReviewedPdfPages": [
+      1,
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "moduleAssignmentPdfPage": 10,
+    "distinction": "Año de validación de la ordenanza; no se atribuye como fecha editorial impresa del PDF del programa."
+  },
+  "sourceVisualReview": {
+    "status": "REVIEWED",
+    "pages": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "boundary": "DesdeMÓDULO5 MF_057_3 enPDF29 hasta la última orientación antes deMÓDULO6 MF_058_3 en37.",
+    "continuations": [
+      "CE5.1.3 entre29/30;RA5.3 entre30/31;CE5.6.4 entre31/32.",
+      "Bandas conceptuales32/33,33/34,34/35,35/36; actitud usuarios32/33; prueba servidores36/37."
+    ],
+    "renderRuling": "Render36WASM leído de nuevo: muestra Identificación del hardware y software; no hay un fragmento incompleto. El primer borrador del plan/prueba se corrigió antes de transcribir."
+  },
+  "officialRecords": [
+    {
+      "id": "ifc006-mf057-RA5.1",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA5.1",
+      "literal": "RA5.1 Describir las funciones y objetivos de la administración de la base de datos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "RA5.1 Describir las funciones y objetivos de la administración de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-CE5.1.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.1.1",
+      "literal": "CE5.1.1 Definir Administrador de Base de Datos (ABD - DBA).",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "CE5.1.1 Definir Administrador de Base de Datos (ABD - DBA)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-dba-definition"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.1.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.1.2",
+      "literal": "CE5.1.2 Describir las funciones del DBA. - Administrar la estructura de la base de datos. - Administrar la actividad de los datos. - Administrar el sistema manejador de base de datos. - Establecer el Diccionario de Datos. - Asegurar la confiabilidad de la base de datos. - Confirmar la seguridad de la base de datos.",
+      "pdfPages": [
+        29
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "CE5.1.2 Describir las funciones del DBA. - Administrar la estructura de la base de datos. - Administrar la actividad de los datos. - Administrar el sistema manejador de base de datos. - Establecer el Diccionario de Datos. - Asegurar la confiabilidad de la base de datos. - Confirmar la seguridad de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-dba-functions",
+        "technical-mf057-structure-management",
+        "technical-mf057-manager-administration",
+        "technical-mf057-data-dictionary",
+        "technical-mf057-database-reliability",
+        "technical-mf057-database-security"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.1.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.1.3",
+      "literal": "CE5.1.3 Describir la documentación necesaria que debe recibir y entregar un DBA. - Estructura de una base de datos. - Creación de una base de datos. - Creación de diccionario de datos. - Creación de usuarios y privilegios.",
+      "pdfPages": [
+        29,
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 29,
+          "text": "CE5.1.3 Describir la documentación necesaria que debe recibir y entregar un DBA. - Estructura de una base de datos. - Creación de una base de datos. - Creación de diccionario de datos."
+        },
+        {
+          "pdfPage": 30,
+          "text": "- Creación de usuarios y privilegios."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-dba-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.1.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.1.4",
+      "literal": "CE5.1.4 Identificar los recursos o herramientas necesarias para la administración de base de datos. - Medios de almacenamientos. - Sistema operativo. - Gestor de base de datos. - Conectividad (Internet, Intranet, Red de Área Local (LAN), Red de Área Amplia (WAN)).",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.1.4 Identificar los recursos o herramientas necesarias para la administración de base de datos. - Medios de almacenamientos. - Sistema operativo. - Gestor de base de datos. - Conectividad (Internet, Intranet, Red de Área Local (LAN), Red de Área Amplia (WAN))."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-administration-resources"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-RA5.2",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA5.2",
+      "literal": "RA5.2 Crear los parámetros de acceso y seguridad para apoyar la gestión de administración de bases de datos, que cumplan con los requerimientos establecidos.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "RA5.2 Crear los parámetros de acceso y seguridad para apoyar la gestión de administración de bases de datos, que cumplan con los requerimientos establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-CE5.2.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.2.1",
+      "literal": "CE5.2.1 Describir los mecanismos de acceso que se utilizan para entrar a las bases de datos: - Conectividad abierta de bases de datos ( Open Data Base Connectivity (ODBC)). - Objetos de datos activos ( ActiveX Data Objects (ADO)). - Conectividad de base de datos Java ( Java Data Base Connectivity (JDBC)). - Etc.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.2.1 Describir los mecanismos de acceso que se utilizan para entrar a las bases de datos: - Conectividad abierta de bases de datos ( Open Data Base Connectivity (ODBC)). - Objetos de datos activos ( ActiveX Data Objects (ADO)). - Conectividad de base de datos Java ( Java Data Base Connectivity (JDBC)). - Etc."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-access-methods"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.2.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.2.2",
+      "literal": "CE5.2.2 Analizar o modificar la estructura de la base de datos. - Tablas. - Vistas o consultas. - Procedimientos almacenados. - Disparadores. - Esquema conceptual.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.2.2 Analizar o modificar la estructura de la base de datos. - Tablas. - Vistas o consultas. - Procedimientos almacenados. - Disparadores. - Esquema conceptual."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-structure",
+        "technical-mf057-stored-procedures",
+        "technical-mf057-database-triggers",
+        "technical-mf057-conceptual-schema"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.2.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.2.3",
+      "literal": "CE5.2.3 Generar los documentos necesarios de la base de datos creada o modificada.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.2.3 Generar los documentos necesarios de la base de datos creada o modificada."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.2.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.2.4",
+      "literal": "CE5.2.4 Administrar las actividades de los datos para garantizar que los usuarios trabajen en forma cooperativa y complementaria al procesar informaciones en la base de datos. - Proporciona estándar de los datos. - Guía de acción. - Procedimientos de control. - Documentación de los datos.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.2.4 Administrar las actividades de los datos para garantizar que los usuarios trabajen en forma cooperativa y complementaria al procesar informaciones en la base de datos. - Proporciona estándar de los datos. - Guía de acción. - Procedimientos de control. - Documentación de los datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-data-activities",
+        "technical-mf057-data-activities-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.2.5",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.2.5",
+      "literal": "CE5.2.5 Crear roles con los permisos a los objetos de la base de datos de acuerdo con los perfiles de los usuarios que utilizarán las aplicaciones.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.2.5 Crear roles con los permisos a los objetos de la base de datos de acuerdo con los perfiles de los usuarios que utilizarán las aplicaciones."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-roles"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.2.6",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.2.6",
+      "literal": "CE5.2.6 Describir la configuración de la seguridad para los usuarios (políticas de contraseñas, duración cambio de contraseñas, reintentos de accesos).",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.2.6 Describir la configuración de la seguridad para los usuarios (políticas de contraseñas, duración cambio de contraseñas, reintentos de accesos)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-security-policy"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.2.7",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.2.7",
+      "literal": "CE5.2.7 En un supuesto práctico, debidamente caracterizado: - Crear una base de datos. - Crear los roles con los permisos a los objetos. - Crear usuarios de bases de datos para las aplicaciones y para los usuarios de las aplicaciones. - Aplicar los roles y la configuración de la seguridad previamente definida. - Ejecutar prácticas de migración de datos.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.2.7 En un supuesto práctico, debidamente caracterizado: - Crear una base de datos. - Crear los roles con los permisos a los objetos. - Crear usuarios de bases de datos para las aplicaciones y para los usuarios de las aplicaciones. - Aplicar los roles y la configuración de la seguridad previamente definida. - Ejecutar prácticas de migración de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-creation",
+        "technical-mf057-database-users",
+        "technical-mf057-security-application",
+        "technical-mf057-data-migration"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-RA5.3",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA5.3",
+      "literal": "RA5.3 Ejecutar el respaldo de datos ( Backup ) para asegurar la continuidad del negocio, cumpliendo los requerimientos establecidos.",
+      "pdfPages": [
+        30,
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "RA5.3 Ejecutar el respaldo de datos ( Backup ) para asegurar la continuidad del negocio, cumpliendo"
+        },
+        {
+          "pdfPage": 31,
+          "text": "los requerimientos establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-CE5.3.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.3.1",
+      "literal": "CE5.3.1 identificar el esquema y la frecuencia de los respaldos más apropiados (respaldos completos, respaldos del log , respaldos diferenciales y respaldos incrementales).",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.3.1 identificar el esquema y la frecuencia de los respaldos más apropiados (respaldos completos, respaldos del log , respaldos diferenciales y respaldos incrementales)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-schema",
+        "technical-mf057-backup-types",
+        "technical-mf057-backup-full",
+        "technical-mf057-backup-log",
+        "technical-mf057-backup-differential",
+        "technical-mf057-backup-incremental"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.3.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.3.2",
+      "literal": "CE5.3.2 Describir y crear alertas de notificaciones que envíen mensajes para dar seguimiento a la realización de los respaldos.",
+      "pdfPages": [
+        30
+      ],
+      "parts": [
+        {
+          "pdfPage": 30,
+          "text": "CE5.3.2 Describir y crear alertas de notificaciones que envíen mensajes para dar seguimiento a la realización de los respaldos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-alerts"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.3.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.3.3",
+      "literal": "CE5.3.3 En un supuesto práctico, debidamente caracterizado: - Implementar la estrategia de respaldo ( Backup ). - Implementar la estrategia de restauración de datos.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.3.3 En un supuesto práctico, debidamente caracterizado: - Implementar la estrategia de respaldo ( Backup ). - Implementar la estrategia de restauración de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-creation",
+        "technical-mf057-backup-restoration"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-RA5.4",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA5.4",
+      "literal": "RA5.4 Implementar el almacenamiento adecuado para apoyar la gestión de administración de bases de datos, de acuerdo con lo establecido.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "RA5.4 Implementar el almacenamiento adecuado para apoyar la gestión de administración de bases de datos, de acuerdo con lo establecido."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-CE5.4.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.4.1",
+      "literal": "CE5.4.1 Crear los arreglos de discos que serán utilizados según el diseño realizado.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.4.1 Crear los arreglos de discos que serán utilizados según el diseño realizado."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-disk-creation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.4.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.4.2",
+      "literal": "CE5.4.2 Aplicar al servidor de bases de datos los arreglos de discos creados.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.4.2 Aplicar al servidor de bases de datos los arreglos de discos creados."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-disk-server-application"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.4.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.4.3",
+      "literal": "CE5.4.3 Configurar la base de datos para que utilice los arreglos de discos. - Colocar los archivos de data en el disco de data. - Colocar los archivos log en el disco de log . - Colocar los archivos temporales en el disco de temporal.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.4.3 Configurar la base de datos para que utilice los arreglos de discos. - Colocar los archivos de data en el disco de data. - Colocar los archivos log en el disco de log . - Colocar los archivos temporales en el disco de temporal."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-disk-layout"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.4.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.4.4",
+      "literal": "CE5.4.4 Configurar la base de datos para que realice los respaldos en el disco o en los discos de respaldo.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.4.4 Configurar la base de datos para que realice los respaldos en el disco o en los discos de respaldo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-disk-configuration"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-RA5.5",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA5.5",
+      "literal": "RA5.5 Monitorear y controlar el funcionamiento de las bases de datos para asegurar la continuidad del negocio, cumpliendo los requerimientos establecidos.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "RA5.5 Monitorear y controlar el funcionamiento de las bases de datos para asegurar la continuidad del negocio, cumpliendo los requerimientos establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-CE5.5.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.5.1",
+      "literal": "CE5.5.1 Establecer alertas para las notificaciones del comportamiento de las bases de datos en: - Los eventos del porcentaje de espacio libre en los archivos de datos. - Los eventos en el log . - Los bloqueos de las transacciones. - La falta de espacio en los discos. - El alto uso de recursos del sistema (CPU y Memoria). - El servicio del motor de bases de datos no disponible.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.5.1 Establecer alertas para las notificaciones del comportamiento de las bases de datos en: - Los eventos del porcentaje de espacio libre en los archivos de datos. - Los eventos en el log . - Los bloqueos de las transacciones. - La falta de espacio en los discos. - El alto uso de recursos del sistema (CPU y Memoria). - El servicio del motor de bases de datos no disponible."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-monitor-alerts",
+        "technical-mf057-monitor-data-space",
+        "technical-mf057-monitor-log-events",
+        "technical-mf057-monitor-transaction-locks",
+        "technical-mf057-monitor-disk-space",
+        "technical-mf057-monitor-system-resources",
+        "technical-mf057-monitor-engine-unavailable"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.5.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.5.2",
+      "literal": "CE5.5.2 Monitorear las bases de datos utilizando las herramientas de manejo de bases de datos: - Las consultas de larga duración. - Consultas que causan bloqueos. - Utilización de los recursos del sistema. - Espacio en disco.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.5.2 Monitorear las bases de datos utilizando las herramientas de manejo de bases de datos: - Las consultas de larga duración. - Consultas que causan bloqueos. - Utilización de los recursos del sistema. - Espacio en disco."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-monitoring"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.5.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.5.3",
+      "literal": "CE5.5.3 En un supuesto práctico, debidamente caracterizado, automatizar los procesos que respondan a las alertas generadas para minimizar los tiempos de respuestas del monitoreo, que son: - Crecimiento automático de los archivos de datos. - La ejecución de limpieza de archivos de respaldos viejos. - Envío de alertas por correo electrónico o minimensajes.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.5.3 En un supuesto práctico, debidamente caracterizado, automatizar los procesos que respondan a las alertas generadas para minimizar los tiempos de respuestas del monitoreo, que son: - Crecimiento automático de los archivos de datos. - La ejecución de limpieza de archivos de respaldos viejos. - Envío de alertas por correo electrónico o minimensajes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-alert-response-automation",
+        "technical-mf057-old-backup-cleanup",
+        "technical-mf057-notification-automation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-RA5.6",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA5.6",
+      "literal": "RA5.6 Aplicar mantenimiento y actualizaciones de las base de datos para asegurar la continuidad del negocio, cumpliendo los requerimientos establecidos.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "RA5.6 Aplicar mantenimiento y actualizaciones de las base de datos para asegurar la continuidad del negocio, cumpliendo los requerimientos establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-CE5.6.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.6.1",
+      "literal": "CE5.6.1 Revisar periódicamente las actualizaciones disponibles del motor de bases de datos y del sistema operativo.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.6.1 Revisar periódicamente las actualizaciones disponibles del motor de bases de datos y del sistema operativo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-updates-review"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.6.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.6.2",
+      "literal": "CE5.6.2 Determinar la necesidad de aplicar las actualizaciones disponibles del motor de bases de datos y del sistema operativo.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.6.2 Determinar la necesidad de aplicar las actualizaciones disponibles del motor de bases de datos y del sistema operativo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-updates-need"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.6.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.6.3",
+      "literal": "CE5.6.3 Analizar en cuál ambiente conviene realizar las actualizaciones del motor de bases de datos o del sistema operativo. - De prueba. - De producción.",
+      "pdfPages": [
+        31
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.6.3 Analizar en cuál ambiente conviene realizar las actualizaciones del motor de bases de datos o del sistema operativo. - De prueba. - De producción."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-updates-environment"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.6.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.6.4",
+      "literal": "CE5.6.4 En un supuesto práctico, debidamente caracterizado: - Realizar pruebas de actualizaciones al motor de bases de datos y del sistema operativo en ambientes de pruebas para asegurar el correcto funcionamiento de las bases de datos y las aplicaciones que acceden a ellas. - Aplicar las actualizaciones al motor de bases de datos y del sistema operativo en ambientes de producción para asegurar el correcto funcionamiento de las bases de datos y las aplicaciones que acceden a ellas.",
+      "pdfPages": [
+        31,
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 31,
+          "text": "CE5.6.4 En un supuesto práctico, debidamente caracterizado: - Realizar pruebas de actualizaciones al motor de bases de datos y del sistema operativo en ambientes de pruebas para asegurar el correcto funcionamiento de las bases de datos y las aplicaciones que acceden a ellas. - Aplicar las actualizaciones al motor de bases de datos y del sistema operativo en ambientes de producción para asegurar el correcto funcionamiento de las bases de datos y las aplicaciones que acceden a"
+        },
+        {
+          "pdfPage": 32,
+          "text": "ellas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-updates-testing",
+        "technical-mf057-production-update-analysis"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-RA5.7",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA5.7",
+      "literal": "RA5.7 Realizar mantenimiento preventivo y correctivo a las base de datos para asegurar la continuidad del negocio, cumpliendo los requerimientos establecidos.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "RA5.7 Realizar mantenimiento preventivo y correctivo a las base de datos para asegurar la continuidad del negocio, cumpliendo los requerimientos establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-CE5.7.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.7.1",
+      "literal": "CE5.7.1 Crear planes de mantenimiento para la ejecución del proceso de reindexación/recreación de los índices, actualización de estadísticas y ejecución de revisión de consistencia interna de las tablas.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "CE5.7.1 Crear planes de mantenimiento para la ejecución del proceso de reindexación/recreación de los índices, actualización de estadísticas y ejecución de revisión de consistencia interna de las tablas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-maintenance-plan"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.7.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.7.2",
+      "literal": "CE5.7.2 Documentar los planes de mantenimientos creados para futuras consultas.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "CE5.7.2 Documentar los planes de mantenimientos creados para futuras consultas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-maintenance-plan-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.7.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.7.3",
+      "literal": "CE5.7.3 Realizar revisiones de la comunicación entre los servidores de aplicación y los servidores de bases de datos para asegurar que no existan fallas en las redes.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "CE5.7.3 Realizar revisiones de la comunicación entre los servidores de aplicación y los servidores de bases de datos para asegurar que no existan fallas en las redes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-server-communication"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.7.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.7.4",
+      "literal": "CE5.7.4 Verificar los tiempos de respuestas entre los servidores para asegurar la óptima calidad de la comunicación.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "CE5.7.4 Verificar los tiempos de respuestas entre los servidores para asegurar la óptima calidad de la comunicación."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-server-response"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-CE5.7.5",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE5.7.5",
+      "literal": "CE5.7.5 En un supuesto práctico, debidamente caracterizado: - Ejecutar comandos de recuperación de tablas. - Ejecutar comandos de eliminación de bloqueos. - Ejecutar comandos de actualización de estadísticas. - Hacer recuperación de data en un punto en el tiempo. - Verificar la consistencia de las tablas. - Verificar la consistencia de los discos.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "CE5.7.5 En un supuesto práctico, debidamente caracterizado: - Ejecutar comandos de recuperación de tablas. - Ejecutar comandos de eliminación de bloqueos. - Ejecutar comandos de actualización de estadísticas. - Hacer recuperación de data en un punto en el tiempo. - Verificar la consistencia de las tablas. - Verificar la consistencia de los discos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-table-recovery",
+        "technical-mf057-lock-removal",
+        "technical-mf057-database-statistics",
+        "technical-mf057-point-in-time-recovery",
+        "technical-mf057-table-consistency",
+        "technical-mf057-disk-consistency"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-c-administration",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Administración de base de datos. - Funciones del DBA. - Esquema conceptual. - Esquema interno. - Documentos. Diccionario de datos. Usuarios y privilegios. - Usuarios - Administradores de la base de datos. - Especializados. - Programadores de aplicaciones. - Accesos normales. Privilegios - Usuario. - Administrador. - Especiales. - Sistema. Recursos y herramientas. -Medios de almacenamientos. - Sistemas operativos. - Gestores de bases de datos. - Conectividad. Métodos de acceso. - ODBC. - ADO. - DAO. - JDBC. - ISAPI. - CGI. - RDO. - RDS. - Entre otros.",
+      "pdfPages": [
+        32,
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Administración de base de datos. - Funciones del DBA. - Esquema conceptual. - Esquema interno. - Documentos. Diccionario de datos. Usuarios y privilegios. - Usuarios - Administradores de la base de datos. - Especializados. - Programadores de aplicaciones. - Accesos normales. Privilegios - Usuario. - Administrador. - Especiales. - Sistema. Recursos y herramientas. -Medios de almacenamientos. - Sistemas operativos. - Gestores de bases de datos. - Conectividad. Métodos de acceso. - ODBC. - ADO."
+        },
+        {
+          "pdfPage": 33,
+          "text": "- DAO. - JDBC. - ISAPI. - CGI. - RDO. - RDS. - Entre otros."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-user-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-c-structure",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Estructura de una base de datos - Tipos de datos. - Campos. - Tablas. - Vistas. - Consultas Estructuras de información: Tablas. - Búsqueda de información en las tablas y vistas. - Captura de datos para las tablas: formularios. - Resumen de información: informes. Lista de acciones: macros, módulos, procedimientos almacenados, trigger . - Rol. - Create role … authorization … - Alter role. - Alter authorization. - Drop role. - Create approle. - Alter approle. - Drop approle. Esquema. - Conceptual . - Lógico . - Físico . - Objeto .",
+      "pdfPages": [
+        33,
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Estructura de una base de datos - Tipos de datos. - Campos. - Tablas. - Vistas. - Consultas Estructuras de información: Tablas. - Búsqueda de información en las tablas y vistas. - Captura de datos para las tablas: formularios. - Resumen de información: informes."
+        },
+        {
+          "pdfPage": 34,
+          "text": "Lista de acciones: macros, módulos, procedimientos almacenados, trigger . - Rol. - Create role … authorization … - Alter role. - Alter authorization. - Drop role. - Create approle. - Alter approle. - Drop approle. Esquema. - Conceptual . - Lógico . - Físico . - Objeto ."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-stored-procedures",
+        "technical-mf057-database-triggers",
+        "technical-mf057-conceptual-schema"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-c-backup-storage-monitoring",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Respaldo. - Completo. - Log. - Diferenciales. - Incrementales Alertas y notificaciones. - Eventos en la base de datos. - Rendimiento de base de datos - Correo electrónico de base de datos. - Asignar rol de correo electrónico y permisos. Respaldo y restauración de base de datos. - Archivos a copiar. - Depósito del sistema de ficheros. - Control de cambios. - Incremental a nivel de bloque. - Incremental o diferencial binaria. - Copia de seguridad de datos - en uso (ficheros abiertos, ficheros bloqueados, bases de datos en producción). - Redundancia. - Des-duplicación. - Limitaciones. - Implementación. - Horarios. - Restauración de copias de seguridad. Arreglo de discos - Tipos. Programas para la definición de arreglos. Servidor de base de datos. Monitoreo y control de las bases de datos. - Espacio libre en los archivos de datos. - Eventos en el log . - Bloqueos de las transacciones. - Espacio en los discos. - Uso de recursos del sistema (CPU, Memoria). - Servicio del motor de bases de datos no disponible. - Consultas de larga duración.",
+      "pdfPages": [
+        34,
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Respaldo. - Completo. - Log. - Diferenciales. - Incrementales Alertas y notificaciones. - Eventos en la base de datos. - Rendimiento de base de datos - Correo electrónico de base de datos. - Asignar rol de correo electrónico y permisos. Respaldo y restauración de base de datos. - Archivos a copiar. - Depósito del sistema de ficheros. - Control de cambios. - Incremental a nivel de bloque. - Incremental o diferencial binaria. - Copia de seguridad de datos - en uso (ficheros abiertos, ficheros bloqueados, bases de datos en producción). - Redundancia. - Des-duplicación. - Limitaciones."
+        },
+        {
+          "pdfPage": 35,
+          "text": "- Implementación. - Horarios. - Restauración de copias de seguridad. Arreglo de discos - Tipos. Programas para la definición de arreglos. Servidor de base de datos. Monitoreo y control de las bases de datos. - Espacio libre en los archivos de datos. - Eventos en el log . - Bloqueos de las transacciones. - Espacio en los discos. - Uso de recursos del sistema (CPU, Memoria). - Servicio del motor de bases de datos no disponible. - Consultas de larga duración."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-c-maintenance",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Revisión. - Sistema operativo. - Sistema gestor de base de datos. - Antivirus. - Actualizaciones - Parchos. - Tipos de actualizaciones (de prueba, de producción). - Herramientas para mantenimiento de sistema gestor de base de datos. Mantenimiento preventivo y correctivo. - Reindexación o recreación de índices. - Tiempo de respuesta. - Comandos de recuperación de tablas. - Comandos de eliminación de bloqueos.",
+      "pdfPages": [
+        35,
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Revisión. - Sistema operativo. - Sistema gestor de base de datos. - Antivirus. - Actualizaciones - Parchos. - Tipos de actualizaciones (de prueba, de producción). - Herramientas para mantenimiento de sistema gestor de base de datos. Mantenimiento preventivo y correctivo. - Reindexación o recreación de índices."
+        },
+        {
+          "pdfPage": 36,
+          "text": "- Tiempo de respuesta. - Comandos de recuperación de tablas. - Comandos de eliminación de bloqueos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-p-dba-functions",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Funciones de un administrador de base de datos.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Funciones de un administrador de base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-dba-functions"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-database-creation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de bases de datos debidamente estructurada.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Creación de bases de datos debidamente estructurada."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-creation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-dictionary-creation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de los diccionarios de datos para cada objeto de la base de datos.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Creación de los diccionarios de datos para cada objeto de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-data-dictionary"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-user-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los diferentes usuarios que puede crear.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Identificación de los diferentes usuarios que puede crear."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-user-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-privilege-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de privilegios que puede otorgar a cada usuario.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Identificación de privilegios que puede otorgar a cada usuario."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-privileges"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-tools-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los diferentes recursos y herramientas que puede utilizar en la administración de base de datos.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Identificación de los diferentes recursos y herramientas que puede utilizar en la administración de base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-administration-resources"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-resources",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Recursos que utilizará en la administración de base de datos.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Recursos que utilizará en la administración de base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-administration-resources"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-manager-administration",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Administración del Sistema Manejador de Base de Datos (estadísticas del sistema, problemas potenciales, tiempo de respuestas, precisión de los datos, facilidad de uso, actividad de los usuarios, etc).",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Administración del Sistema Manejador de Base de Datos (estadísticas del sistema, problemas potenciales, tiempo de respuestas, precisión de los datos, facilidad de uso, actividad de los usuarios, etc)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-manager-administration"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-user-privileges",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Privilegios de Usuario ( select, insert, update, alter, create, drop ).",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Privilegios de Usuario ( select, insert, update, alter, create, drop )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-user-select",
+        "technical-mf057-user-insert",
+        "technical-mf057-user-update",
+        "technical-mf057-user-alter",
+        "technical-mf057-user-create",
+        "technical-mf057-user-drop"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-administrator-privileges",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Privilegios del Administrador ( file, process, reload, grant, revoke, shutdown ).",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Privilegios del Administrador ( file, process, reload, grant, revoke, shutdown )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-admin-file",
+        "technical-mf057-admin-process",
+        "technical-mf057-admin-reload",
+        "technical-mf057-admin-grant",
+        "technical-mf057-admin-revoke",
+        "technical-mf057-admin-shutdown"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-special-privileges",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Privilegios Especiales ( all, usage ).",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Privilegios Especiales ( all, usage )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-special-all",
+        "technical-mf057-special-usage"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-system-privileges",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Privilegios de Sistema ( create session, create table, create sequence, create view, create trigger, create procedure, execute any procedure, create user, create role, drop user ).",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Privilegios de Sistema ( create session, create table, create sequence, create view, create trigger, create procedure, execute any procedure, create user, create role, drop user )."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-system-create-session",
+        "technical-mf057-system-create-table",
+        "technical-mf057-system-create-sequence",
+        "technical-mf057-system-create-view",
+        "technical-mf057-system-create-trigger",
+        "technical-mf057-system-create-procedure",
+        "technical-mf057-system-execute-any-procedure",
+        "technical-mf057-system-create-user",
+        "technical-mf057-system-create-role",
+        "technical-mf057-system-drop-user"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-access-application",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de distintos métodos de acces o: ODBC ( Open Database Connectivity - Conectividad abierta de bases de datos). - ADO ( ActiveX Data Objects – Objeto de datos activo). - DAO ( Data Access Objects - Objetos de acceso a datos) - JDBC ( Java Data Base Connectivity -Conectividad de base de datos Java). - ISAPI ( Internet Server Application Programming Interface -Interfaz de programación de aplicaciones para servidores de Internet). - CGI ( Common Gateway Interface -Interfaz de puerta de enlace común). - RDO ( Remote Data Object – Objeto de dato remoto). - RDS ( Remote Data Service – Servicio de datos remoto).",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Aplicación de distintos métodos de acces o: ODBC ( Open Database Connectivity - Conectividad abierta de bases de datos). - ADO ( ActiveX Data Objects – Objeto de datos activo). - DAO ( Data Access Objects - Objetos de acceso a datos) - JDBC ( Java Data Base Connectivity -Conectividad de base de datos Java). - ISAPI ( Internet Server Application Programming Interface -Interfaz de programación de aplicaciones para servidores de Internet). - CGI ( Common Gateway Interface -Interfaz de puerta de enlace común). - RDO ( Remote Data Object – Objeto de dato remoto). - RDS ( Remote Data Service – Servicio de datos remoto)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-access-odbc",
+        "technical-mf057-access-ado",
+        "technical-mf057-access-dao",
+        "technical-mf057-access-jdbc",
+        "technical-mf057-access-isapi",
+        "technical-mf057-access-cgi",
+        "technical-mf057-access-rdo",
+        "technical-mf057-access-rds"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-data-activities",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Administración de las actividades de los datos (vinculación con los usuarios, seguridad e integridad, respaldo y recuperación, desempeño y cambios en los requerimientos, estructura de almacenamiento, organización física, método de acceso).",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Administración de las actividades de los datos (vinculación con los usuarios, seguridad e integridad, respaldo y recuperación, desempeño y cambios en los requerimientos, estructura de almacenamiento, organización física, método de acceso)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-data-activities"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-reliability",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Asegurar la confiabilidad de la base de datos.",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Asegurar la confiabilidad de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-reliability"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-dictionary-establishment",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Establecer el diccionario de datos.",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Establecer el diccionario de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-data-dictionary"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-security-confirmation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Confirmar la seguridad de la base de datos.",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Confirmar la seguridad de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-security"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-access-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los diferentes métodos de acceso a bases de datos.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Identificación de los diferentes métodos de acceso a bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-access-methods"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-access-selection",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Determinación de cuál método de acceso utilizar dependiendo de la configuración y el gestor de base de datos instalado.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Determinación de cuál método de acceso utilizar dependiendo de la configuración y el gestor de base de datos instalado."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-access-methods"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-access-documentation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de los documentos necesarios para el método de acceso seleccionado y la estructura de las bases de datos.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Creación de los documentos necesarios para el método de acceso seleccionado y la estructura de las bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-access-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-data-activities-documentation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Documentación de las actividades que se realizaran con los datos, dependiendo del uso.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Documentación de las actividades que se realizaran con los datos, dependiendo del uso."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-data-activities-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-users-roles",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de usuarios y asignación de diferentes roles dependiendo del gestor de base de datos.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Creación de usuarios y asignación de diferentes roles dependiendo del gestor de base de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-users"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-roles-changes",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Reestructuración y eliminación de los roles de los usuarios.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Reestructuración y eliminación de los roles de los usuarios."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-roles"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-documents-activities",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Documentos y actividades de los datos.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Documentos y actividades de los datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-data-activities-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-schema",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación del esquema y respaldo a utilizar según requerimientos.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Identificación del esquema y respaldo a utilizar según requerimientos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-schema"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-alert-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de las diferentes alertas y notificaciones que se pueden crear en el gestor de base de datos seleccionado.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Identificación de las diferentes alertas y notificaciones que se pueden crear en el gestor de base de datos seleccionado."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-alerts"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-alert-creation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación alertas y notificaciones partiendo de las actividades de los datos y los usuarios.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Creación alertas y notificaciones partiendo de las actividades de los datos y los usuarios."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-alerts"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los diferentes respaldos ( backup ) que se pueden realizar partiendo del sistema gestor de base de datos seleccionado.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Identificación de los diferentes respaldos ( backup ) que se pueden realizar partiendo del sistema gestor de base de datos seleccionado."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-types",
+        "technical-mf057-backup-full",
+        "technical-mf057-backup-log",
+        "technical-mf057-backup-differential",
+        "technical-mf057-backup-incremental"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-options",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Diferentes respaldos que se pueden realizar partiendo del sistema gestor de base de datos seleccionado.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Diferentes respaldos que se pueden realizar partiendo del sistema gestor de base de datos seleccionado."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-selection",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Selección del tipo de respaldo más apropiado según necesidad.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Selección del tipo de respaldo más apropiado según necesidad."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-limits",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de limitaciones que puede tener al crear el respaldo.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Identificación de limitaciones que puede tener al crear el respaldo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-limits"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-time",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Determinación de la mejor hora para realizar el respaldo.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Determinación de la mejor hora para realizar el respaldo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-time"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-creation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de respaldo siguiendo los estándares establecidos.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Creación de respaldo siguiendo los estándares establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-creation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-backup-restoration",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Restauración de copias de seguridad.",
+      "pdfPages": [
+        34
+      ],
+      "parts": [
+        {
+          "pdfPage": 34,
+          "text": "Restauración de copias de seguridad."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-backup-restoration"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-disk-types",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los diferentes arreglos de discos que se pueden utilizar: - Arreglo redundante de discos independientes (RAID). - Tipos de arreglos. - Arreglo de Disco RAIDø ( striping ). - Arreglo de Disco RAID1 ( Mirroring ). - Arreglo de Disco RAID5 (distribuido con paridad). - Arreglo de Disco Raid10 (0+1) (distribuido y espejo).",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Identificación de los diferentes arreglos de discos que se pueden utilizar: - Arreglo redundante de discos independientes (RAID). - Tipos de arreglos. - Arreglo de Disco RAIDø ( striping ). - Arreglo de Disco RAID1 ( Mirroring ). - Arreglo de Disco RAID5 (distribuido con paridad). - Arreglo de Disco Raid10 (0+1) (distribuido y espejo)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-disk-types",
+        "technical-mf057-raid-zero",
+        "technical-mf057-raid-one",
+        "technical-mf057-raid-five",
+        "technical-mf057-raid-ten-distinction"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-disk-tools",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de programas usados para la definición de arreglos de disco.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Identificación de programas usados para la definición de arreglos de disco."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-disk-tools"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-disk-selection",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Selección del tipo de arreglo de discos más conveniente, según disponibilidad de la empresa.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Selección del tipo de arreglo de discos más conveniente, según disponibilidad de la empresa."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-disk-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-database-disk-configuration",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Configuración de bases de datos para que utilicen los arreglos de discos: - Archivos de data en disco de data. - Archivos log en disco de log . - Archivos temporales en disco de temporal. - Archivos de respaldo en disco de respaldo.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Configuración de bases de datos para que utilicen los arreglos de discos: - Archivos de data en disco de data. - Archivos log en disco de log . - Archivos temporales en disco de temporal. - Archivos de respaldo en disco de respaldo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-disk-layout",
+        "technical-mf057-backup-disk-configuration"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-disk-configuration",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Configuración de los arreglos de discos.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Configuración de los arreglos de discos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-disk-creation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-database-array-configuration",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Configuración de la base de datos para el uso de arreglos.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Configuración de la base de datos para el uso de arreglos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-disk-layout"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-monitor-alert-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de las alertas sobre el comportamiento de las bases de datos.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Identificación de las alertas sobre el comportamiento de las bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-monitor-alerts"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-monitor-alert-documentation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Documentación de las alertas y notificaciones que deben ser creadas.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Documentación de las alertas y notificaciones que deben ser creadas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-monitor-alert-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-monitor-alert-creation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de las alertas y notificaciones del comportamiento de las bases de datos.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Creación de las alertas y notificaciones del comportamiento de las bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-monitor-alerts"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-monitor-tools",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Utilización de las herramientas de manejo de bases de datos para monitorear.",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Utilización de las herramientas de manejo de bases de datos para monitorear."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-monitoring"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-review-periods",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Establecimientos de los períodos de revisión de los servidores (hardware y software).",
+      "pdfPages": [
+        35
+      ],
+      "parts": [
+        {
+          "pdfPage": 35,
+          "text": "Establecimientos de los períodos de revisión de los servidores (hardware y software)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-review-periods"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-hardware-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación del hardware y software que requieren mantenimiento o actualización.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Identificación del hardware y software que requieren mantenimiento o actualización."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-maintenance-components"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-maintenance-tools",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Diferentes herramientas disponibles para la aplicación de mantenimiento y actualización.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Diferentes herramientas disponibles para la aplicación de mantenimiento y actualización."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-maintenance-tools"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-maintenance-need",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Determinación de la necesidad de aplicar el mantenimiento o actualización disponible.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Determinación de la necesidad de aplicar el mantenimiento o actualización disponible."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-updates-need"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-maintenance-environment",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Determinación del ambiente en el que se realizarán los mantenimientos y actualizaciones.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Determinación del ambiente en el que se realizarán los mantenimientos y actualizaciones."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-updates-environment"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-maintenance-application",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Realización de mantenimiento y actualizaciones a los servidores (hardware y software): - Monitoreo constante del sistema. - Documentación de las diferentes actividades del sistema. - Reindexación o recreación de índices. - Verificación de consultas. - Planes de nuevas consultas. - Comunicación entre servidores. - Tiempo de respuesta entre servidores o estaciones de trabajo. - Comandos de recuperación de tablas. - Comandos de eliminación de bloqueos. - Documentación de los mantenimientos y actualizaciones realizados.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Realización de mantenimiento y actualizaciones a los servidores (hardware y software): - Monitoreo constante del sistema. - Documentación de las diferentes actividades del sistema. - Reindexación o recreación de índices. - Verificación de consultas. - Planes de nuevas consultas. - Comunicación entre servidores. - Tiempo de respuesta entre servidores o estaciones de trabajo. - Comandos de recuperación de tablas. - Comandos de eliminación de bloqueos. - Documentación de los mantenimientos y actualizaciones realizados."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-updates-testing",
+        "technical-mf057-server-communication",
+        "technical-mf057-table-recovery",
+        "technical-mf057-lock-removal",
+        "technical-mf057-system-documentation",
+        "technical-mf057-query-planning"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-system-documentation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Documentación constante de las diferentes actividades del sistema.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Documentación constante de las diferentes actividades del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-system-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-statistics-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de datos estadísticos para determinar las acciones futuras a realizar.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Identificación de datos estadísticos para determinar las acciones futuras a realizar."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-statistics"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-index-verification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Verificación de los índices para determinar si es necesario la reindexación o la recreación de los mismos.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Verificación de los índices para determinar si es necesario la reindexación o la recreación de los mismos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-indexes"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-query-planning",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Planeación de nuevas consultas para uso futuro y buen funcionamiento del sistema.",
+      "pdfPages": [
+        36
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Planeación de nuevas consultas para uso futuro y buen funcionamiento del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-query-planning"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-server-corrections",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Realización de correcciones de lugar a partir de las pruebas realizadas.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Realización de correcciones de lugar a partir de las pruebas realizadas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-server-corrections"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-statistics-scheduling",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Programación de análisis periódicos de los datos estadísticos.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Programación de análisis periódicos de los datos estadísticos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-statistics-scheduling"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-statistics-update",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Actualización de los datos estadísticos.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Actualización de los datos estadísticos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-database-statistics"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-correction-documentation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Documentación de las correcciones hechas para uso futuro.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Documentación de las correcciones hechas para uso futuro."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-correction-documentation"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-p-server-tests",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de pruebas a los servidores para comprobar si mantienen comunicación y el tiempo de respuesta.",
+      "pdfPages": [
+        36,
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 36,
+          "text": "Aplicación de pruebas a los servidores para comprobar si"
+        },
+        {
+          "pdfPage": 37,
+          "text": "mantienen comunicación y el tiempo de respuesta."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf057-server-response"
+      ]
+    },
+    {
+      "id": "ifc006-mf057-a-automation",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la importancia de automatizar tareas administrativas.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Valoración de la importancia de automatizar tareas administrativas."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-a-planning",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Disposición a la planificación de las propias tareas y a la autoevaluación de lo conseguido.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Disposición a la planificación de las propias tareas y a la autoevaluación de lo conseguido."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-a-integrity-1",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Adopción de medidas para mantener la integridad y consistencia de la información.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Adopción de medidas para mantener la integridad y consistencia de la información."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_ONLY_IF_EXPLICIT_TASK",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-a-security-interest",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Interés por el cumplimiento de los requisitos de seguridad.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Interés por el cumplimiento de los requisitos de seguridad."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-a-integrity-2",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Adopción de medidas para mantener la integridad y consistencia de la información.",
+      "pdfPages": [
+        32
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Adopción de medidas para mantener la integridad y consistencia de la información."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_ONLY_IF_EXPLICIT_TASK",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-a-users",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Interés por atender la demanda de los usuarios referentes al monitoreo y control de base de datos.",
+      "pdfPages": [
+        32,
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 32,
+          "text": "Interés por atender la demanda de los usuarios"
+        },
+        {
+          "pdfPage": 33,
+          "text": "referentes al monitoreo y control de base de datos."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-a-incidents",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la importancia de registrar por escritorio todas las incidencias, así como las soluciones aportadas.",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Valoración de la importancia de registrar por escritorio todas las incidencias, así como las soluciones aportadas."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-a-maintenance",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de las normas en la aplicación de mantenimiento preventivo y correctivo.",
+      "pdfPages": [
+        33
+      ],
+      "parts": [
+        {
+          "pdfPage": 33,
+          "text": "Valoración de las normas en la aplicación de mantenimiento preventivo y correctivo."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-m-prior",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Explicación previa de las funciones y objetivos de la administración de la base de datos.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Explicación previa de las funciones y objetivos de la administración de la base de datos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-m-access",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de prácticas donde el estudiante crea los parámetros de acceso y seguridad para apoyar la gestión de administración de bases de datos, tomando parámetros establecidos.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Realización de prácticas donde el estudiante crea los parámetros de acceso y seguridad para apoyar la gestión de administración de bases de datos, tomando parámetros establecidos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-m-backup",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de prácticas en el laboratorio de informática en la configuración de base de datos en donde el estudiante realice los respaldos en el disco o en los discos de respaldo.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Realización de prácticas en el laboratorio de informática en la configuración de base de datos en donde el estudiante realice los respaldos en el disco o en los discos de respaldo."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-m-project",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de proyecto basado en la administración y modificación de bases de datos, siguiendo parámetros establecidos.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Realización de proyecto basado en la administración y modificación de bases de datos, siguiendo parámetros establecidos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-m-case-study",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Estudio de casos, en relación con el mantenimiento y actualizaciones de las bases de datos, siguiendo un orden establecidos.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Estudio de casos, en relación con el mantenimiento y actualizaciones de las bases de datos, siguiendo un orden establecidos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf057-m-feedback",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Retroalimentación positiva en cada sección de clase.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "Retroalimentación positiva en cada sección de clase."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "dba-definition",
+      "grade": 5,
+      "label": "Papel del DBA",
+      "match": "papel del administrador de bases? de datos|definicion (?:del? )?dba",
+      "relation": "la relación entre el papel del DBA y la administración de los datos de la organización ficticia",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.1.1"
+      ],
+      "pages": [
+        29
+      ]
+    },
+    {
+      "id": "dba-functions",
+      "grade": 5,
+      "label": "Funciones del DBA",
+      "match": "funciones (?:del? )?dba",
+      "relation": "la correspondencia entre las funciones administrativas descritas y las necesidades indicadas de la base de datos del caso",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.1.2",
+        "ifc006-mf057-p-dba-functions"
+      ],
+      "pages": [
+        29,
+        32
+      ]
+    },
+    {
+      "id": "structure-management",
+      "grade": 5,
+      "label": "Administración de la estructura",
+      "match": "administra el dba la estructura",
+      "relation": "la relación entre la función del DBA y el mantenimiento de la estructura de la base de datos del caso",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.1.2"
+      ],
+      "pages": [
+        29
+      ]
+    },
+    {
+      "id": "data-activities",
+      "grade": 5,
+      "label": "Actividades de los datos",
+      "match": "actividades de los datos",
+      "relation": "la correspondencia entre las actividades de los datos, los estándares, la guía de acción y los controles solicitados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.4",
+        "ifc006-mf057-p-data-activities"
+      ],
+      "pages": [
+        30,
+        33
+      ],
+      "exclude": "\\bdocument\\w*\\b"
+    },
+    {
+      "id": "manager-administration",
+      "grade": 5,
+      "label": "Administración del gestor",
+      "match": "estadisticas y los problemas potenciales",
+      "relation": "la relación entre los datos del sistema gestor, los problemas identificados y la acción administrativa solicitada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-manager-administration",
+        "ifc006-mf057-CE5.1.2"
+      ],
+      "pages": [
+        29,
+        32
+      ]
+    },
+    {
+      "id": "data-dictionary",
+      "grade": 5,
+      "label": "Diccionario de datos",
+      "match": "diccionario de datos",
+      "relation": "la correspondencia entre los objetos proporcionados y las entradas solicitadas de su diccionario de datos",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-dictionary-creation",
+        "ifc006-mf057-p-dictionary-establishment",
+        "ifc006-mf057-CE5.1.2"
+      ],
+      "pages": [
+        29,
+        32,
+        33
+      ],
+      "requires": "\\b(?:crea|crear|crean|cree|establece|establecer)\\b"
+    },
+    {
+      "id": "database-reliability",
+      "grade": 5,
+      "label": "Confiabilidad de la base de datos",
+      "match": "confiabilidad de la base de datos",
+      "relation": "la correspondencia entre los resultados de las pruebas y las condiciones de confiabilidad indicadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-reliability",
+        "ifc006-mf057-CE5.1.2"
+      ],
+      "pages": [
+        29,
+        33
+      ]
+    },
+    {
+      "id": "database-security",
+      "grade": 5,
+      "label": "Seguridad de la base de datos",
+      "match": "seguridad de la base de datos",
+      "relation": "la correspondencia entre los permisos observados y las condiciones de seguridad indicadas para la base de práctica",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-security-confirmation",
+        "ifc006-mf057-CE5.1.2"
+      ],
+      "pages": [
+        29,
+        33
+      ],
+      "requires": "\\b(?:verific\\w*|confirm\\w*)\\b"
+    },
+    {
+      "id": "dba-documentation",
+      "grade": 5,
+      "label": "Documentación del DBA",
+      "match": "documentacion que recibe y entrega el dba",
+      "relation": "la función de la documentación recibida y entregada por el DBA sobre la estructura, la creación, el diccionario y los usuarios descritos",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.1.3"
+      ],
+      "pages": [
+        29,
+        30
+      ]
+    },
+    {
+      "id": "administration-resources",
+      "grade": 5,
+      "label": "Recursos de administración",
+      "match": "medios de almacenamiento|recursos de administracion de bases? de datos",
+      "relation": "la correspondencia entre las funciones de los recursos disponibles y las necesidades administrativas indicadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.1.4",
+        "ifc006-mf057-p-tools-identification",
+        "ifc006-mf057-p-resources"
+      ],
+      "pages": [
+        30,
+        32
+      ]
+    },
+    {
+      "id": "access-methods",
+      "grade": 5,
+      "label": "Métodos de acceso",
+      "match": "metodos de acceso|mecanismos (?:odbc|de acceso)|metodo de acceso a la base",
+      "relation": "la correspondencia entre las características del método de acceso, la configuración y el gestor descritos",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.1",
+        "ifc006-mf057-p-access-identification",
+        "ifc006-mf057-p-access-selection"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "access-odbc",
+      "grade": 5,
+      "label": "Acceso ODBC",
+      "match": "metodo de acceso odbc",
+      "relation": "la correspondencia entre el uso de ODBC en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "access-ado",
+      "grade": 5,
+      "label": "Acceso ADO",
+      "match": "metodo de acceso ado",
+      "relation": "la correspondencia entre el uso de ADO en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "access-dao",
+      "grade": 5,
+      "label": "Acceso DAO",
+      "match": "metodo de acceso dao",
+      "relation": "la correspondencia entre el uso de DAO en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "access-jdbc",
+      "grade": 5,
+      "label": "Acceso JDBC",
+      "match": "metodo de acceso jdbc",
+      "relation": "la correspondencia entre el uso de JDBC en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "access-isapi",
+      "grade": 5,
+      "label": "Acceso ISAPI",
+      "match": "metodo de acceso isapi",
+      "relation": "la correspondencia entre el uso de ISAPI en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "access-cgi",
+      "grade": 5,
+      "label": "Acceso CGI",
+      "match": "metodo de acceso cgi",
+      "relation": "la correspondencia entre el uso de CGI en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "access-rdo",
+      "grade": 5,
+      "label": "Acceso RDO",
+      "match": "metodo de acceso rdo",
+      "relation": "la correspondencia entre el uso de RDO en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "access-rds",
+      "grade": 5,
+      "label": "Acceso RDS",
+      "match": "metodo de acceso rds",
+      "relation": "la correspondencia entre el uso de RDS en la simulación y la configuración de acceso indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-application"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "database-structure",
+      "grade": 5,
+      "label": "Estructura de la base de datos",
+      "match": "estructura de (?:tablas|la tabla|la base de datos)",
+      "relation": "la correspondencia entre los campos, tablas o vistas expresamente solicitados y los requisitos de información dados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.2"
+      ],
+      "pages": [
+        30
+      ],
+      "requires": "\\b(?:analiz\\w*|modific\\w*)\\b"
+    },
+    {
+      "id": "stored-procedures",
+      "grade": 5,
+      "label": "Procedimiento almacenado",
+      "match": "procedimiento almacenado",
+      "relation": "la relación entre la función del procedimiento almacenado proporcionado y el comportamiento descrito en el caso",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.2",
+        "ifc006-mf057-c-structure"
+      ],
+      "pages": [
+        30,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "database-triggers",
+      "grade": 5,
+      "label": "Disparador de la base de datos",
+      "match": "disparador",
+      "relation": "la correspondencia entre el cambio solicitado al disparador, el evento indicado y el comportamiento que debe mantenerse",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.2",
+        "ifc006-mf057-c-structure"
+      ],
+      "pages": [
+        30,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "conceptual-schema",
+      "grade": 5,
+      "label": "Esquema conceptual",
+      "match": "esquema conceptual",
+      "relation": "la correspondencia entre las entidades y relaciones del esquema dado y los requisitos de información solicitados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.2",
+        "ifc006-mf057-c-structure"
+      ],
+      "pages": [
+        30,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "database-documentation",
+      "grade": 5,
+      "label": "Documentación de la base de datos",
+      "match": "documentacion de la estructura",
+      "relation": "la correspondencia entre la documentación solicitada y la estructura y los cambios proporcionados de la base de práctica",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.3"
+      ],
+      "pages": [
+        30
+      ]
+    },
+    {
+      "id": "access-documentation",
+      "grade": 5,
+      "label": "Documentación del acceso",
+      "match": "metodo de acceso seleccionado y la estructura",
+      "relation": "la correspondencia entre la documentación del método de acceso seleccionado y la estructura de la base de datos indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-access-documentation"
+      ],
+      "pages": [
+        34
+      ]
+    },
+    {
+      "id": "data-activities-documentation",
+      "grade": 5,
+      "label": "Documentación de actividades",
+      "match": "actividades que se realizaran con los datos",
+      "relation": "la correspondencia entre las actividades de datos documentadas y el uso indicado en el caso ficticio",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-data-activities-documentation",
+        "ifc006-mf057-p-documents-activities",
+        "ifc006-mf057-CE5.2.4"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "database-roles",
+      "grade": 5,
+      "label": "Roles de la base de datos",
+      "match": "crea los roles|reestructura los roles|rol senalado",
+      "relation": "la correspondencia entre el cambio de roles solicitado, los perfiles ficticios y los permisos que deben mantenerse",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.5",
+        "ifc006-mf057-p-roles-changes"
+      ],
+      "pages": [
+        30,
+        34
+      ],
+      "relationsByMode": {
+        "creation": "la correspondencia entre los roles creados, los permisos asignados a los objetos y los perfiles ficticios indicados"
+      }
+    },
+    {
+      "id": "security-policy",
+      "grade": 5,
+      "label": "Política de seguridad",
+      "match": "configuracion de seguridad de los usuarios",
+      "relation": "la relación entre las opciones de contraseñas y reintentos descritas y la política de seguridad de la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.6"
+      ],
+      "pages": [
+        30
+      ],
+      "requires": "\\bdescrib\\w*\\b"
+    },
+    {
+      "id": "database-creation",
+      "grade": 5,
+      "label": "Creación de la base de datos",
+      "match": "crea la base de datos",
+      "relation": "la correspondencia entre la base de práctica creada y la estructura y los datos ficticios solicitados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.7",
+        "ifc006-mf057-p-database-creation"
+      ],
+      "pages": [
+        30,
+        32
+      ]
+    },
+    {
+      "id": "database-users",
+      "grade": 5,
+      "label": "Usuarios de la base de datos",
+      "match": "crea los usuarios ficticios",
+      "relation": "la correspondencia entre los usuarios de la simulación, los roles asignados y los perfiles ficticios indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.7",
+        "ifc006-mf057-p-users-roles"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "user-types",
+      "grade": 5,
+      "label": "Tipos de usuarios",
+      "match": "tipos de usuarios de bases? de datos",
+      "relation": "la correspondencia entre los tipos de usuarios identificados y las funciones descritas en los perfiles ficticios",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-user-identification",
+        "ifc006-mf057-c-administration"
+      ],
+      "pages": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": "database-privileges",
+      "grade": 5,
+      "label": "Privilegios de usuarios",
+      "match": "privilegios que corresponden a cada usuario",
+      "relation": "la correspondencia entre los privilegios identificados y las acciones permitidas a los usuarios ficticios",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-privilege-identification"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "security-application",
+      "grade": 5,
+      "label": "Aplicación de seguridad",
+      "match": "aplica los roles y la configuracion de seguridad",
+      "relation": "la correspondencia entre los roles y opciones aplicados en la simulación y la configuración de seguridad indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.7"
+      ],
+      "pages": [
+        30
+      ]
+    },
+    {
+      "id": "data-migration",
+      "grade": 5,
+      "label": "Migración de datos",
+      "match": "migracion de los datos",
+      "relation": "la correspondencia entre los datos ficticios del destino, el mapeo solicitado y la conservación del origen",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.2.7"
+      ],
+      "pages": [
+        30
+      ]
+    },
+    {
+      "id": "user-select",
+      "grade": 5,
+      "label": "Privilegio SELECT",
+      "match": "privilegio select",
+      "relation": "la correspondencia entre el alcance de SELECT y las acciones permitidas al usuario ficticio según la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-user-privileges"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "user-insert",
+      "grade": 5,
+      "label": "Privilegio INSERT",
+      "match": "privilegio insert",
+      "relation": "la correspondencia entre el alcance de INSERT y las acciones permitidas al usuario ficticio según la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-user-privileges"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "user-update",
+      "grade": 5,
+      "label": "Privilegio UPDATE",
+      "match": "privilegio update",
+      "relation": "la correspondencia entre el alcance de UPDATE y las acciones permitidas al usuario ficticio según la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-user-privileges"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "user-alter",
+      "grade": 5,
+      "label": "Privilegio ALTER",
+      "match": "privilegio alter",
+      "relation": "la correspondencia entre el alcance de ALTER y las acciones permitidas al usuario ficticio según la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-user-privileges"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "user-create",
+      "grade": 5,
+      "label": "Privilegio CREATE",
+      "match": "privilegio create",
+      "relation": "la correspondencia entre el alcance de CREATE y las acciones permitidas al usuario ficticio según la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-user-privileges"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "user-drop",
+      "grade": 5,
+      "label": "Privilegio DROP",
+      "match": "privilegio drop",
+      "relation": "la correspondencia entre el alcance de DROP y las acciones permitidas al usuario ficticio según la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-user-privileges"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "admin-file",
+      "grade": 5,
+      "label": "Privilegio administrativo FILE",
+      "match": "privilegio administrativo file",
+      "relation": "la relación entre la función administrativa de FILE y el alcance descrito en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-administrator-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "admin-process",
+      "grade": 5,
+      "label": "Privilegio administrativo PROCESS",
+      "match": "privilegio administrativo process",
+      "relation": "la relación entre la función administrativa de PROCESS y el alcance descrito en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-administrator-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "admin-reload",
+      "grade": 5,
+      "label": "Privilegio administrativo RELOAD",
+      "match": "privilegio administrativo reload",
+      "relation": "la relación entre la función administrativa de RELOAD y el alcance descrito en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-administrator-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "admin-grant",
+      "grade": 5,
+      "label": "Privilegio administrativo GRANT",
+      "match": "privilegio administrativo grant",
+      "relation": "la relación entre la función administrativa de GRANT y el alcance descrito en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-administrator-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "admin-revoke",
+      "grade": 5,
+      "label": "Privilegio administrativo REVOKE",
+      "match": "privilegio administrativo revoke",
+      "relation": "la relación entre la función administrativa de REVOKE y el alcance descrito en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-administrator-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "admin-shutdown",
+      "grade": 5,
+      "label": "Privilegio administrativo SHUTDOWN",
+      "match": "privilegio administrativo shutdown",
+      "relation": "la relación entre la función administrativa de SHUTDOWN y el alcance descrito en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-administrator-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "special-all",
+      "grade": 5,
+      "label": "Privilegio especial ALL",
+      "match": "privilegio especial all",
+      "relation": "la correspondencia entre el alcance del privilegio ALL y las condiciones descritas en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-special-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "special-usage",
+      "grade": 5,
+      "label": "Privilegio especial USAGE",
+      "match": "privilegio especial usage",
+      "relation": "la correspondencia entre el alcance del privilegio USAGE y las condiciones descritas en la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-special-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-session",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE SESSION",
+      "match": "privilegio de sistema create session",
+      "relation": "la correspondencia entre el alcance de CREATE SESSION y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-table",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE TABLE",
+      "match": "privilegio de sistema create table",
+      "relation": "la correspondencia entre el alcance de CREATE TABLE y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-sequence",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE SEQUENCE",
+      "match": "privilegio de sistema create sequence",
+      "relation": "la correspondencia entre el alcance de CREATE SEQUENCE y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-view",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE VIEW",
+      "match": "privilegio de sistema create view",
+      "relation": "la correspondencia entre el alcance de CREATE VIEW y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-trigger",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE TRIGGER",
+      "match": "privilegio de sistema create trigger",
+      "relation": "la correspondencia entre el alcance de CREATE TRIGGER y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-procedure",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE PROCEDURE",
+      "match": "privilegio de sistema create procedure",
+      "relation": "la correspondencia entre el alcance de CREATE PROCEDURE y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-execute-any-procedure",
+      "grade": 5,
+      "label": "Privilegio de sistema EXECUTE ANY PROCEDURE",
+      "match": "privilegio de sistema execute any procedure",
+      "relation": "la correspondencia entre el alcance de EXECUTE ANY PROCEDURE y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-user",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE USER",
+      "match": "privilegio de sistema create user",
+      "relation": "la correspondencia entre el alcance de CREATE USER y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-create-role",
+      "grade": 5,
+      "label": "Privilegio de sistema CREATE ROLE",
+      "match": "privilegio de sistema create role",
+      "relation": "la correspondencia entre el alcance de CREATE ROLE y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "system-drop-user",
+      "grade": 5,
+      "label": "Privilegio de sistema DROP USER",
+      "match": "privilegio de sistema drop user",
+      "relation": "la correspondencia entre el alcance de DROP USER y las acciones permitidas según la ficha del gestor",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-privileges"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "backup-schema",
+      "grade": 5,
+      "label": "Esquema y frecuencia de respaldo",
+      "match": "esquema y la frecuencia de respaldo",
+      "relation": "la correspondencia entre el esquema y la frecuencia de respaldo identificados y los requerimientos y ventanas disponibles",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.1",
+        "ifc006-mf057-p-backup-schema"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "backup-types",
+      "grade": 5,
+      "label": "Tipos de respaldo",
+      "match": "respaldos de bases? de datos completos|tipo de respaldo",
+      "relation": "la correspondencia entre las características de los tipos de respaldo considerados y la necesidad indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.1",
+        "ifc006-mf057-p-backup-identification",
+        "ifc006-mf057-p-backup-options",
+        "ifc006-mf057-p-backup-selection"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "backup-full",
+      "grade": 5,
+      "label": "Respaldo completo",
+      "match": "respaldo completo",
+      "relation": "la correspondencia entre el respaldo completo identificado y sus características en la secuencia de copias ficticias dada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.1",
+        "ifc006-mf057-p-backup-identification"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "backup-log",
+      "grade": 5,
+      "label": "Respaldo del log",
+      "match": "respaldo del log",
+      "relation": "la correspondencia entre el respaldo del log identificado y sus características en la secuencia de copias ficticias dada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.1",
+        "ifc006-mf057-p-backup-identification"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "backup-differential",
+      "grade": 5,
+      "label": "Respaldo diferencial",
+      "match": "respaldo diferencial",
+      "relation": "la correspondencia entre el respaldo diferencial identificado y sus características en la secuencia de copias ficticias dada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.1",
+        "ifc006-mf057-p-backup-identification"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "backup-incremental",
+      "grade": 5,
+      "label": "Respaldo incremental",
+      "match": "respaldo incremental",
+      "relation": "la correspondencia entre el respaldo incremental identificado y sus características en la secuencia de copias ficticias dada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.1",
+        "ifc006-mf057-p-backup-identification"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "backup-limits",
+      "grade": 5,
+      "label": "Limitaciones del respaldo",
+      "match": "limitaciones del respaldo",
+      "relation": "la relación entre las limitaciones del respaldo identificadas y el espacio, el tiempo y las condiciones dados",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-backup-limits"
+      ],
+      "pages": [
+        34
+      ]
+    },
+    {
+      "id": "backup-time",
+      "grade": 5,
+      "label": "Horario del respaldo",
+      "match": "horario del respaldo",
+      "relation": "la correspondencia entre el horario seleccionado para el respaldo y el uso y las ventanas de disponibilidad indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-backup-time"
+      ],
+      "pages": [
+        34
+      ]
+    },
+    {
+      "id": "backup-alerts",
+      "grade": 5,
+      "label": "Alertas de respaldo",
+      "match": "alertas? de seguimiento de(?:l| los)? respaldos?|alertas y notificaciones de respaldo",
+      "relation": "la correspondencia entre las alertas de respaldo solicitadas, el evento de seguimiento y las condiciones de notificación de la ficha",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.2",
+        "ifc006-mf057-p-backup-alert-identification",
+        "ifc006-mf057-p-backup-alert-creation"
+      ],
+      "pages": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "backup-creation",
+      "grade": 5,
+      "label": "Creación del respaldo",
+      "match": "implementa el respaldo",
+      "relation": "la correspondencia entre el respaldo de práctica realizado y la estrategia y los estándares indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.3",
+        "ifc006-mf057-p-backup-creation"
+      ],
+      "pages": [
+        31,
+        34
+      ],
+      "application": "El respaldo de práctica conserva los datos ficticios y las opciones solicitados en la estrategia indicada."
+    },
+    {
+      "id": "backup-restoration",
+      "grade": 5,
+      "label": "Restauración de la copia",
+      "match": "restaura (?:la copia|el respaldo)",
+      "relation": "la correspondencia entre los datos restaurados en el destino de práctica, la copia indicada y la conservación del origen",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.3.3",
+        "ifc006-mf057-p-backup-restoration"
+      ],
+      "pages": [
+        31,
+        34
+      ],
+      "application": "El destino de práctica contiene los datos de la copia indicada y el origen se conserva según lo solicitado."
+    },
+    {
+      "id": "disk-types",
+      "grade": 5,
+      "label": "Tipos de arreglos de discos",
+      "match": "tipos de arreglos de discos|arreglo de discos del servidor",
+      "relation": "la correspondencia entre la organización del arreglo de discos y las condiciones indicadas de almacenamiento",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-disk-types",
+        "ifc006-mf057-p-disk-selection"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "raid-zero",
+      "grade": 5,
+      "label": "Arreglo RAID0",
+      "match": "raid0(?!\\+|[0-9])",
+      "relation": "la correspondencia entre la organización del arreglo RAID0 y el diagrama proporcionado",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-disk-types"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "raid-one",
+      "grade": 5,
+      "label": "Arreglo RAID1",
+      "match": "raid1(?!\\+|[0-9])",
+      "relation": "la correspondencia entre la organización del arreglo RAID1 y el diagrama proporcionado",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-disk-types"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "raid-five",
+      "grade": 5,
+      "label": "Arreglo RAID5",
+      "match": "raid5(?!\\+|[0-9])",
+      "relation": "la correspondencia entre la organización del arreglo RAID5 y el diagrama proporcionado",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-disk-types"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "raid-ten-distinction",
+      "grade": 5,
+      "label": "RAID10 frente a RAID0+1",
+      "match": "raid10|raid0\\+1",
+      "relation": "la distinción entre la organización de RAID10 y RAID0+1 según los diagramas dados, sin tratarlos como equivalentes",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-disk-types"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "disk-tools",
+      "grade": 5,
+      "label": "Herramientas de arreglos de discos",
+      "match": "programas para definir arreglos",
+      "relation": "la correspondencia entre los programas identificados y las funciones de definición de arreglos descritas",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-disk-tools"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "disk-creation",
+      "grade": 5,
+      "label": "Creación del arreglo de discos",
+      "match": "crea el arreglo de discos",
+      "relation": "la correspondencia entre el arreglo creado en la simulación y el diseño de almacenamiento proporcionado",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.4.1",
+        "ifc006-mf057-p-disk-configuration"
+      ],
+      "pages": [
+        31,
+        35
+      ]
+    },
+    {
+      "id": "disk-server-application",
+      "grade": 5,
+      "label": "Aplicación del arreglo al servidor",
+      "match": "aplica el arreglo de discos creado",
+      "relation": "la correspondencia entre el arreglo aplicado al servidor simulado y la configuración indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.4.2"
+      ],
+      "pages": [
+        31
+      ]
+    },
+    {
+      "id": "database-disk-layout",
+      "grade": 5,
+      "label": "Ubicación de archivos",
+      "match": "ubicacion de los archivos de datos",
+      "relation": "la correspondencia entre la ubicación de los archivos expresamente solicitados y los discos indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.4.3",
+        "ifc006-mf057-p-database-disk-configuration",
+        "ifc006-mf057-p-database-array-configuration"
+      ],
+      "pages": [
+        31,
+        35
+      ],
+      "facets": [
+        {
+          "id": "data",
+          "label": "Disco de archivos de datos",
+          "match": "archivos de datos",
+          "relation": "la correspondencia entre la ubicación de los archivos de datos y el disco indicado en el diseño"
+        },
+        {
+          "id": "log",
+          "label": "Disco de archivos log",
+          "match": "\\blog\\b",
+          "relation": "la correspondencia entre la ubicación de los archivos log y el disco indicado en el diseño"
+        },
+        {
+          "id": "temporary",
+          "label": "Disco de archivos temporales",
+          "match": "temporales",
+          "relation": "la correspondencia entre la ubicación de los archivos temporales y el disco indicado en el diseño"
+        }
+      ]
+    },
+    {
+      "id": "backup-disk-configuration",
+      "grade": 5,
+      "label": "Destino de los respaldos",
+      "match": "destino de los respaldos en el disco",
+      "relation": "la correspondencia entre el disco de destino configurado en la simulación y la ubicación de respaldos solicitada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.4.4",
+        "ifc006-mf057-p-database-disk-configuration"
+      ],
+      "pages": [
+        31,
+        35
+      ]
+    },
+    {
+      "id": "monitor-alerts",
+      "grade": 5,
+      "label": "Alertas del comportamiento",
+      "match": "alertas del comportamiento|crea las alertas de la base de datos",
+      "relation": "la correspondencia entre las alertas del comportamiento, los eventos y las condiciones de notificación indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-monitor-alert-identification",
+        "ifc006-mf057-CE5.5.1",
+        "ifc006-mf057-p-monitor-alert-creation"
+      ],
+      "pages": [
+        31,
+        35
+      ]
+    },
+    {
+      "id": "monitor-alert-documentation",
+      "grade": 5,
+      "label": "Documentación de alertas",
+      "match": "documenta las alertas y notificaciones",
+      "relation": "la correspondencia entre las alertas documentadas y los eventos y condiciones que requieren seguimiento",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-monitor-alert-documentation"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "monitor-data-space",
+      "grade": 5,
+      "label": "Espacio libre de archivos",
+      "match": "porcentaje de espacio libre",
+      "relation": "la correspondencia entre la alerta configurada en la simulación y el umbral de espacio libre de los archivos de datos",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.1"
+      ],
+      "pages": [
+        31
+      ],
+      "requires": "\\b(?:establece|crea|configura)\\b"
+    },
+    {
+      "id": "monitor-log-events",
+      "grade": 5,
+      "label": "Eventos del log",
+      "match": "eventos del log",
+      "relation": "la correspondencia entre la alerta configurada en la simulación y los eventos del log indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.1"
+      ],
+      "pages": [
+        31
+      ],
+      "requires": "\\b(?:establece|crea|configura)\\b"
+    },
+    {
+      "id": "monitor-transaction-locks",
+      "grade": 5,
+      "label": "Bloqueos de transacciones",
+      "match": "bloqueos de las transacciones",
+      "relation": "la correspondencia entre la alerta configurada en la simulación y los bloqueos de transacciones indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.1"
+      ],
+      "pages": [
+        31
+      ],
+      "requires": "\\b(?:establece|crea|configura)\\b"
+    },
+    {
+      "id": "monitor-disk-space",
+      "grade": 5,
+      "label": "Espacio en disco",
+      "match": "falta de espacio en disco",
+      "relation": "la correspondencia entre la alerta configurada en la simulación y la condición de espacio en disco indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.1"
+      ],
+      "pages": [
+        31
+      ],
+      "requires": "\\b(?:establece|crea|configura)\\b"
+    },
+    {
+      "id": "monitor-system-resources",
+      "grade": 5,
+      "label": "Uso de CPU y memoria",
+      "match": "alto uso de cpu y memoria",
+      "relation": "la correspondencia entre la alerta configurada en la simulación y los umbrales de CPU y memoria indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.1"
+      ],
+      "pages": [
+        31
+      ],
+      "requires": "\\b(?:establece|crea|configura)\\b"
+    },
+    {
+      "id": "monitor-engine-unavailable",
+      "grade": 5,
+      "label": "Disponibilidad del motor",
+      "match": "indisponibilidad del motor",
+      "relation": "la correspondencia entre la alerta configurada en la simulación y la condición de disponibilidad del motor indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.1"
+      ],
+      "pages": [
+        31
+      ],
+      "requires": "\\b(?:establece|crea|configura)\\b"
+    },
+    {
+      "id": "database-monitoring",
+      "grade": 5,
+      "label": "Monitoreo de la base de datos",
+      "match": "monitorea la base de datos",
+      "relation": "la correspondencia entre los datos observados con la herramienta y los límites dados de consultas, bloqueos y uso de recursos",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.2",
+        "ifc006-mf057-p-monitor-tools"
+      ],
+      "pages": [
+        31,
+        35
+      ]
+    },
+    {
+      "id": "alert-response-automation",
+      "grade": 5,
+      "label": "Respuesta automática a alertas",
+      "match": "respuesta a la alerta de crecimiento",
+      "relation": "la correspondencia entre la respuesta automática de la simulación y la regla dada para el crecimiento de archivos",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.3"
+      ],
+      "pages": [
+        31
+      ]
+    },
+    {
+      "id": "old-backup-cleanup",
+      "grade": 5,
+      "label": "Política de respaldos antiguos",
+      "match": "limpieza de respaldos antiguos",
+      "relation": "la correspondencia entre las copias que deben conservarse y la política dada de limpieza de respaldos antiguos",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.3"
+      ],
+      "pages": [
+        31
+      ],
+      "relationsByMode": {
+        "analysis": "la relación entre la política de retención de respaldos y las condiciones descritas en el caso ficticio",
+        "selection": "la correspondencia entre las copias que deben conservarse y la política dada de limpieza de respaldos antiguos"
+      }
+    },
+    {
+      "id": "notification-automation",
+      "grade": 5,
+      "label": "Notificación automática",
+      "match": "simulacion de envio de alertas",
+      "relation": "la correspondencia entre la notificación simulada, los eventos y los destinatarios ficticios indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.5.3"
+      ],
+      "pages": [
+        31
+      ]
+    },
+    {
+      "id": "updates-review",
+      "grade": 5,
+      "label": "Revisión de actualizaciones",
+      "match": "ficha de actualizaciones disponibles",
+      "relation": "la correspondencia entre las actualizaciones revisadas del motor y del sistema operativo y el período indicado",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.6.1"
+      ],
+      "pages": [
+        31
+      ]
+    },
+    {
+      "id": "review-periods",
+      "grade": 5,
+      "label": "Períodos de revisión",
+      "match": "periodos de revision",
+      "relation": "la correspondencia entre los períodos de revisión establecidos y las condiciones de uso del hardware y software descritos",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-review-periods"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "maintenance-components",
+      "grade": 5,
+      "label": "Componentes que requieren mantenimiento",
+      "match": "hardware y el software del servidor",
+      "relation": "la correspondencia entre los componentes identificados y las necesidades de mantenimiento o actualización del diagnóstico",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-hardware-identification"
+      ],
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "maintenance-tools",
+      "grade": 5,
+      "label": "Herramientas de mantenimiento",
+      "match": "herramientas de mantenimiento",
+      "relation": "la correspondencia entre las funciones de las herramientas elegidas y la tarea de mantenimiento indicada",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-maintenance-tools"
+      ],
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "updates-need",
+      "grade": 5,
+      "label": "Necesidad de actualización",
+      "match": "necesario aplicar la actualizacion",
+      "relation": "la correspondencia entre la decisión de actualizar y las incidencias y compatibilidades proporcionadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.6.2",
+        "ifc006-mf057-p-maintenance-need"
+      ],
+      "pages": [
+        31,
+        36
+      ]
+    },
+    {
+      "id": "updates-environment",
+      "grade": 5,
+      "label": "Ambiente de actualización",
+      "match": "en que ambiente conviene realizar la actualizacion",
+      "relation": "la correspondencia entre el ambiente propuesto y los riesgos y requisitos dados de la actualización",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.6.3",
+        "ifc006-mf057-p-maintenance-environment"
+      ],
+      "pages": [
+        31,
+        36
+      ]
+    },
+    {
+      "id": "updates-testing",
+      "grade": 5,
+      "label": "Prueba de la actualización",
+      "match": "prueba la actualizacion del motor",
+      "relation": "la correspondencia entre las pruebas de actualización en la simulación y el funcionamiento requerido de la base y las aplicaciones ficticias",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.6.4",
+        "ifc006-mf057-p-maintenance-application"
+      ],
+      "pages": [
+        31,
+        32,
+        36
+      ]
+    },
+    {
+      "id": "production-update-analysis",
+      "grade": 5,
+      "label": "Plan de actualización del caso",
+      "match": "plan de aplicacion de actualizaciones",
+      "relation": "la correspondencia entre el plan del ambiente ficticio, las pruebas previas y los requisitos de funcionamiento dados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.6.4"
+      ],
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "id": "maintenance-plan",
+      "grade": 5,
+      "label": "Plan de mantenimiento",
+      "match": "plan de mantenimiento",
+      "relation": "la correspondencia entre el plan solicitado, el diagnóstico y las acciones de mantenimiento expresamente indicadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.1"
+      ],
+      "pages": [
+        32
+      ],
+      "facets": [
+        {
+          "id": "indices",
+          "label": "Plan de índices",
+          "match": "reindexacion|recreacion de (?:los )?indices|\\bindices\\b",
+          "relation": "la adecuación de la acción de índices prevista en el plan al diagnóstico proporcionado"
+        },
+        {
+          "id": "statistics",
+          "label": "Plan de estadísticas",
+          "match": "estadisticas",
+          "relation": "la correspondencia entre la actualización de estadísticas prevista en el plan y la necesidad indicada en el diagnóstico"
+        },
+        {
+          "id": "consistency",
+          "label": "Plan de consistencia",
+          "match": "consistencia",
+          "relation": "la correspondencia entre las comprobaciones de consistencia previstas en el plan y las condiciones indicadas en el diagnóstico"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-plan-documentation",
+      "grade": 5,
+      "label": "Documentación del plan",
+      "match": "documenta el plan de mantenimiento",
+      "relation": "la correspondencia entre el plan documentado y las actividades y períodos indicados para futuras consultas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.2"
+      ],
+      "pages": [
+        32
+      ],
+      "suppresses": [
+        "maintenance-plan"
+      ]
+    },
+    {
+      "id": "server-communication",
+      "grade": 5,
+      "label": "Comunicación entre servidores",
+      "match": "comunicacion entre el servidor|pruebas de comunicacion",
+      "relation": "la correspondencia entre los resultados de comunicación de los servidores simulados y las condiciones de red dadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.3",
+        "ifc006-mf057-p-maintenance-application"
+      ],
+      "pages": [
+        32,
+        36
+      ]
+    },
+    {
+      "id": "server-response",
+      "grade": 5,
+      "label": "Tiempo de respuesta entre servidores",
+      "match": "tiempos? de respuesta entre los servidores|pruebas de comunicacion y tiempo de respuesta",
+      "relation": "la correspondencia entre los tiempos de respuesta de los servidores simulados y los límites proporcionados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.4",
+        "ifc006-mf057-p-server-tests"
+      ],
+      "pages": [
+        32,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "table-recovery",
+      "grade": 5,
+      "label": "Recuperación de tablas",
+      "match": "recuperacion de la tabla",
+      "relation": "la correspondencia entre la tabla recuperada en la simulación y los datos ficticios y el procedimiento indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.5",
+        "ifc006-mf057-p-maintenance-application"
+      ],
+      "pages": [
+        32,
+        36
+      ]
+    },
+    {
+      "id": "lock-removal",
+      "grade": 5,
+      "label": "Eliminación del bloqueo",
+      "match": "elimina el bloqueo de la transaccion",
+      "relation": "la correspondencia entre la eliminación del bloqueo indicado en la simulación y la conservación de las operaciones válidas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.5",
+        "ifc006-mf057-p-maintenance-application"
+      ],
+      "pages": [
+        32,
+        36
+      ]
+    },
+    {
+      "id": "database-statistics",
+      "grade": 5,
+      "label": "Estadísticas de la base de datos",
+      "match": "estadisticas de la base de datos|datos estadisticos de la base de datos",
+      "relation": "la correspondencia entre los datos estadísticos solicitados y las condiciones indicadas para decidir acciones futuras",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.5",
+        "ifc006-mf057-p-statistics-update",
+        "ifc006-mf057-p-statistics-identification"
+      ],
+      "pages": [
+        32,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "point-in-time-recovery",
+      "grade": 5,
+      "label": "Recuperación a un punto en el tiempo",
+      "match": "punto en el tiempo",
+      "relation": "la correspondencia entre el estado recuperado en la simulación, el momento solicitado y las copias ficticias dadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.5"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "table-consistency",
+      "grade": 5,
+      "label": "Consistencia de tablas",
+      "match": "consistencia de las tablas",
+      "relation": "la correspondencia entre los resultados de las tablas y las reglas de integridad proporcionadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.5"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "disk-consistency",
+      "grade": 5,
+      "label": "Consistencia de discos",
+      "match": "consistencia de los discos",
+      "relation": "la correspondencia entre el diagnóstico de los discos simulados y las condiciones de consistencia indicadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-CE5.7.5"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "system-documentation",
+      "grade": 5,
+      "label": "Documentación de actividades del sistema",
+      "match": "actividades del sistema de bases? de datos",
+      "relation": "la correspondencia entre las actividades del sistema documentadas y los registros ficticios proporcionados",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-system-documentation",
+        "ifc006-mf057-p-maintenance-application"
+      ],
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "database-indexes",
+      "grade": 5,
+      "label": "Verificación de índices",
+      "match": "indices de la base de datos",
+      "relation": "la correspondencia entre las condiciones de los índices y la necesidad indicada de reindexación o recreación",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-index-verification"
+      ],
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "query-planning",
+      "grade": 5,
+      "label": "Planificación de consultas",
+      "match": "nuevas consultas de la base de datos",
+      "relation": "la correspondencia entre las consultas planificadas, las necesidades futuras y las condiciones de funcionamiento dadas",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-query-planning",
+        "ifc006-mf057-p-maintenance-application"
+      ],
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "server-corrections",
+      "grade": 5,
+      "label": "Correcciones del servidor",
+      "match": "correcciones del servidor",
+      "relation": "la correspondencia entre las correcciones realizadas en la simulación, las pruebas dadas y el funcionamiento que debe conservarse",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-server-corrections"
+      ],
+      "pages": [
+        37
+      ]
+    },
+    {
+      "id": "statistics-scheduling",
+      "grade": 5,
+      "label": "Programación del análisis estadístico",
+      "match": "analisis periodico de los datos estadisticos",
+      "relation": "la correspondencia entre la programación del análisis estadístico en la simulación y los períodos y condiciones indicados",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-statistics-scheduling"
+      ],
+      "pages": [
+        37
+      ],
+      "suppresses": [
+        "database-statistics"
+      ]
+    },
+    {
+      "id": "correction-documentation",
+      "grade": 5,
+      "label": "Documentación de correcciones",
+      "match": "documenta las correcciones",
+      "relation": "la correspondencia entre las correcciones documentadas, las pruebas y los cambios proporcionados para futuras consultas",
+      "sourceRecordIds": [
+        "ifc006-mf057-p-correction-documentation"
+      ],
+      "pages": [
+        37
+      ],
+      "suppresses": [
+        "server-corrections"
+      ]
+    }
+  ],
+  "implementation": {
+    "status": "REPRESENTATIVE_HTTP_DB_VERIFIED_PERSONAL_AUTH_REQUIRED",
+    "provider": "packages/shared/src/secondary-technical.ts",
+    "catalog": "evaluation-2026.147",
+    "instrumentReview": "REVIEWED",
+    "httpDb": "REPRESENTATIVE_QA_PASSED",
+    "browser": "AUTHENTICATION_REQUIRED",
+    "installation": "technical-mf057-5-instalacion.json"
+  },
+  "limits": [
+    "Las menciones curriculares de producción, permisos, usuarios, migraciones, copias, restauración, notificaciones y eliminación no autorizan acciones reales sobre AulaBase, sus cuentas o sistemas externos.",
+    "Las futuras actividades deben usar datos ficticios y entorno de práctica explícito; describir o seleccionar no exige ejecutar todos los procedimientos enumerados.",
+    "Conservar por escritorio, acces o, Parchos y Raid10 (0+1) literalmente; no enseñar como equivalentes configuraciones distintas ni convertir ejemplos con puntos suspensivos en comandos ejecutables.",
+    "Las dosocurrencias de adopción de medidas de integridad son condicionalmente observables solo cuando la tarea las pide. Se preservan separadas; no califican disposición o personalidad.",
+    "Las otrasseisactitudes privadas y las seisorientaciones docentes no son entregables automáticos."
+  ],
+  "expectedContracts": {
+    "file": "data/evaluation-instruments/technical-mf057-five-contracts.json",
+    "cases": 136,
+    "topicGroups": 115,
+    "review": "technical-mf057-5-contratos-esperados.json",
+    "status": "EXPECTED_CONTRACTS_REVIEWED_NOT_IMPLEMENTED"
+  },
+  "verification": {
+    "fullReview": {
+      "status": "REVIEWED",
+      "instruments": 544,
+      "pending": 0,
+      "evidence": "technical-mf057-5-revision.json"
+    },
+    "automated": "LOCAL_GATES_PASSED",
+    "httpDb": "REPRESENTATIVE_QA_PASSED",
+    "browser": "AUTHENTICATION_REQUIRED",
+    "httpEvidence": "technical-mf057-5-verificacion-http.json",
+    "browserEvidence": "technical-mf057-5-navegador-personal.json"
+  }
+}

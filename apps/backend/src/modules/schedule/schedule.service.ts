@@ -36,35 +36,44 @@ function toMinutes(value: string) {
   return hours * 60 + minutes
 }
 
+export type ScheduleScope = { schoolId: string; ownerUserId: string }
+
 @Injectable()
 export class ScheduleService {
   /** Agrupa todos los datos requeridos al abrir el horario. */
-  async getWorkspace(schoolId: string) {
+  async getWorkspace(scope: ScheduleScope) {
+    const { schoolId } = scope
     const schoolYears = await prisma.schoolYear.findMany({
       where: { schoolId },
       orderBy: { startDate: 'desc' },
     })
     const currentSchoolYear = schoolYears.find((year) => year.isCurrent) ?? schoolYears[0] ?? null
-    const [journeys, timeSlots, sections, teachers, subjects, entries, integrityIssues] = await Promise.all([
-      this.getJourneys(schoolId),
-      this.getTimeSlots(schoolId),
+    const [journeys, timeSlots, sections, teachers, subjects, entries, pendingEntries, integrityIssues] = await Promise.all([
+      this.getJourneys(scope),
+      this.getTimeSlots(scope),
       this.getSections(schoolId),
       this.getTeachers(schoolId),
       this.getSubjects(schoolId),
-      this.findEntries(schoolId, undefined, undefined, currentSchoolYear?.id),
+      this.findEntries(scope, undefined, undefined, currentSchoolYear?.id),
+      prisma.scheduleEntry.findMany({
+        where: { schoolId, timeSlot: { ownerUserId: scope.ownerUserId }, needsPlacement: true, status: 'ACTIVE', ...(currentSchoolYear ? { schoolYearId: currentSchoolYear.id } : {}) },
+        orderBy: { dayOfWeek: 'asc' },
+      }).then((items) => this.withEntryLabels(scope, items)),
       currentSchoolYear
-        ? this.getIntegrityIssues(schoolId, currentSchoolYear.id)
+        ? this.getIntegrityIssues(scope, currentSchoolYear.id)
         : Promise.resolve([]),
     ])
-    return { currentSchoolYear, journeys, timeSlots, sections, teachers, subjects, entries, integrityIssues }
+    return { currentSchoolYear, journeys, timeSlots, sections, teachers, subjects, entries, pendingEntries, integrityIssues }
   }
 
   /** Detecta clases cuyo curso o asignatura fue archivado después de crear el horario. */
-  async getIntegrityIssues(schoolId: string, schoolYearId: string) {
+  async getIntegrityIssues(scope: ScheduleScope, schoolYearId: string) {
+    const { schoolId, ownerUserId } = scope
     const entries = await prisma.scheduleEntry.findMany({
-      where: { schoolId, schoolYearId, status: 'ACTIVE' },
+      where: { schoolId, timeSlot: { ownerUserId }, schoolYearId, status: 'ACTIVE' },
       select: {
         id: true,
+        needsPlacement: true,
         sectionSubjectId: true,
         section: {
           select: {
@@ -84,6 +93,7 @@ export class ScheduleService {
     })
 
     type IntegrityCode =
+      | 'NEEDS_PLACEMENT'
       | 'GRADE_ARCHIVED'
       | 'SECTION_ARCHIVED'
       | 'SUBJECT_ASSIGNMENT_ARCHIVED'
@@ -106,7 +116,10 @@ export class ScheduleService {
       const sectionName = entry.section.name
       const subjectName = entry.sectionSubject.subject.name
 
-      if (entry.section.grade.status !== 'ACTIVE') {
+      if (entry.needsPlacement) {
+        code = 'NEEDS_PLACEMENT'
+        message = `${subjectName} necesita un nuevo período en ${gradeName} ${sectionName}.`
+      } else if (entry.section.grade.status !== 'ACTIVE') {
         code = 'GRADE_ARCHIVED'
         message = `El grado ${gradeName} está archivado.`
       } else if (entry.section.status !== 'ACTIVE') {
@@ -143,13 +156,13 @@ export class ScheduleService {
   }
 
   /** Obtiene todas las entradas de horario aplicando filtros opcionales */
-  async findAll(schoolId: string, sectionId?: string, schoolYearId?: string, teacherId?: string, gradeId?: string) {
-    const where = await this.entryWhere(schoolId, { sectionId, schoolYearId, teacherId, gradeId })
+  async findAll(scope: ScheduleScope, sectionId?: string, schoolYearId?: string, teacherId?: string, gradeId?: string) {
+    const where = await this.entryWhere(scope, { sectionId, schoolYearId, teacherId, gradeId })
     const entries = await prisma.scheduleEntry.findMany({
       where,
       orderBy: { dayOfWeek: 'asc' },
     })
-    return this.withEntryLabels(schoolId, entries)
+    return this.withEntryLabels(scope, entries)
   }
 
   /** Obtiene las secciones activas del colegio con el nombre del grado asociado */
@@ -218,11 +231,12 @@ export class ScheduleService {
   }
 
   /** Obtiene las franjas horarias del colegio ordenadas por secuencia */
-  async getTimeSlots(schoolId: string) {
+  async getTimeSlots(scope: ScheduleScope) {
+    const { schoolId, ownerUserId } = scope
     return optionCache.withCache(
-      optionCacheKeys.schedule.timeSlots(schoolId),
+      optionCacheKeys.schedule.timeSlots(schoolId, ownerUserId),
       async () => {
-        const slots = await prisma.timeSlot.findMany({ where: { schoolId }, orderBy: { sequence: 'asc' } })
+        const slots = await prisma.timeSlot.findMany({ where: { schoolId, ownerUserId, status: 'ACTIVE' }, orderBy: { sequence: 'asc' } })
         return slots.map((slot) => ({
           ...slot,
           status: slot.status.toLowerCase(),
@@ -233,9 +247,10 @@ export class ScheduleService {
     )
   }
 
-  async getJourneys(schoolId: string) {
+  async getJourneys(scope: ScheduleScope) {
+    const { schoolId, ownerUserId } = scope
     const journeys = await prisma.scheduleJourney.findMany({
-      where: { schoolId, status: 'ACTIVE' },
+      where: { schoolId, ownerUserId, status: 'ACTIVE' },
       orderBy: { sequence: 'asc' },
     })
     return journeys.map((journey) => ({
@@ -246,30 +261,27 @@ export class ScheduleService {
     }))
   }
 
-  async saveStructure(schoolId: string, dto: SaveScheduleStructureDto) {
+  async saveStructure(scope: ScheduleScope, dto: SaveScheduleStructureDto) {
+    const { schoolId, ownerUserId } = scope
     this.validateStructure(dto)
     await prisma.$transaction(async (tx) => {
-      const existingJourneys = await tx.scheduleJourney.findMany({ where: { schoolId } })
+      const existingJourneys = await tx.scheduleJourney.findMany({ where: { schoolId, ownerUserId } })
       const journeyByKey = new Map<string, string>()
       for (const journey of dto.journeys) {
         const data = { name: journey.name.trim(), kind: journey.kind, startTime: toTime(journey.startTime), endTime: toTime(journey.endTime), sequence: journey.sequence, status: 'ACTIVE' as const }
         if (journey.id && existingJourneys.some((item) => item.id === journey.id)) {
-          const saved = await tx.scheduleJourney.update({ where: { id: journey.id }, data })
+          const saved = await tx.scheduleJourney.update({ where: { id: journey.id, schoolId, ownerUserId }, data })
           journeyByKey.set(journey.id, saved.id)
         } else {
-          const saved = await tx.scheduleJourney.create({ data: { schoolId, ...data } })
+          const saved = await tx.scheduleJourney.create({ data: { schoolId, ownerUserId, ...data } })
           journeyByKey.set(journey.id ?? `journey-${journey.sequence}`, saved.id)
         }
       }
       const incomingJourneyIds = new Set(journeyByKey.values())
       for (const journey of existingJourneys.filter((item) => !incomingJourneyIds.has(item.id))) {
-        const used = await tx.scheduleEntry.findFirst({ where: { schoolId, timeSlot: { journeyId: journey.id } } })
-        if (used) throw new BadRequestException('No puedes eliminar una jornada que todavía tiene clases asignadas.')
-        await tx.timeSlot.deleteMany({ where: { schoolId, journeyId: journey.id } })
-        await tx.scheduleJourney.delete({ where: { id: journey.id } })
+        await tx.scheduleJourney.update({ where: { id: journey.id, schoolId, ownerUserId }, data: { status: 'INACTIVE' } })
       }
-      const existingSlots = await tx.timeSlot.findMany({ where: { schoolId } })
-      const existingSlotIds = new Set(existingSlots.map((slot) => slot.id))
+      const existingSlots = await tx.timeSlot.findMany({ where: { schoolId, ownerUserId } })
       const keptSlotIds = new Set<string>()
       const newSlots: Prisma.TimeSlotCreateManyInput[] = []
       const slotUpdates: Array<{ id: string; data: Prisma.TimeSlotUpdateInput }> = []
@@ -277,47 +289,41 @@ export class ScheduleService {
         const journeyId = journeyByKey.get(block.journeyKey)
         if (!journeyId) throw new BadRequestException('La jornada de un bloque no existe.')
         const data = { name: block.name.trim(), startTime: toTime(block.startTime), endTime: toTime(block.endTime), sequence: block.sequence, dayOfWeek: block.dayOfWeek, blockType: block.blockType, blockSource: block.blockSource ?? 'MANUAL', sourceKey: block.sourceKey ?? null, journeyId, status: 'ACTIVE' as const }
-        const reusableSlot = block.id && existingSlotIds.has(block.id)
-          ? existingSlots.find((slot) => slot.id === block.id)
-          : existingSlots.find((slot) =>
-              !keptSlotIds.has(slot.id) &&
-              (block.blockSource === 'INTER_JOURNEY_GAP'
-                ? slot.blockSource === 'INTER_JOURNEY_GAP' &&
-                  slot.sourceKey === block.sourceKey &&
-                  slot.dayOfWeek === block.dayOfWeek
-                : slot.journeyId === journeyId &&
-                  slot.dayOfWeek === block.dayOfWeek &&
-                  slot.sequence === block.sequence),
-            )
+        const reusableSlot = block.id
+          ? existingSlots.find((slot) => slot.id === block.id && !keptSlotIds.has(slot.id) && slot.status === 'ACTIVE' && slot.dayOfWeek === block.dayOfWeek && (slot.blockType !== 'CLASS' || block.blockType === 'CLASS'))
+          : undefined
         if (reusableSlot) {
           keptSlotIds.add(reusableSlot.id)
           slotUpdates.push({ id: reusableSlot.id, data })
         } else {
-          newSlots.push({ schoolId, ...data })
+          newSlots.push({ schoolId, ownerUserId, ...data })
         }
       }
-      await Promise.all(slotUpdates.map(({ id, data }) => tx.timeSlot.update({ where: { id }, data })))
+      await Promise.all(slotUpdates.map(({ id, data }) => tx.timeSlot.update({ where: { id, schoolId, ownerUserId }, data })))
       if (newSlots.length) await tx.timeSlot.createMany({ data: newSlots })
 
       const obsoleteSlots = existingSlots.filter((slot) => !keptSlotIds.has(slot.id))
       if (obsoleteSlots.length) {
-        const assigned = await tx.scheduleEntry.findFirst({ where: { schoolId, timeSlotId: { in: obsoleteSlots.map((slot) => slot.id) } } })
-        if (assigned) {
-          const slot = obsoleteSlots.find((item) => item.id === assigned.timeSlotId)
-          throw new BadRequestException(`El bloque ${slot?.name ?? 'seleccionado'} tiene una clase asignada. Muévela antes de eliminarlo.`)
-        }
-        await tx.timeSlot.deleteMany({ where: { schoolId, id: { in: obsoleteSlots.map((slot) => slot.id) } } })
+        const obsoleteIds = obsoleteSlots.map((slot) => slot.id)
+        await tx.scheduleEntry.updateMany({
+          where: { schoolId, timeSlot: { ownerUserId }, timeSlotId: { in: obsoleteIds } },
+          data: { needsPlacement: true },
+        })
+        await Promise.all(obsoleteSlots.map((slot) => tx.timeSlot.update({
+          where: { id: slot.id, schoolId, ownerUserId }, data: { status: 'INACTIVE' },
+        })))
       }
     }, { timeout: 30_000 })
-    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId))
+    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId, ownerUserId))
     return { saved: true }
   }
 
-  async deleteStructure(schoolId: string) {
+  async deleteStructure(scope: ScheduleScope) {
+    const { schoolId, ownerUserId } = scope
     const deleted = await prisma.$transaction(async (tx) => {
-      const assignments = await tx.scheduleEntry.deleteMany({ where: { schoolId } })
-      const blocks = await tx.timeSlot.deleteMany({ where: { schoolId } })
-      const journeys = await tx.scheduleJourney.deleteMany({ where: { schoolId } })
+      const assignments = await tx.scheduleEntry.deleteMany({ where: { schoolId, timeSlot: { ownerUserId } } })
+      const blocks = await tx.timeSlot.deleteMany({ where: { schoolId, ownerUserId } })
+      const journeys = await tx.scheduleJourney.deleteMany({ where: { schoolId, ownerUserId } })
 
       return {
         assignments: assignments.count,
@@ -326,7 +332,7 @@ export class ScheduleService {
       }
     })
 
-    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId))
+    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId, ownerUserId))
     return { deleted }
   }
 
@@ -364,10 +370,12 @@ export class ScheduleService {
   }
 
   /** Crea una nueva franja horaria */
-  async createTimeSlot(schoolId: string, dto: CreateTimeSlotDto) {
+  async createTimeSlot(scope: ScheduleScope, dto: CreateTimeSlotDto) {
+    const { schoolId, ownerUserId } = scope
+    await this.assertJourneyOwned(scope, dto.journeyId)
     const timeSlot = await prisma.timeSlot.create({
       data: {
-        schoolId,
+        schoolId, ownerUserId,
         name: dto.name,
         startTime: toTime(dto.startTime),
         endTime: toTime(dto.endTime),
@@ -377,57 +385,79 @@ export class ScheduleService {
         journeyId: dto.journeyId ?? null,
       },
     })
-    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId))
+    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId, ownerUserId))
     return timeSlot
   }
 
   /** Actualiza una franja horaria existente, valida que pertenezca al colegio */
-  async updateTimeSlot(schoolId: string, id: string, dto: UpdateTimeSlotDto) {
-    const ts = await prisma.timeSlot.findFirst({ where: { id, schoolId } })
+  async updateTimeSlot(scope: ScheduleScope, id: string, dto: UpdateTimeSlotDto) {
+    const { schoolId, ownerUserId } = scope
+    const ts = await prisma.timeSlot.findFirst({ where: { id, schoolId, ownerUserId } })
     if (!ts) throw new NotFoundException('Time slot not found')
+    await this.assertJourneyOwned(scope, dto.journeyId)
 
-    const timeSlot = await prisma.timeSlot.update({
-      where: { id },
-      data: {
-        ...(dto.name && { name: dto.name }),
-        ...(dto.startTime && { startTime: toTime(dto.startTime) }),
-        ...(dto.endTime && { endTime: toTime(dto.endTime) }),
-        ...(dto.sequence !== undefined && { sequence: dto.sequence }),
-        ...(dto.dayOfWeek !== undefined && { dayOfWeek: dto.dayOfWeek }),
-        ...(dto.blockType !== undefined && { blockType: dto.blockType }),
-        ...(dto.journeyId !== undefined && { journeyId: dto.journeyId }),
-      },
-    })
-    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId))
+    if (ts.status !== 'ACTIVE') throw new NotFoundException('Time slot not found')
+    const data: Prisma.TimeSlotUncheckedUpdateInput = {
+      ...(dto.name && { name: dto.name }),
+      ...(dto.startTime && { startTime: toTime(dto.startTime) }),
+      ...(dto.endTime && { endTime: toTime(dto.endTime) }),
+      ...(dto.sequence !== undefined && { sequence: dto.sequence }),
+      ...(dto.dayOfWeek !== undefined && { dayOfWeek: dto.dayOfWeek }),
+      ...(dto.blockType !== undefined && { blockType: dto.blockType }),
+      ...(dto.journeyId !== undefined && { journeyId: dto.journeyId }),
+    }
+    const retiresClass = ts.blockType === 'CLASS' && (
+      (dto.blockType !== undefined && dto.blockType !== 'CLASS') ||
+      (dto.dayOfWeek !== undefined && dto.dayOfWeek !== ts.dayOfWeek)
+    )
+    const timeSlot = retiresClass
+      ? await prisma.$transaction(async (tx) => {
+          await tx.scheduleEntry.updateMany({ where: { schoolId, timeSlot: { ownerUserId }, timeSlotId: id }, data: { needsPlacement: true } })
+          await tx.timeSlot.update({ where: { id, schoolId, ownerUserId }, data: { status: 'INACTIVE' } })
+          return tx.timeSlot.create({ data: {
+            schoolId, ownerUserId, name: dto.name ?? ts.name,
+            startTime: dto.startTime ? toTime(dto.startTime) : ts.startTime,
+            endTime: dto.endTime ? toTime(dto.endTime) : ts.endTime,
+            sequence: dto.sequence ?? ts.sequence,
+            dayOfWeek: dto.dayOfWeek !== undefined ? dto.dayOfWeek : ts.dayOfWeek,
+            blockType: dto.blockType ?? ts.blockType,
+            journeyId: dto.journeyId !== undefined ? dto.journeyId : ts.journeyId,
+            blockSource: ts.blockSource, sourceKey: ts.sourceKey,
+          } })
+        })
+      : await prisma.timeSlot.update({ where: { id, schoolId, ownerUserId }, data })
+    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId, ownerUserId))
     return timeSlot
   }
 
   /** Elimina una franja horaria y sus entradas de horario asociadas */
-  async deleteTimeSlot(schoolId: string, id: string) {
-    const ts = await prisma.timeSlot.findFirst({ where: { id, schoolId } })
+  async deleteTimeSlot(scope: ScheduleScope, id: string) {
+    const { schoolId, ownerUserId } = scope
+    const ts = await prisma.timeSlot.findFirst({ where: { id, schoolId, ownerUserId } })
     if (!ts) throw new NotFoundException('Time slot not found')
 
-    await prisma.scheduleEntry.deleteMany({ where: { schoolId, timeSlotId: id } })
-    const timeSlot = await prisma.timeSlot.delete({ where: { id } })
-    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId))
+    await prisma.scheduleEntry.deleteMany({ where: { schoolId, timeSlot: { ownerUserId }, timeSlotId: id } })
+    const timeSlot = await prisma.timeSlot.delete({ where: { id, schoolId, ownerUserId } })
+    optionCache.invalidate(optionCacheKeys.schedule.timeSlots(schoolId, ownerUserId))
     return timeSlot
   }
 
   /** Obtiene las entradas de horario con filtros opcionales, incluyendo día de semana */
-  async findEntries(schoolId: string, sectionId?: string, dayOfWeek?: string, schoolYearId?: string, teacherId?: string, gradeId?: string, sectionSubjectId?: string) {
-    const where = await this.entryWhere(schoolId, { sectionId, schoolYearId, teacherId, gradeId, sectionSubjectId })
+  async findEntries(scope: ScheduleScope, sectionId?: string, dayOfWeek?: string, schoolYearId?: string, teacherId?: string, gradeId?: string, sectionSubjectId?: string) {
+    const where = await this.entryWhere(scope, { sectionId, schoolYearId, teacherId, gradeId, sectionSubjectId })
     if (dayOfWeek) where.dayOfWeek = Number(dayOfWeek)
     const entries = await prisma.scheduleEntry.findMany({ where, orderBy: { dayOfWeek: 'asc' } })
-    return this.withEntryLabels(schoolId, entries)
+    return this.withEntryLabels(scope, entries)
   }
 
   /** Crea una nueva entrada de horario validando las referencias */
-  async createEntry(schoolId: string, dto: CreateScheduleEntryDto) {
+  async createEntry(scope: ScheduleScope, dto: CreateScheduleEntryDto) {
+    const { schoolId, ownerUserId } = scope
     const [schoolYear, section, sectionSubject, timeSlot, academicPeriod] = await Promise.all([
       prisma.schoolYear.findFirst({ where: { id: dto.schoolYearId, schoolId } }),
       prisma.section.findFirst({ where: { id: dto.sectionId, schoolId } }),
       prisma.sectionSubject.findFirst({ where: { id: dto.sectionSubjectId, schoolId, sectionId: dto.sectionId } }),
-      prisma.timeSlot.findFirst({ where: { id: dto.timeSlotId, schoolId } }),
+      prisma.timeSlot.findFirst({ where: { id: dto.timeSlotId, schoolId, ownerUserId } }),
       dto.academicPeriodId
         ? prisma.academicPeriod.findFirst({ where: { id: dto.academicPeriodId, schoolId } })
         : Promise.resolve(null),
@@ -435,11 +465,11 @@ export class ScheduleService {
     if (!schoolYear) throw new NotFoundException('School year not found')
     if (!section) throw new NotFoundException('Section not found')
     if (!sectionSubject) throw new NotFoundException('Section subject not found')
-    if (!timeSlot) throw new NotFoundException('Time slot not found')
+    if (!timeSlot || timeSlot.status !== 'ACTIVE') throw new NotFoundException('Time slot not found')
     if (timeSlot.blockType !== 'CLASS') throw new BadRequestException('Solo puedes asignar clases a períodos lectivos.')
     if (timeSlot.dayOfWeek !== null && timeSlot.dayOfWeek !== dto.dayOfWeek) throw new BadRequestException('El período seleccionado pertenece a otro día.')
     if (dto.academicPeriodId && !academicPeriod) throw new NotFoundException('Academic period not found')
-    await this.assertEntrySlotAvailable(schoolId, {
+    await this.assertEntrySlotAvailable(scope, {
       schoolYearId: dto.schoolYearId,
       sectionId: dto.sectionId,
       sectionSubjectId: dto.sectionSubjectId,
@@ -459,31 +489,37 @@ export class ScheduleService {
         room: dto.room ?? null,
       },
     })
-    return (await this.withEntryLabels(schoolId, [entry]))[0]
+    return (await this.withEntryLabels(scope, [entry]))[0]
   }
 
   /** Actualiza una entrada de horario existente validando las referencias opcionales */
-  async updateEntry(schoolId: string, id: string, dto: UpdateScheduleEntryDto) {
-    const entry = await prisma.scheduleEntry.findFirst({ where: { id, schoolId } })
+  async updateEntry(scope: ScheduleScope, id: string, dto: UpdateScheduleEntryDto) {
+    const { schoolId, ownerUserId } = scope
+    const entry = await prisma.scheduleEntry.findFirst({ where: { id, schoolId, timeSlot: { ownerUserId } } })
     if (!entry) throw new NotFoundException('Schedule entry not found')
-    if (dto.sectionSubjectId) {
+    const targetSectionId = dto.sectionId ?? entry.sectionId
+    if (dto.sectionId) {
+      const section = await prisma.section.findFirst({ where: { id: dto.sectionId, schoolId } })
+      if (!section) throw new NotFoundException('Section not found')
+    }
+    if (dto.sectionSubjectId || dto.sectionId) {
       const sectionSubject = await prisma.sectionSubject.findFirst({
-        where: { id: dto.sectionSubjectId, schoolId, sectionId: entry.sectionId },
+        where: { id: dto.sectionSubjectId ?? entry.sectionSubjectId, schoolId, sectionId: targetSectionId },
       })
       if (!sectionSubject) throw new NotFoundException('Section subject not found')
     }
     if (dto.timeSlotId || dto.dayOfWeek !== undefined) {
-      const timeSlot = await prisma.timeSlot.findFirst({ where: { id: dto.timeSlotId ?? entry.timeSlotId, schoolId } })
-      if (!timeSlot) throw new NotFoundException('Time slot not found')
+      const timeSlot = await prisma.timeSlot.findFirst({ where: { id: dto.timeSlotId ?? entry.timeSlotId, schoolId, ownerUserId } })
+      if (!timeSlot || timeSlot.status !== 'ACTIVE') throw new NotFoundException('Time slot not found')
       if (timeSlot.blockType !== 'CLASS') throw new BadRequestException('Solo puedes mover clases a períodos lectivos.')
       const targetDay = dto.dayOfWeek ?? entry.dayOfWeek
       if (timeSlot.dayOfWeek !== null && timeSlot.dayOfWeek !== targetDay) throw new BadRequestException('El período seleccionado pertenece a otro día.')
     }
-    await this.assertEntrySlotAvailable(
-      schoolId,
+    if (!entry.needsPlacement || dto.timeSlotId) await this.assertEntrySlotAvailable(
+      scope,
       {
         schoolYearId: entry.schoolYearId,
-        sectionId: entry.sectionId,
+        sectionId: targetSectionId,
         sectionSubjectId: dto.sectionSubjectId ?? entry.sectionSubjectId,
         timeSlotId: dto.timeSlotId ?? entry.timeSlotId,
         dayOfWeek: dto.dayOfWeek ?? entry.dayOfWeek,
@@ -492,31 +528,40 @@ export class ScheduleService {
     )
 
     const updated = await prisma.scheduleEntry.update({
-      where: { id },
+      where: { id, schoolId, timeSlot: { ownerUserId } },
       data: {
+        ...(dto.sectionId && { sectionId: dto.sectionId }),
         ...(dto.sectionSubjectId && { sectionSubjectId: dto.sectionSubjectId }),
-        ...(dto.timeSlotId && { timeSlotId: dto.timeSlotId }),
+        ...(dto.timeSlotId && { timeSlotId: dto.timeSlotId, needsPlacement: false }),
         ...(dto.dayOfWeek !== undefined && { dayOfWeek: dto.dayOfWeek }),
         ...(dto.room !== undefined && { room: dto.room }),
       },
     })
-    return (await this.withEntryLabels(schoolId, [updated]))[0]
+    return (await this.withEntryLabels(scope, [updated]))[0]
   }
 
   /** Elimina una entrada de horario por su ID */
-  async deleteEntry(schoolId: string, id: string) {
-    const entry = await prisma.scheduleEntry.findFirst({ where: { id, schoolId } })
+  async deleteEntry(scope: ScheduleScope, id: string) {
+    const { schoolId, ownerUserId } = scope
+    const entry = await prisma.scheduleEntry.findFirst({ where: { id, schoolId, timeSlot: { ownerUserId } } })
     if (!entry) throw new NotFoundException('Schedule entry not found')
 
-    return prisma.scheduleEntry.delete({ where: { id } })
+    return prisma.scheduleEntry.delete({ where: { id, schoolId, timeSlot: { ownerUserId } } })
+  }
+
+  private async assertJourneyOwned(scope: ScheduleScope, journeyId?: string | null) {
+    if (!journeyId) return
+    const journey = await prisma.scheduleJourney.findFirst({ where: { id: journeyId, ...scope } })
+    if (!journey) throw new NotFoundException('Schedule journey not found')
   }
 
   /** Construye la cláusula WHERE para consultas de entradas con filtros opcionales */
   private async entryWhere(
-    schoolId: string,
+    scope: ScheduleScope,
     filters: { sectionId?: string; schoolYearId?: string; teacherId?: string; gradeId?: string; sectionSubjectId?: string },
   ) {
-    const where: any = { schoolId }
+    const { schoolId, ownerUserId } = scope
+    const where: Prisma.ScheduleEntryWhereInput = { schoolId, timeSlot: { ownerUserId }, needsPlacement: false }
     if (filters.sectionId) where.sectionId = filters.sectionId
     if (filters.sectionSubjectId) where.sectionSubjectId = filters.sectionSubjectId
     if (filters.schoolYearId) where.schoolYearId = filters.schoolYearId
@@ -537,9 +582,9 @@ export class ScheduleService {
     return where
   }
 
-  /** Evita duplicar clases en una celda y conflictos del mismo docente. */
+  /** Evita clases simultaneas en el horario personal, aunque sean de cursos diferentes. */
   private async assertEntrySlotAvailable(
-    schoolId: string,
+    scope: ScheduleScope,
     input: {
       schoolYearId: string
       sectionId: string
@@ -549,54 +594,32 @@ export class ScheduleService {
     },
     ignoreEntryId?: string,
   ) {
+    const { schoolId, ownerUserId } = scope
     const idFilter = ignoreEntryId ? { not: ignoreEntryId } : undefined
-    const targetSlot = await prisma.timeSlot.findFirst({ where: { id: input.timeSlotId, schoolId } })
+    const targetSlot = await prisma.timeSlot.findFirst({ where: { id: input.timeSlotId, schoolId, ownerUserId } })
     if (!targetSlot) throw new NotFoundException('Time slot not found')
     const overlappingSlotIds = (await prisma.timeSlot.findMany({
-      where: { schoolId, blockType: 'CLASS', startTime: { lt: targetSlot.endTime }, endTime: { gt: targetSlot.startTime }, OR: [{ dayOfWeek: input.dayOfWeek }, { dayOfWeek: null }] },
+      where: { schoolId, ownerUserId, status: 'ACTIVE', blockType: 'CLASS', startTime: { lt: targetSlot.endTime }, endTime: { gt: targetSlot.startTime }, OR: [{ dayOfWeek: input.dayOfWeek }, { dayOfWeek: null }] },
       select: { id: true },
     })).map((slot) => slot.id)
-    const sameSectionCell = await prisma.scheduleEntry.findFirst({
+    const occupiedCell = await prisma.scheduleEntry.findFirst({
       where: {
-        schoolId,
+        schoolId, timeSlot: { ownerUserId }, needsPlacement: false,
         schoolYearId: input.schoolYearId,
-        sectionId: input.sectionId,
         timeSlotId: { in: overlappingSlotIds },
         dayOfWeek: input.dayOfWeek,
         ...(idFilter && { id: idFilter }),
       },
     })
-    if (sameSectionCell) {
-      throw new BadRequestException('Ya existe una clase asignada para esa sección en ese bloque.')
+    if (occupiedCell) {
+      throw new BadRequestException('Ya existe una clase asignada en ese bloque.')
     }
 
-    const sectionSubject = await prisma.sectionSubject.findFirst({
-      where: { id: input.sectionSubjectId, schoolId },
-      select: { teacherId: true },
-    })
-    if (!sectionSubject?.teacherId) return
-
-    const teacherSectionSubjects = await prisma.sectionSubject.findMany({
-      where: { schoolId, teacherId: sectionSubject.teacherId },
-      select: { id: true },
-    })
-    const teacherConflict = await prisma.scheduleEntry.findFirst({
-      where: {
-        schoolId,
-        schoolYearId: input.schoolYearId,
-        timeSlotId: { in: overlappingSlotIds },
-        dayOfWeek: input.dayOfWeek,
-        sectionSubjectId: { in: teacherSectionSubjects.map((item) => item.id) },
-        ...(idFilter && { id: idFilter }),
-      },
-    })
-    if (teacherConflict) {
-      throw new BadRequestException('El docente ya tiene una clase asignada en ese bloque.')
-    }
   }
 
   /** Enriquece las entradas de horario con nombres descriptivos. */
-  private async withEntryLabels(schoolId: string, entries: Awaited<ReturnType<typeof prisma.scheduleEntry.findMany>>) {
+  private async withEntryLabels(scope: ScheduleScope, entries: Awaited<ReturnType<typeof prisma.scheduleEntry.findMany>>) {
+    const { schoolId, ownerUserId } = scope
     if (entries.length === 0) return []
 
     const sectionSubjectIds = [
@@ -613,7 +636,7 @@ export class ScheduleService {
       prisma.section.findMany({ where: { schoolId } }),
       prisma.grade.findMany({ where: { schoolId } }),
       prisma.timeSlot.findMany({
-        where: { schoolId, id: { in: timeSlotIds } },
+        where: { schoolId, ownerUserId, id: { in: timeSlotIds } },
       }),
     ])
     const sectionSubjectById = new Map(sectionSubjects.map((item) => [item.id, item]))

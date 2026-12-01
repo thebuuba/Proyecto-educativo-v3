@@ -825,6 +825,9 @@ export class StudentsService {
     page = 1,
     pageSize = 50,
   ) {
+    if (!Number.isSafeInteger(page) || page < 1 || !Number.isSafeInteger(pageSize) || pageSize < 1 || pageSize > 100 || !Number.isSafeInteger((page - 1) * pageSize)) {
+      throw new BadRequestException('La página debe ser positiva y el tamaño estar entre 1 y 100.')
+    }
     const where: Prisma.StudentWhereInput = { schoolId }
 
     if (status && status !== 'all') {

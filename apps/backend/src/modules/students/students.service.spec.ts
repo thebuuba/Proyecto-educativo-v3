@@ -1,4 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { BadRequestException } from '@nestjs/common'
 import { optionCache, optionCacheKeys } from '../../common/cache/option-cache'
 import { StudentsService, __test__clearCache } from './students.service'
 
@@ -37,6 +38,18 @@ vi.mock('@aula/database', () => ({
 function createService() {
   return new StudentsService()
 }
+
+describe('StudentsService pagination', () => {
+  it.each([0, -1, NaN, 101, 1.5])('rejects invalid page size %s', async (pageSize) => {
+    await expect(createService().findAll('school-1', undefined, undefined, 1, pageSize))
+      .rejects.toBeInstanceOf(BadRequestException)
+  })
+
+  it('rejects a page whose offset exceeds safe integer range', async () => {
+    await expect(createService().findAll('school-1', undefined, undefined, Number.MAX_SAFE_INTEGER, 100))
+      .rejects.toBeInstanceOf(BadRequestException)
+  })
+})
 
 function deferred<T>() {
   let resolve!: (value: T | PromiseLike<T>) => void

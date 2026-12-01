@@ -49,7 +49,8 @@ export function Header({ onOpenSidebar, isSidebarExpanded, onToggleSidebar }: He
 
   const displayName = appUser?.fullName?.trim() || 'Usuario'
   const initials = getInitials(displayName)
-  const roleLabel = roles[0]?.key ? roleLabels[roles[0].key] : 'USUARIO'
+  const primaryRole = roles.find((role) => role.key === 'admin') ?? roles[0]
+  const roleLabel = primaryRole?.key ? roleLabels[primaryRole.key] : 'USUARIO'
   const profileMeta = periodName ? `${roleLabel} · ${periodName.toUpperCase()}` : roleLabel
   const isPlanningPage = location.pathname.startsWith('/planificaciones')
   const isCoursesPage = location.pathname === '/cursos'
@@ -219,7 +220,7 @@ export function Header({ onOpenSidebar, isSidebarExpanded, onToggleSidebar }: He
                 </span>
               </span>
 
-              <span className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-primary text-sm font-bold text-primary-foreground ring-2 ring-card">
+              <span className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-full bg-primary text-sm font-bold text-primary-foreground ring-2 ring-card">
                 {appUser?.avatarUrl ? (
                   <img
                     src={appUser.avatarUrl}

@@ -65,6 +65,7 @@ for (const { grade, fixtures, prior } of grades) describe(`Francés común ${gra
     ['Utiliza en francés los verbos impersonales solicitados.', 'grammar-impersonal'],
     ['Écrivez les actions en cours avec être en train de en français.', 'grammar-ongoing'],
     ['Escribe los planes futuros usando el futuro próximo en francés.', 'grammar-near-future'],
+    ['Escribe oraciones en francés con aller + infinitivos.', 'grammar-near-future'],
     ['Escribe vocabulario de puntos cardinales en francés.', 'lexicon-cardinal'],
     ['Escribe vocabulario de unidades métricas en francés.', 'lexicon-measures'],
     ['Écrivez le vocabulaire des saisons en français.', 'lexicon-seasons'],

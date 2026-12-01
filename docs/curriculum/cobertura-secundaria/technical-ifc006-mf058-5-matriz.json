@@ -1,0 +1,1736 @@
+{
+  "moduleCode": "MF_058_3",
+  "subjectCode": "MF_058_3",
+  "programCode": "IFC006_3",
+  "subjectName": "Análisis y Diseño de Reporte",
+  "level": "SECONDARY",
+  "grade": 5,
+  "cycle": 2,
+  "modalityCode": "technical_professional",
+  "optativeExitName": null,
+  "qualificationLevel": 3,
+  "annualHours": 135,
+  "weeklyHours": 3,
+  "source": {
+    "url": "https://ministeriodeeducacion.gob.do/docs/direccion-de-educacion-tecnico-profesional/lR2c-ifc006-3-bt-desarrollo-y-administracion-de-aplicaciones-informaticaspdf.pdf",
+    "sha256": "70e6f9b44322610fadb7da3dc733e49d32d1abada73267da36f7e115e39817e9",
+    "pageCount": 74,
+    "editionYear": null,
+    "editionYearStatus": "NOT_PRINTED_ON_REVIEWED_PROGRAM_IDENTIFICATION",
+    "assignmentPdfPage": 14
+  },
+  "normativeValidation": {
+    "code": "06-2017",
+    "year": 2017,
+    "url": "https://ministeriodeeducacion.gob.do/transparencia/file/descarga?category=base-legal-de-la-institucion&fileExt=pdf&fileName=HWY-ordenanza-no-06-2017-por-la-que-se-validan-los-titulos-de-tecnico-basico-y-bachiller-tecnico-de-la-familia-profesional-informaticapdf.pdf&fileNombre=Ordenanza+No.+06-2017%2C+por+la+que+se+validan+los+T%C3%ADtulos+de+T%C3%A9cnico+B%C3%A1sico+y+Bachiller+T%C3%A9cnico+de+la+Familia+Profesional+Inform%C3%A1tica.pdf&subcategory=otras-normativas",
+    "sha256": "70494c664dc9e1b82ef80f8c042e5064c1a5a58f5a23084d6a89088d1a06e754",
+    "pageCount": 15,
+    "visuallyReviewedPdfPages": [
+      1,
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "moduleAssignmentPdfPage": 10,
+    "distinction": "Año de validación de la ordenanza; no se atribuye como fecha editorial impresa del PDF del programa."
+  },
+  "sourceVisualReview": {
+    "status": "REVIEWED",
+    "pages": [
+      37,
+      38,
+      39
+    ],
+    "boundary": "DesdeMÓDULO6 MF_058_3 enPDF37 hasta la última orientación antes deMÓDULO7 MF_059_3 en39.",
+    "continuations": [
+      "RA6.2 entre37/38; banda conceptual de secciones/funciones y procedimiento de secciones entre38/39."
+    ],
+    "emptyBullet": "La viñeta vacía de actitud al final de39 no contiene texto y no genera un registro."
+  },
+  "officialRecords": [
+    {
+      "id": "ifc006-mf058-RA6.1",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA6.1",
+      "literal": "RA6.1: Clasificar los requerimientos de información de los diversos usuarios para producir reportes empresariales, siguiendo parámetros establecidos.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "RA6.1: Clasificar los requerimientos de información de los diversos usuarios para producir reportes empresariales, siguiendo parámetros establecidos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-CE6.1.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.1.1",
+      "literal": "CE6.1.1 Analizar los reportes empresariales, según la dimensión de tiempo y espacio y las necesidades de información de los distintos usuarios.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "CE6.1.1 Analizar los reportes empresariales, según la dimensión de tiempo y espacio y las necesidades de información de los distintos usuarios."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-report-needs"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-CE6.1.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.1.2",
+      "literal": "CE6.1.2 En un supuesto práctico, analizar las informaciones requeridas para determinar: - Tipo del reporte (internos o externos). - Métodos o tecnologías del reporte (impresos, información desplegada en diversos tipos de pantallas, audio, micro formas, o para almacenamiento). - Orden de las informaciones (cronológico y por costos). - Estructura general del reporte (títulos, líneas de detalles o valores repetitivos, grupos de totales y subtotales y pie de páginas).",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "CE6.1.2 En un supuesto práctico, analizar las informaciones requeridas para determinar: - Tipo del reporte (internos o externos). - Métodos o tecnologías del reporte (impresos, información desplegada en diversos tipos de pantallas, audio, micro formas, o para almacenamiento). - Orden de las informaciones (cronológico y por costos). - Estructura general del reporte (títulos, líneas de detalles o valores repetitivos, grupos de totales y subtotales y pie de páginas)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-report-type",
+        "technical-mf058-report-medium",
+        "technical-mf058-report-order",
+        "technical-mf058-report-structure"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-CE6.1.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.1.3",
+      "literal": "CE6.1.3 Clasificar las herramientas de diseño de reportes a fin de seleccionar la más adecuada.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "CE6.1.3 Clasificar las herramientas de diseño de reportes a fin de seleccionar la más adecuada."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-tools-classification"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-RA6.2",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA6.2",
+      "literal": "RA6.2: Aplicar los conocimientos recibidos para el proceso de creación de reportes empresariales funcionales y oportunos, según requerimientos del usuario, siguiendo parámetros establecidos para garantizar la gestión y flujo de la información en la organización.",
+      "pdfPages": [
+        37,
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "RA6.2: Aplicar los conocimientos recibidos"
+        },
+        {
+          "pdfPage": 38,
+          "text": "para el proceso de creación de reportes empresariales funcionales y oportunos, según requerimientos del usuario, siguiendo parámetros establecidos para garantizar la gestión y flujo de la información en la organización."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-CE6.2.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.2.1",
+      "literal": "CE6.2.1 En un supuesto práctico, realizar el proceso de creación y estructuración del proyecto de reportes.",
+      "pdfPages": [
+        37
+      ],
+      "parts": [
+        {
+          "pdfPage": 37,
+          "text": "CE6.2.1 En un supuesto práctico, realizar el proceso de creación y estructuración del proyecto de reportes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-project-creation"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-CE6.2.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.2.2",
+      "literal": "CE6.2.2 Especificar el mecanismo a implementar para la conexión a la base de datos ( ActiveX Data Objects (ADO), Data Access Object (DAO), y Object Linking and Embedding for Databases (OLE/DB)).",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "CE6.2.2 Especificar el mecanismo a implementar para la conexión a la base de datos ( ActiveX Data Objects (ADO), Data Access Object (DAO), y Object Linking and Embedding for Databases (OLE/DB))."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-connection-ado",
+        "technical-mf058-connection-dao",
+        "technical-mf058-connection-oledb",
+        "technical-mf058-connection-selection"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-CE6.2.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.2.3",
+      "literal": "CE6.2.3 Agregar las tablas que contienen los datos a distribuir en el informe, según las especificaciones y los requerimientos establecidos, para crear las secciones de: - Encabezado de reporte. - Encabezados de páginas. - Línea de detalles. - Pie de páginas. - Pie de reportes. - Encabezados de grupos. - Pie de grupos.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "CE6.2.3 Agregar las tablas que contienen los datos a distribuir en el informe, según las especificaciones y los requerimientos establecidos, para crear las secciones de: - Encabezado de reporte. - Encabezados de páginas. - Línea de detalles. - Pie de páginas. - Pie de reportes. - Encabezados de grupos. - Pie de grupos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-tables-addition",
+        "technical-mf058-section-report-header",
+        "technical-mf058-section-page-header",
+        "technical-mf058-section-details",
+        "technical-mf058-section-page-footer",
+        "technical-mf058-section-report-footer",
+        "technical-mf058-section-group-header",
+        "technical-mf058-section-group-footer"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-CE6.2.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.2.4",
+      "literal": "CE6.2.4 Aplicar los formatos necesarios a los informes adjuntándolos a los estilos de diseños definidos por la organización.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "CE6.2.4 Aplicar los formatos necesarios a los informes adjuntándolos a los estilos de diseños definidos por la organización."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-format-dates",
+        "technical-mf058-format-numbers",
+        "technical-mf058-format-currency",
+        "technical-mf058-format-thousands",
+        "technical-mf058-format-percentages",
+        "technical-mf058-text-style"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-CE6.2.5",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.2.5",
+      "literal": "CE6.2.5 Realizar grupos de totales y subtotales según requerimientos de la organización y resumen de datos.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "CE6.2.5 Realizar grupos de totales y subtotales según requerimientos de la organización y resumen de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-totals"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-RA6.3",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA6.3",
+      "literal": "RA6.3: Presentar o entregar reportes que cumplan los requerimientos de información, según criterios definidos por la organización, para garantizar la portabilidad de la información contenida.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "RA6.3: Presentar o entregar reportes que cumplan los requerimientos de información, según criterios definidos por la organización, para garantizar la portabilidad de la información contenida."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-CE6.3.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.3.1",
+      "literal": "CE6.3.1 Crear los mecanismos que permitan el acceso a los reportes desde los diversos medios disponibles en la organización, tales como impresión, presentación, almacenamiento, publicación y grabación en discos compactos.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "CE6.3.1 Crear los mecanismos que permitan el acceso a los reportes desde los diversos medios disponibles en la organización, tales como impresión, presentación, almacenamiento, publicación y grabación en discos compactos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-access-mechanism",
+        "technical-mf058-output-cd-simulation"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-CE6.3.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE6.3.2",
+      "literal": "CE6.3.2 Establecer la realización de la salida apropiada a los reportes, ya sea para imprimirlos, mostrarlos en pantalla, publicarlos en la web, almacenarlos.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "CE6.3.2 Establecer la realización de la salida apropiada a los reportes, ya sea para imprimirlos, mostrarlos en pantalla, publicarlos en la web, almacenarlos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-output-print",
+        "technical-mf058-output-screen",
+        "technical-mf058-output-web-simulation",
+        "technical-mf058-output-storage"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-c-reports-tools",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Los reportes - Tipos. - Partes. - Vistas. - Ejecución. Programas generadores de reportes - Características. - Compañías distribuidoras. - Descargas e instalación. Gestión de reportes - Proyecto de reporte. - Conecta a la bases de datos. - Tablas y relaciones. - Métodos o tecnologías de reportes.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Los reportes - Tipos. - Partes. - Vistas. - Ejecución. Programas generadores de reportes - Características. - Compañías distribuidoras. - Descargas e instalación. Gestión de reportes - Proyecto de reporte. - Conecta a la bases de datos. - Tablas y relaciones. - Métodos o tecnologías de reportes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-report-views",
+        "technical-mf058-report-execution",
+        "technical-mf058-table-relations"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-c-sections-functions",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Secciones de un reporte - Encabezado de reporte. - Encabezados de páginas. - Línea de detalles. - Pie de páginas. - Pie de reportes. - Encabezados de grupos. - Detalles del reporte. - Pie de grupos. - Formatos de reportes. - Grupos y totales. - Filtros de reportes. - Ordenar datos en el reporte. - Gráficos de datos. Propiedades y funciones - Fórmulas. - Tipos de funciones. - Mensajes. - Jerarquías. - Recursividad. - Procedimientos. Matrices - Listas. Accesos a los reportes - Mostrar los datos. - Publicar el reporte. - Almacenar los datos del reporte.",
+      "pdfPages": [
+        38,
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Secciones de un reporte - Encabezado de reporte. - Encabezados de páginas."
+        },
+        {
+          "pdfPage": 39,
+          "text": "- Línea de detalles. - Pie de páginas. - Pie de reportes. - Encabezados de grupos. - Detalles del reporte. - Pie de grupos. - Formatos de reportes. - Grupos y totales. - Filtros de reportes. - Ordenar datos en el reporte. - Gráficos de datos. Propiedades y funciones - Fórmulas. - Tipos de funciones. - Mensajes. - Jerarquías. - Recursividad. - Procedimientos. Matrices - Listas. Accesos a los reportes - Mostrar los datos. - Publicar el reporte. - Almacenar los datos del reporte."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-data-order",
+        "technical-mf058-function-types",
+        "technical-mf058-hierarchies",
+        "technical-mf058-recursion",
+        "technical-mf058-procedures",
+        "technical-mf058-matrices-lists",
+        "technical-mf058-output-screen"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-manager-installation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Instalación de programas gestores de reportes.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Instalación de programas gestores de reportes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-manager-installation"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-project-creation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de proyectos de reportes.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Creación de proyectos de reportes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-project-creation"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-connection-specification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Especificación de las informaciones de conexión a las bases de datos.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Especificación de las informaciones de conexión a las bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-connection-ado",
+        "technical-mf058-connection-dao",
+        "technical-mf058-connection-oledb"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-datasets-queries",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de conjuntos de datos o consultas para el informe.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Creación de conjuntos de datos o consultas para el informe."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-dataset-creation",
+        "technical-mf058-query-creation"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-tables-addition",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Adición de tablas al proyecto de reporte.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Adición de tablas al proyecto de reporte."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-tables-addition"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-data-format",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de formatos de fechas, números, monedas, estilos de millares y porcentajes.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Aplicación de formatos de fechas, números, monedas, estilos de millares y porcentajes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-format-dates",
+        "technical-mf058-format-numbers",
+        "technical-mf058-format-currency",
+        "technical-mf058-format-thousands",
+        "technical-mf058-format-percentages"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-text-style",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Diseño de estilos y formatos de textos y ancho de columnas.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Diseño de estilos y formatos de textos y ancho de columnas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-text-style",
+        "technical-mf058-column-width"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-groups",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Generación de grupos de datos en un reporte.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Generación de grupos de datos en un reporte."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-groups"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-totals",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de totales diarios y generales en un reporte.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Creación de totales diarios y generales en un reporte."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-daily-totals",
+        "technical-mf058-general-total"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-filters",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de filtros a los datos del reporte.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Aplicación de filtros a los datos del reporte."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-filters"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-data-manipulation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Manipulación de datos del reporte.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Manipulación de datos del reporte."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-data-manipulation"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-charts",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Creación de reportes gráficos.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Creación de reportes gráficos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-charts"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-formulas",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Operación de fórmulas.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Operación de fórmulas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-formulas"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-functions",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Manipulación de diversas funciones.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Manipulación de diversas funciones."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-functions"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-messages",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Configuración de mensajes como respuesta a diferentes eventos del reporte.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Configuración de mensajes como respuesta a diferentes eventos del reporte."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-messages"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-access",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Generación de los mecanismos de accesos según el objetivo final de los reportes (impresión, publicación, almacenamiento).",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Generación de los mecanismos de accesos según el objetivo final de los reportes (impresión, publicación, almacenamiento)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-access-mechanism",
+        "technical-mf058-output-print",
+        "technical-mf058-output-web-simulation",
+        "technical-mf058-output-storage"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-p-sections",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Generación de las diversas secciones de los reportes según el tipo y la cantidad de información deseada.",
+      "pdfPages": [
+        38,
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Generación de las diversas secciones de los reportes según el"
+        },
+        {
+          "pdfPage": 39,
+          "text": "tipo y la cantidad de información deseada."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf058-section-report-header",
+        "technical-mf058-section-page-header",
+        "technical-mf058-section-details",
+        "technical-mf058-section-page-footer",
+        "technical-mf058-section-report-footer",
+        "technical-mf058-section-group-header",
+        "technical-mf058-section-group-footer"
+      ]
+    },
+    {
+      "id": "ifc006-mf058-a-report-management",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración en la importancia de gestión de reportes en los procesos empresariales.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Valoración en la importancia de gestión de reportes en los procesos empresariales."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-a-designer-responsibility",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Conciencia de la responsabilidad del diseñador de reportes, en los procesos de administración de las informaciones en las organizaciones.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Conciencia de la responsabilidad del diseñador de reportes, en los procesos de administración de las informaciones en las organizaciones."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-a-confidentiality",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Cuidado en el aseguramiento de la confidencialidad de la información.",
+      "pdfPages": [
+        38
+      ],
+      "parts": [
+        {
+          "pdfPage": 38,
+          "text": "Cuidado en el aseguramiento de la confidencialidad de la información."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-a-collection",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Sensibilización por la consecución de un medio de recopilación no contaminado.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Sensibilización por la consecución de un medio de recopilación no contaminado."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-a-integrity",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Adopción de medidas para mantener la integridad y consistencia de la información.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Adopción de medidas para mantener la integridad y consistencia de la información."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_ONLY_IF_EXPLICIT_TASK",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-m-prior",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Explicación previa en relación con los requerimientos de información de los diversos usuarios para producir reportes empresariales.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Explicación previa en relación con los requerimientos de información de los diversos usuarios para producir reportes empresariales."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-m-tools",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de prácticas en grupos reducidos, en donde el estudiante clasifique herramientas para el diseño de reportes teniendo como propósito seleccionar la más adecuada.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Realización de prácticas en grupos reducidos, en donde el estudiante clasifique herramientas para el diseño de reportes teniendo como propósito seleccionar la más adecuada."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-m-project",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de proyecto basado en la creación de reportes empresariales apropiados, según requerimientos del usuario, seguiendo parámetros establecidos.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Realización de proyecto basado en la creación de reportes empresariales apropiados, según requerimientos del usuario, seguiendo parámetros establecidos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-m-laboratory",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de proyecto en el laboratorio de informática, en donde presente reportes que cumplan con los requrimientos de informacion de una organización.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Realización de proyecto en el laboratorio de informática, en donde presente reportes que cumplan con los requrimientos de informacion de una organización."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf058-m-internet",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Utilización del internet para publicar reportes en la web.",
+      "pdfPages": [
+        39
+      ],
+      "parts": [
+        {
+          "pdfPage": 39,
+          "text": "Utilización del internet para publicar reportes en la web."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "report-needs",
+      "grade": 5,
+      "label": "Necesidades de información",
+      "match": "necesidades de informacion",
+      "relation": "la relación entre la información requerida por los usuarios ficticios y las condiciones proporcionadas para el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.1.1"
+      ],
+      "pages": [
+        37
+      ],
+      "requires": "analiz|clasific"
+    },
+    {
+      "id": "report-type",
+      "grade": 5,
+      "label": "Tipo de reporte",
+      "match": "internos?|externos?",
+      "relation": "la adecuación del carácter interno o externo del reporte al destinatario y las necesidades del caso",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.1.2"
+      ],
+      "pages": [
+        37
+      ],
+      "requires": "tipos? de reportes?|determina|clasific|identific|compara|describe|explica"
+    },
+    {
+      "id": "report-medium",
+      "grade": 5,
+      "label": "Medio del reporte",
+      "match": "medio apropiado del reporte|metodos? o tecnologias?",
+      "relation": "la correspondencia entre el medio elegido, las necesidades de información y los recursos descritos, sin exigir todas las opciones",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.1.2"
+      ],
+      "pages": [
+        37
+      ]
+    },
+    {
+      "id": "report-order",
+      "grade": 5,
+      "label": "Orden de las informaciones",
+      "match": "cronologicamente|por costos",
+      "relation": "la adecuación del orden cronológico o por costos a los requerimientos de información del caso",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.1.2"
+      ],
+      "pages": [
+        37
+      ]
+    },
+    {
+      "id": "report-structure",
+      "grade": 5,
+      "label": "Estructura general del reporte",
+      "match": "estructura general del reporte",
+      "relation": "la distribución y función de las secciones expresamente solicitadas en el esquema del reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.1.2"
+      ],
+      "pages": [
+        37
+      ],
+      "suppresses": [
+        "totals",
+        "section-report-header",
+        "section-page-header",
+        "section-details",
+        "section-page-footer",
+        "section-report-footer",
+        "section-group-header",
+        "section-group-footer"
+      ]
+    },
+    {
+      "id": "tools-classification",
+      "grade": 5,
+      "label": "Herramientas de diseño de reportes",
+      "match": "herramientas de diseno de reportes",
+      "relation": "la correspondencia entre las características de las herramientas proporcionadas y los requerimientos del caso",
+      "relationsByMode": {
+        "classification": "la correspondencia entre las categorías indicadas y las características de las herramientas proporcionadas",
+        "selection": "la adecuación de la herramienta seleccionada a los requerimientos del caso"
+      },
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.1.3"
+      ],
+      "pages": [
+        37
+      ]
+    },
+    {
+      "id": "report-views",
+      "grade": 5,
+      "label": "Vistas del reporte",
+      "match": "vistas del reporte",
+      "relation": "la correspondencia entre los mismos datos de origen y sus diferencias de presentación en las vistas proporcionadas",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-reports-tools"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "report-execution",
+      "grade": 5,
+      "label": "Ejecución del reporte",
+      "match": "ejecuta (?:el )?reporte|ejecutar (?:el )?reporte",
+      "relation": "la correspondencia entre los parámetros usados al ejecutar el reporte de práctica y la salida obtenida frente a la esperada",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-reports-tools"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "manager-installation",
+      "grade": 5,
+      "label": "Instalación del gestor de reportes",
+      "match": "instalacion del gestor de reportes|instala (?:el )?gestor de reportes",
+      "relation": "la correspondencia entre el gestor proporcionado, el procedimiento de instalación y su disponibilidad en la máquina de práctica indicada",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-manager-installation"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "project-creation",
+      "grade": 5,
+      "label": "Proyecto de reportes",
+      "match": "proyectos? de reportes?",
+      "relation": "la correspondencia entre la estructura del proyecto creado y los requisitos proporcionados para los reportes de práctica",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.1",
+        "ifc006-mf058-p-project-creation"
+      ],
+      "pages": [
+        37,
+        38
+      ],
+      "requires": "crea|creacion|estructura|elabora"
+    },
+    {
+      "id": "connection-ado",
+      "grade": 5,
+      "label": "Conexión ADO",
+      "match": "activex data objects|ado",
+      "relation": "la correspondencia entre el mecanismo ADO especificado y las informaciones ficticias de conexión necesarias para el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.2",
+        "ifc006-mf058-p-connection-specification"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "connection-dao",
+      "grade": 5,
+      "label": "Conexión DAO",
+      "match": "data access object|dao",
+      "relation": "la correspondencia entre el mecanismo DAO especificado y las informaciones ficticias de conexión necesarias para el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.2",
+        "ifc006-mf058-p-connection-specification"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "connection-oledb",
+      "grade": 5,
+      "label": "Conexión OLE/DB",
+      "match": "object linking and embedding for databases|ole/db",
+      "relation": "la correspondencia entre el mecanismo OLE/DB especificado y las informaciones ficticias de conexión necesarias para el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.2",
+        "ifc006-mf058-p-connection-specification"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "connection-selection",
+      "grade": 5,
+      "label": "Selección de conexión",
+      "match": "ado|dao|ole/db",
+      "relation": "la adecuación del mecanismo elegido al entorno y las necesidades del reporte del caso, sin implementar todos los mecanismos",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.2"
+      ],
+      "pages": [
+        38
+      ],
+      "requires": "seleccion|elige|elegir|escog",
+      "suppresses": [
+        "connection-ado",
+        "connection-dao",
+        "connection-oledb"
+      ]
+    },
+    {
+      "id": "dataset-creation",
+      "grade": 5,
+      "label": "Conjunto de datos",
+      "match": "conjuntos? de datos",
+      "relation": "la correspondencia entre los campos y registros del conjunto creado y los datos que necesita el informe de práctica",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-datasets-queries"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "query-creation",
+      "grade": 5,
+      "label": "Consulta del informe",
+      "match": "consultas?",
+      "relation": "la correspondencia entre los campos y condiciones de la consulta creada y los datos solicitados para el informe de práctica",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-datasets-queries"
+      ],
+      "pages": [
+        38
+      ],
+      "requires": "informe|reporte"
+    },
+    {
+      "id": "tables-addition",
+      "grade": 5,
+      "label": "Tablas del proyecto",
+      "match": "tablas",
+      "relation": "la correspondencia entre las tablas agregadas al proyecto y los datos que deben distribuirse en el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-tables-addition"
+      ],
+      "pages": [
+        38
+      ],
+      "requires": "agrega|agregar|adicion|anad"
+    },
+    {
+      "id": "table-relations",
+      "grade": 5,
+      "label": "Relaciones de tablas",
+      "match": "relaciones entre (?:las )?tablas",
+      "relation": "la correspondencia entre las relaciones definidas, las claves proporcionadas y la asociación de los datos del reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-reports-tools"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "section-report-header",
+      "grade": 5,
+      "label": "Encabezado del reporte",
+      "match": "encabezados? de(?:l)? reporte",
+      "relation": "la ubicación de los datos solicitados en el encabezado general del reporte, distinguiéndolo de los encabezados repetidos en cada página",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-sections"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "section-page-header",
+      "grade": 5,
+      "label": "Encabezado de página",
+      "match": "encabezados? de paginas?",
+      "relation": "la ubicación de los datos solicitados en la sección que encabeza las páginas del reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-sections"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "section-details",
+      "grade": 5,
+      "label": "Línea de detalles",
+      "match": "lineas? de detalles?",
+      "relation": "la correspondencia entre cada línea de detalles y los registros ficticios que deben repetirse en el cuerpo del reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-sections"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "section-page-footer",
+      "grade": 5,
+      "label": "Pie de página",
+      "match": "pies? de paginas?",
+      "relation": "la ubicación de los datos solicitados en la sección que cierra cada página del reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-sections"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "section-report-footer",
+      "grade": 5,
+      "label": "Pie del reporte",
+      "match": "pies? de(?:l)? reporte",
+      "relation": "la ubicación de los datos finales solicitados en el cierre general del reporte, sin confundirlo con el pie de cada página",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-sections"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "section-group-header",
+      "grade": 5,
+      "label": "Encabezado de grupo",
+      "match": "encabezados? de grupos?",
+      "relation": "la ubicación de los datos solicitados al inicio de cada grupo definido en el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-sections"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "section-group-footer",
+      "grade": 5,
+      "label": "Pie de grupo",
+      "match": "pies? de grupos?",
+      "relation": "la ubicación de los datos solicitados al cierre de cada grupo definido en el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.3",
+        "ifc006-mf058-p-sections"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "format-dates",
+      "grade": 5,
+      "label": "Formato de fechas",
+      "match": "formatos? de fechas",
+      "relation": "la correspondencia entre la presentación de las fechas y el estilo indicado, conservando sus valores originales",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.4",
+        "ifc006-mf058-p-data-format"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "format-numbers",
+      "grade": 5,
+      "label": "Formato numérico",
+      "match": "formatos? de numeros",
+      "relation": "la correspondencia entre la presentación numérica y el estilo indicado, conservando los valores de origen",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.4",
+        "ifc006-mf058-p-data-format"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "format-currency",
+      "grade": 5,
+      "label": "Formato de monedas",
+      "match": "formatos? de monedas",
+      "relation": "la correspondencia entre la presentación de las cantidades monetarias y el estilo indicado, sin alterar sus valores",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.4",
+        "ifc006-mf058-p-data-format"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "format-thousands",
+      "grade": 5,
+      "label": "Separación de millares",
+      "match": "formatos? de separacion de millares",
+      "relation": "la correspondencia entre los separadores de millares mostrados y el estilo indicado, sin modificar las cantidades originales",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.4",
+        "ifc006-mf058-p-data-format"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "format-percentages",
+      "grade": 5,
+      "label": "Formato de porcentajes",
+      "match": "formatos? de porcentajes",
+      "relation": "la correspondencia entre la presentación porcentual y el estilo indicado, conservando el valor que representa cada dato",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.4",
+        "ifc006-mf058-p-data-format"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "text-style",
+      "grade": 5,
+      "label": "Estilo de textos",
+      "match": "estilo y formato de (?:los )?textos",
+      "relation": "la correspondencia entre el estilo de los textos del reporte y la guía visual proporcionada",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.4",
+        "ifc006-mf058-p-text-style"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "column-width",
+      "grade": 5,
+      "label": "Ancho de columnas",
+      "match": "ancho de (?:las )?columnas",
+      "relation": "la correspondencia entre el ancho de las columnas, los datos visibles y el diseño solicitado para el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-text-style"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "groups",
+      "grade": 5,
+      "label": "Grupos de datos",
+      "match": "grupos de datos",
+      "relation": "la correspondencia entre el campo de agrupación indicado y los registros incluidos en cada grupo del reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-groups"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "totals",
+      "grade": 5,
+      "label": "Totales y subtotales",
+      "match": "subtotales?|totales?(?! diarios?\\b| general(?:es)?\\b)",
+      "relation": "la correspondencia entre los totales y subtotales solicitados y los registros que debe resumir cada uno",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.2.5"
+      ],
+      "pages": [
+        38
+      ],
+      "facets": [
+        {
+          "id": "total",
+          "label": "Totales del reporte",
+          "match": "\\btotales?\\b",
+          "relation": "la correspondencia entre los totales solicitados y la suma de los registros que deben resumir"
+        },
+        {
+          "id": "subtotal",
+          "label": "Subtotales del reporte",
+          "match": "\\bsubtotales?\\b",
+          "relation": "la correspondencia entre cada subtotal solicitado y los registros incluidos en su grupo"
+        }
+      ]
+    },
+    {
+      "id": "daily-totals",
+      "grade": 5,
+      "label": "Totales diarios",
+      "match": "totales diarios",
+      "relation": "la correspondencia entre los totales de cada día y los registros y fechas proporcionados, sin exigir un total general",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-totals"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "general-total",
+      "grade": 5,
+      "label": "Total general",
+      "match": "total general",
+      "relation": "la correspondencia entre el total general y el conjunto de registros ficticios proporcionados, sin exigir un desglose diario",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-totals"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "filters",
+      "grade": 5,
+      "label": "Filtro del reporte",
+      "match": "filtros?",
+      "relation": "la correspondencia entre la condición del filtro y los registros que permanecen visibles en el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-filters"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "data-order",
+      "grade": 5,
+      "label": "Orden de datos",
+      "match": "ordena (?:los )?datos|ordenar (?:los )?datos",
+      "relation": "la correspondencia entre el campo y sentido de ordenación indicados y la secuencia de los registros, sin perder datos",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-sections-functions"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "data-manipulation",
+      "grade": 5,
+      "label": "Modificación de datos",
+      "match": "modifica (?:los )?datos|modificar (?:los )?datos",
+      "relation": "la correspondencia entre los cambios indicados en los datos de práctica y su efecto en los valores mostrados por el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-data-manipulation"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "charts",
+      "grade": 5,
+      "label": "Reporte gráfico",
+      "match": "reportes? graficos?|graficos? de datos",
+      "relation": "la correspondencia entre las categorías y valores proporcionados y su representación en el reporte gráfico solicitado",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-charts"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "formulas",
+      "grade": 5,
+      "label": "Fórmula del reporte",
+      "match": "formulas?",
+      "relation": "la correspondencia entre la fórmula indicada, los datos de entrada y el resultado esperado en el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-formulas"
+      ],
+      "pages": [
+        39
+      ],
+      "requires": "reporte|informe"
+    },
+    {
+      "id": "functions",
+      "grade": 5,
+      "label": "Función del reporte",
+      "match": "funcion(?:es)?",
+      "relation": "la correspondencia entre la función solicitada, sus argumentos y el resultado esperado en el reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-functions"
+      ],
+      "pages": [
+        39
+      ],
+      "requires": "reporte|informe"
+    },
+    {
+      "id": "messages",
+      "grade": 5,
+      "label": "Mensajes por eventos",
+      "match": "mensajes?",
+      "relation": "la correspondencia entre el evento indicado del reporte y el mensaje configurado como respuesta en la práctica",
+      "sourceRecordIds": [
+        "ifc006-mf058-p-messages"
+      ],
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "function-types",
+      "grade": 5,
+      "label": "Tipos de funciones",
+      "match": "tipos de funciones",
+      "relation": "la correspondencia entre la clasificación de las funciones de las fichas y el uso que corresponde a cada tipo",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-sections-functions"
+      ],
+      "pages": [
+        38,
+        39
+      ],
+      "suppresses": [
+        "functions"
+      ]
+    },
+    {
+      "id": "hierarchies",
+      "grade": 5,
+      "label": "Jerarquía de información",
+      "match": "jerarquia",
+      "relation": "la relación entre los niveles de la jerarquía proporcionada y la información que agrupa cada nivel del reporte",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-sections-functions"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "recursion",
+      "grade": 5,
+      "label": "Recursividad del reporte",
+      "match": "recursividad",
+      "relation": "la relación entre los pasos recursivos del ejemplo, los datos tratados y la condición que permite terminar el proceso",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-sections-functions"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "procedures",
+      "grade": 5,
+      "label": "Procedimiento del reporte",
+      "match": "procedimiento proporcionado del reporte",
+      "relation": "la correspondencia entre la secuencia del procedimiento proporcionado, los datos ficticios y su resultado",
+      "sourceRecordIds": [
+        "ifc006-mf058-c-sections-functions"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "matrices-lists",
+      "grade": 5,
+      "label": "Matrices y listas",
+      "match": "matri(?:z|ces)|listas?",
+      "relation": "la correspondencia entre los mismos datos de origen y su organización en la matriz y la lista proporcionadas del reporte",
+      "facets": [
+        {
+          "id": "matrix",
+          "label": "Matriz del reporte",
+          "match": "\\bmatri(?:z|ces)\\b",
+          "relation": "la correspondencia entre los datos de origen y su organización en las filas y columnas de la matriz proporcionada del reporte"
+        },
+        {
+          "id": "list",
+          "label": "Lista del reporte",
+          "match": "\\blistas?\\b",
+          "relation": "la correspondencia entre los datos de origen y su organización en los elementos de la lista proporcionada del reporte"
+        }
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf058-c-sections-functions"
+      ],
+      "pages": [
+        38,
+        39
+      ],
+      "requires": "reporte|informe"
+    },
+    {
+      "id": "access-mechanism",
+      "grade": 5,
+      "label": "Acceso al reporte",
+      "match": "mecanismos? de acceso (?:al|a los) reportes?",
+      "relation": "la correspondencia entre el acceso local configurado y la forma de consultar el reporte solicitada por el usuario ficticio, sin habilitar acceso público",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.3.1",
+        "ifc006-mf058-p-access"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "output-print",
+      "grade": 5,
+      "label": "Salida de impresión",
+      "match": "salida de impresion",
+      "relation": "la correspondencia entre el tamaño, orientación y contenido solicitados y la vista previa de impresión del reporte, sin exigir impresora física",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.3.2",
+        "ifc006-mf058-p-access"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "output-screen",
+      "grade": 5,
+      "label": "Salida en pantalla",
+      "match": "muestra en pantalla|mostrar en pantalla",
+      "relation": "la correspondencia entre los datos visibles en pantalla y las informaciones requeridas para el reporte de práctica",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.3.2",
+        "ifc006-mf058-c-sections-functions"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "output-web-simulation",
+      "grade": 5,
+      "label": "Salida web simulada",
+      "match": "salida web",
+      "relation": "la correspondencia entre el contenido solicitado y la salida web del reporte en la simulación local, sin publicación en internet ni servicios externos",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.3.2",
+        "ifc006-mf058-p-access"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "output-storage",
+      "grade": 5,
+      "label": "Almacenamiento del reporte",
+      "match": "almacena (?:el )?reporte|almacenar (?:el )?reporte",
+      "relation": "la correspondencia entre el archivo local guardado, la ubicación indicada y el contenido que debe conservar el reporte al abrirse",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.3.2",
+        "ifc006-mf058-p-access"
+      ],
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "output-cd-simulation",
+      "grade": 5,
+      "label": "Grabación simulada en disco",
+      "match": "disco compacto",
+      "relation": "la correspondencia entre el mecanismo de acceso previsto y la grabación simulada del reporte en el disco compacto del caso, sin exigir dispositivo físico",
+      "sourceRecordIds": [
+        "ifc006-mf058-CE6.3.1"
+      ],
+      "pages": [
+        38
+      ]
+    }
+  ],
+  "implementation": {
+    "status": "REPRESENTATIVE_HTTP_DB_VERIFIED_PERSONAL_AUTH_REQUIRED",
+    "provider": "packages/shared/src/secondary-technical.ts",
+    "catalog": "evaluation-2026.149",
+    "instrumentReview": "REVIEWED",
+    "httpDb": "REPRESENTATIVE_QA_PASSED",
+    "browser": "AUTHENTICATION_REQUIRED",
+    "installation": "technical-mf058-5-instalacion.json"
+  },
+  "limits": [
+    "Usar datos ficticios y conexiones de práctica expresamente solicitadas, sin credenciales, bases o reportes reales.",
+    "Publicar, imprimir, presentar o almacenar son alternativas según la consigna; la orientación docente de internet no impone publicación, cuentas o servicios reales.",
+    "No exigir todos los tipos, secciones, funciones, matrices y salidas en cada tarea; describir y seleccionar no exige crearlos todos.",
+    "Cuatroactitudes privadas quedan documentales; la medida de integridad solo se adapta como acción si se pide expresamente, no como personalidad.",
+    "Conservar seguiendo, requrimientos, informacion y Conecta a la bases de datos en los literales, distinguiéndolos de la adaptación pedagógica."
+  ],
+  "expectedContracts": {
+    "file": "data/evaluation-instruments/technical-mf058-five-contracts.json",
+    "cases": 72,
+    "topicGroups": 54,
+    "review": "technical-mf058-5-contratos-esperados.json",
+    "status": "EXPECTED_CONTRACTS_IMPLEMENTED_REVIEWED_PENDING_RUNTIME_QA"
+  },
+  "verification": {
+    "fullReview": {
+      "status": "REVIEWED",
+      "instruments": 288,
+      "pending": 0,
+      "evidence": "technical-mf058-5-revision.json"
+    },
+    "automated": "FINAL_LOCAL_GATES_PASSED",
+    "httpDb": "REPRESENTATIVE_QA_PASSED",
+    "browser": "AUTHENTICATION_REQUIRED",
+    "httpEvidence": "technical-mf058-5-verificacion-http.json",
+    "browserEvidence": "technical-mf058-5-navegador-personal.json"
+  }
+}

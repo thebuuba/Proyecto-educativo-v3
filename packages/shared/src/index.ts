@@ -7,7 +7,10 @@
  * @template T - Tipo de los datos contenidos en la respuesta.
  */
 export * from './profile-settings'
+export * from './secondary-social'
+export * from './secondary-social-grade-1'
 export type * from './instrument-recommendation'
+export {markEnglishTaskProvisional} from './secondary-english-grade-one-personal'
 export * from './instrument-definition'
 export * from './secondary-language-topics'
 export * from './secondary-topic-criteria'
@@ -28,6 +31,10 @@ export * from './secondary-novel-analysis'
 export * from './action-content-criteria'
 export * from './language-instrument-intent'
 export * from './language-procedure-criteria'
+export * from './secondary-language-grade-one-health-genres'
+import {resolveFirstGradeHealthGenre} from './secondary-language-grade-one-health-genres'
+export * from './secondary-language-grade-one-transversal'
+import {resolveFirstGradeTransversalTask} from './secondary-language-grade-one-transversal'
 export const ACTIVITY_DESCRIPTION_MAX_LENGTH = 10_000
 export type FirstSecondaryLanguageContext = { level: 'PRIMARY' | 'SECONDARY'; grade: number; subjectCode: string; optativeExitName?:string|null }
 
@@ -45,6 +52,10 @@ export function firstSecondaryLanguageGenre(title: string, description: string) 
 export function detectSecondaryLanguageActivity(title: string, description: string, context: FirstSecondaryLanguageContext | null): string | null {
   const contextualTopic = findSecondaryLanguageTopic(title, description, context)
   if (contextualTopic) return detectTopicActivity(title, description, contextualTopic)
+  const transversal=resolveFirstGradeTransversalTask(title,description,context)
+  if(transversal)return transversal.activityType
+  const healthGenre=resolveFirstGradeHealthGenre(title,description,context)
+  if(healthGenre)return healthGenre.activityType
   if (!context || !commonSecondaryLanguageGrade(context) || ![1, 2].includes(context.grade)) return null
   const normalize = (value: string) => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
   const titleText = normalize(title)
@@ -55,6 +66,15 @@ export function detectSecondaryLanguageActivity(title: string, description: stri
   if (!module) return null
   const action = (value: string) => {
     const contract=resolveEvaluationTask('',value)
+    if(module==='CALLIGRAM'&&(/\bcreen\s+(?:(?:un|el)\s+)?caligrama/.test(value)||/\b(?:prepar\w*|edit\w*)\b.*\bedicion final\b/.test(value)))return 'CALLIGRAM_CREATION'
+    // A reading report may be presented orally or revised in a bounded fragment.
+    // Those actions precede the summary/inference performed inside the task.
+    if(module==='READING_REPORT'){
+      const listeningOnly=/\bescuch\w*\b/.test(value)&&!/\b(?:presenten|presentaran|presentaremos|expongan|expondran|expondremos)\b/.test(value)
+      if(listeningOnly)return 'READING_REPORT_ANALYSIS'
+      if(contract.oral&&/\b(?:present\w*|expon\w*|exposicion)\b/.test(value))return 'READING_REPORT_PRESENTATION'
+      if(/\b(?:revis\w*|corrij\w*|correg\w*)\b/.test(value)&&/solo|unicamente|fragmento|resumen revisado/.test(value))return 'READING_REPORT_WRITING'
+    }
     if(module==='READING_REPORT'&&contract.product==='REPORT')return 'READING_REPORT_WRITING'
     if(contract.product==='ANALYTICAL_TEXT'&&!contract.oral) return `${module}_ANALYSIS`
     if (module !== 'READING_REPORT' && contract.product === 'REPORT') return 'REPORT'
@@ -64,21 +84,24 @@ export function detectSecondaryLanguageActivity(title: string, description: stri
       if (/\binformes?\b/.test(value) && /\b(?:redact\w*|escrib\w*|elabor\w*|prepar\w*|produc\w*)\b/.test(value)) return 'REPORT'
       if (/\b(?:debat\w*|debates?)\b/.test(value)) return 'DEBATE'
     }
-    const writing = /\b(?:redact\w*|escrib\w*|elabor\w*|planific\w*|revis(?:ar|aran|a|en)|correg\w*|cre(?:ar\w*|an|a|acion)|disen\w*|produc(?:ir\w*|iran|en|cion)|compon(?:er|dr\w*|en|e|gan|iendo))\b/.test(value)
-    const comparing = /\b(?:compar(?:ar\w*|an|a|en|ando)|contrast\w*|comparacion entre)\b/.test(value)
+    const writing = /\b(?:redact\w*|escrib\w*|elabor\w*|planifi[cq]\w*|revis(?:ar|aran|a|en)|corrij\w*|correg\w*|cre(?:ar\w*|an|a|acion)|disen\w*|produc(?:ir\w*|iran|en|cion)|compon(?:er|dr\w*|en|e|gan|iendo))\b/.test(value)
+      || /\b(?:hagan|haz|hacer)\s+(?:una?\s+)?(?:guia|noticia|afiche|cuento|caligrama)\b/.test(value)
+    const comparisonIndex = value.search(/\b(?:compar(?:ar\w*|an|a|en|ando)|contrast\w*|comparacion entre)\b/)
+    const creationIndex = value.search(/\b(?:prepar\w*|redact\w*|escrib\w*|elabor\w*|cre\w*|disen\w*)\s+(?:(?:un|una|el|la)\s+)?(?:guia|noticia|afiche|cuento|caligrama)\b/)
+    const comparing = comparisonIndex>=0 && (creationIndex<0 || comparisonIndex<creationIndex)
     const oralAction = contract.oral || /\bexposicion\b/.test(value)
     const presenting = oralAction
-    const analyzing = /\b(?:analiz\w*|identific\w*|interpret\w*|leer\w*|leeran|lectura)\b/.test(value)
+    const analyzing = /\b(?:analiz\w*|analic\w*|identific\w*|identifiqu\w*|interpret\w*|leer\w*|leeran|lean|lee|lectura|escuch\w*)\b/.test(value)
     if (module === 'NEWS' && /\bnoticiero\b/.test(value)) return 'NEWSCAST'
-    if (module === 'DETECTIVE_STORY' && /\b(?:narrar\w*|narracion|narraran|contar|contaran)\b/.test(value)) return 'DETECTIVE_STORY_NARRATION'
+    if (module === 'DETECTIVE_STORY' && /\b(?:narrar\w*|narren|narra|narracion|narraran|contar|contaran|cuenten)\b/.test(value)) return 'DETECTIVE_STORY_NARRATION'
     if (module === 'CALLIGRAM' && /\b(?:recit\w*|declam\w*)\b/.test(value)) return 'CALLIGRAM_RECITATION'
     if (comparing) return `${module}_COMPARISON`
-    if (writing) return module === 'NEWS' ? 'NEWS_WRITING' : `${module}_CREATION`.replace('READING_REPORT_CREATION', 'READING_REPORT_WRITING').replace('DETECTIVE_STORY_CREATION', 'DETECTIVE_STORY_WRITING')
+    if (writing || creationIndex>=0) return module === 'NEWS' ? 'NEWS_WRITING' : `${module}_CREATION`.replace('READING_REPORT_CREATION', 'READING_REPORT_WRITING').replace('DETECTIVE_STORY_CREATION', 'DETECTIVE_STORY_WRITING')
     if (/\b(?:investig\w*|document\w*)\b/.test(value) && ['NEWS','TOURIST_GUIDE'].includes(module)) return 'RESEARCH'
     if (analyzing && !oralAction) return `${module}_ANALYSIS`
     if (presenting) return module === 'NEWS' ? 'NEWSCAST' : module === 'DETECTIVE_STORY' ? 'DETECTIVE_STORY_ANALYSIS_PRESENTATION' : module === 'CALLIGRAM' ? 'CALLIGRAM_EXPLANATION' : `${module}_PRESENTATION`
     if (analyzing) return `${module}_ANALYSIS`
-    if (/\b(?:explic\w*|present\w*)\b/.test(value)) return `${module}_ANALYSIS`
+    if (/\b(?:explic\w*|expliqu\w*|present\w*)\b/.test(value)) return `${module}_ANALYSIS`
     return null
   }
   return action(task) ?? action(titleText)
@@ -224,12 +247,12 @@ export {englishGradeFourGenres} from './secondary-english-grade-four-genres'
 export {englishGradeThreeGrammar} from './secondary-english-grade-three-grammar'
 export {englishGradeThreeLexicon} from './secondary-english-grade-three-lexicon'
 export {commonSecondaryEnglish,resolveCommonEnglishTask,commonEnglishCriteria,commonEnglishSelections,englishTaskGrade} from './secondary-english'
+export {optativeEnglishModules,resolveOptativeEnglishTask} from './secondary-optative-english'
 export {englishGradeOneGrammar} from './secondary-english-grade-one-grammar'
 export {englishGradeOneLexicon} from './secondary-english-grade-one-lexicon'
 export {englishGradeOneStrategies} from './secondary-english-grade-one-strategies'
 export {englishGradeOneGenres} from './secondary-english-grade-one-genres'
 export {firstGradeLanguageCompletionFeatures} from './language-procedure-completion'
-export type EntityStatus = 'active' | 'inactive'
 
 export function splitFullName(fullName: string, lastNameFallback = 'Sin apellido') {
   const parts = fullName.trim().split(/\s+/).filter(Boolean)
@@ -262,9 +285,29 @@ export {englishGradeSixLexicon} from './secondary-english-grade-six-lexicon'
 export {englishGradeSixStrategies} from './secondary-english-grade-six-strategies'
 export {englishGradeSixGenres} from './secondary-english-grade-six-genres'
 export {deliveryConditions,deliveryCriteria,withDeliveryCriteria,TaskRequirementError} from './task-delivery-requirements'
+export {extractTaskRequirements,taskConditionLabel} from './task-presentation-requirements'
+export {scienceReportGeneratorVersion} from './science-descriptive-report'
+export type {TaskCondition,TaskRequirementReport} from './task-presentation-requirements'
+export {composePilotInstrument,extractPilotContract,pilotCompositionVersion} from './instrument-composition-pilot'
 export { teachingStrategies, teachingStrategyCatalogVersion, resolveTeachingStrategy, teachingStrategyAllowed, detectTeachingStrategy, normalizeTeachingStrategyText } from './teaching-strategies'
 export type { TeachingStrategy, TeachingStrategyOrigin, TeachingStrategyContext } from './teaching-strategies'
 
 export * from './secondary-french'
 export * from './secondary-math-common'
 export * from './secondary-science-common'
+export * from './secondary-optative-science'
+export {socialGradeTwoTopics} from './secondary-social-grade-2'
+export {socialGradeThreeTopics} from './secondary-social-grade-3'
+export {socialGradeFourTopics} from './secondary-social-grade-4'
+export {socialGradeFiveTopics} from './secondary-social-grade-5'
+export {socialGradeSixTopics} from './secondary-social-grade-6'
+export { commonArtModules, resolveCommonArtTask, commonArtCriteria, commonArtSelections, adaptArtScale } from './secondary-art'
+export { artGradeOneTopics } from './secondary-art-grade-1'
+
+export {commonPhysicalModules,resolveCommonPhysicalTask,commonPhysicalCriteria,commonPhysicalSelections,adaptPhysicalScale} from './secondary-physical'
+export {commonFhrModules,resolveCommonFhrTask,commonFhrCriteria,commonFhrSelections,adaptFhrScale} from './secondary-fhr'
+export {optativeLanguageModules,resolveOptativeLanguageTask,optativeLanguageCriteria,optativeLanguageSelections,adaptOptativeLanguageScale} from './secondary-optative-language'
+
+export {optativeSocialModules,resolveOptativeSocialTask,optativeSocialCriteria,optativeSocialSelections} from './secondary-optative-social'
+export {optativeMathModules,resolveOptativeMathTask,optativeMathCriteria,optativeMathSelections} from './secondary-optative-math'
+export {technicalModules,resolveTechnicalTask,technicalCriteria,technicalSelections,adaptTechnicalScale} from './secondary-technical'

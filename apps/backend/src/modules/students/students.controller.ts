@@ -37,6 +37,7 @@ import { RolesGuard } from '../../common/guards/roles.guard'
 
 @Controller('students')
 @UseGuards(JwtAuthGuard, RolesGuard)
+@Roles('admin', 'director', 'coordinator', 'teacher')
 /**
  * Controlador de estudiantes.
  *

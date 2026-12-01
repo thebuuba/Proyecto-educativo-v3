@@ -34,9 +34,31 @@ const generalSubjects: Record<string, string> = {
   LEN: 'Lengua Española', MAT: 'Matemática', SOC: 'Ciencias Sociales', NAT: 'Ciencias de la Naturaleza',
   ART: 'Educación Artística', EFI: 'Educación Física', FHR: 'Formación Integral Humana y Religiosa',
 }
+/** Explicitly reviewed modules. Program codes describe source provenance, not student enrolment. */
+const reviewedTechnicalSubjects = [
+  {code:'MF_053_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Análisis y Diseño de Sistemas Informáticos',grade:4,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_002_3',programCode:'IFC007_3',programCodes:['IFC006_3','IFC007_3'],name:'Ofimática',grade:4,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_054_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Desarrollo de Aplicaciones y Sistemas de Información',grade:5,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_056_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Diseño y Desarrollo de Base de Datos',grade:4,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_059_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Diseño de Portales Web y Recursos Multimedia',grade:4,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_057_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Administración de Base de Datos',grade:5,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_055_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Implementación y Mantenimiento de Aplicaciones y Sistemas Informáticos',grade:6,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_058_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Análisis y Diseño de Reporte',grade:5,cycle:2,modalityCode:'technical_professional'},
+  {code:'MF_060_3',programCode:'IFC006_3',programCodes:['IFC006_3'],name:'Desarrollo e Implementación de Soluciones Web y Multimedia',grade:6,cycle:2,modalityCode:'technical_professional'},
+] as const
+export function reviewedTechnicalSubject(code:string) {
+  return reviewedTechnicalSubjects.find(subject=>subject.code===code.trim().toUpperCase())
+}
+export function isReviewedTechnicalContext(context:AcademicContext) {
+  const subject=reviewedTechnicalSubject(context.subjectCode)
+  return !!subject && context.level==='SECONDARY' && context.grade===subject.grade && context.cycle===subject.cycle
+    && context.modalityCode===subject.modalityCode && !context.optativeExitName
+}
 /** Audited code adapter. Source spelling is never modified in the curricular dataset. */
 function identity(context: AcademicContext) {
   const code = context.subjectCode.trim().toUpperCase()
+  const technical=reviewedTechnicalSubject(code)
+  if(technical)return {name:technical.name,exit:null,valid:isReviewedTechnicalContext(context),source:'REVIEWED_TECHNICAL_MODULE_CODE'}
   const opt = /^OPT-(HLM|HCS|MT|CT)(?:-(LEN|ING|SOC))?-([456])$/.exec(code)
   if (opt) {
     const exit = optativeExits[opt[1] as keyof typeof optativeExits]
@@ -67,11 +89,13 @@ export function resolveScope(context: AcademicContext, scopes: ScopeCandidate[],
   const commonComponent = context.level === 'SECONDARY' && context.cycle === 2 && context.grade >= 4 && context.grade <= 6
     && ['technical_professional', 'arts'].includes(context.modalityCode ?? '')
     && key.source === 'STRUCTURED_SUBJECT_CODE' && !key.exit
-  if (context.modalityCode && !['academic', 'general'].includes(context.modalityCode) && !commonComponent) {
+  const technicalComponent=key.source==='REVIEWED_TECHNICAL_MODULE_CODE'
+  if (context.modalityCode && !['academic', 'general'].includes(context.modalityCode) && !commonComponent && !technicalComponent) {
     return { status: 'UNSUPPORTED_MODALITY', scope: null, candidates: [], reason: 'No se ha importado el currículo de esa modalidad.' }
   }
   const candidates = scopes.filter(scope => scope.grade === context.grade && scope.cycle === context.cycle
     && normalize(scope.subjectName ?? '') === normalize(key.name!)
+    && (!technicalComponent || normalize(scope.modalityName??'')==='tecnico profesional' && !scope.optativeExitName)
     && (!key.exit || scope.optativeExitName === key.exit))
   // A generic common subject stays common, even when an exit is configured on its section.
   const filtered = key.source === 'STRUCTURED_SUBJECT_CODE' && !key.exit ? candidates.filter(scope => !scope.optativeExitName) : candidates
@@ -85,6 +109,7 @@ export function resolveScope(context: AcademicContext, scopes: ScopeCandidate[],
     : commonComponent ? 'COMMON_ACADEMIC_COMPONENT' : key.source }
 }
 export function discipline(scope: ScopeCandidate | null, context: AcademicContext | null) {
+  if (context && isReviewedTechnicalContext(context)) return 'technical'
   const code = context?.subjectCode.trim().toUpperCase().replace(/^PRI-/, '') ?? ''
   if (/^(SOC|OPT-HCS-SOC)(?:-|$)/.test(code)) return 'social'
   if (/^(NAT|OPT-CT)(?:-|$)/.test(code)) return 'science'

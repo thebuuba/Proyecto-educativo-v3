@@ -1,0 +1,2377 @@
+{
+  "moduleCode": "MF_054_3",
+  "subjectCode": "MF_054_3",
+  "programCode": "IFC006_3",
+  "subjectName": "Desarrollo de Aplicaciones y Sistemas de Información",
+  "level": "SECONDARY",
+  "grade": 5,
+  "cycle": 2,
+  "modalityCode": "technical_professional",
+  "optativeExitName": null,
+  "qualificationLevel": 3,
+  "annualHours": 360,
+  "weeklyHours": 8,
+  "source": {
+    "url": "https://ministeriodeeducacion.gob.do/docs/direccion-de-educacion-tecnico-profesional/lR2c-ifc006-3-bt-desarrollo-y-administracion-de-aplicaciones-informaticaspdf.pdf",
+    "sha256": "70e6f9b44322610fadb7da3dc733e49d32d1abada73267da36f7e115e39817e9",
+    "pageCount": 74,
+    "editionYear": null,
+    "editionYearStatus": "NOT_PRINTED_ON_REVIEWED_PROGRAM_IDENTIFICATION",
+    "assignmentPdfPage": 14
+  },
+  "normativeValidation": {
+    "code": "06-2017",
+    "year": 2017,
+    "url": "https://ministeriodeeducacion.gob.do/transparencia/file/descarga?category=base-legal-de-la-institucion&fileExt=pdf&fileName=HWY-ordenanza-no-06-2017-por-la-que-se-validan-los-titulos-de-tecnico-basico-y-bachiller-tecnico-de-la-familia-profesional-informaticapdf.pdf&fileNombre=Ordenanza+No.+06-2017%2C+por+la+que+se+validan+los+T%C3%ADtulos+de+T%C3%A9cnico+B%C3%A1sico+y+Bachiller+T%C3%A9cnico+de+la+Familia+Profesional+Inform%C3%A1tica.pdf&subcategory=otras-normativas",
+    "sha256": "70494c664dc9e1b82ef80f8c042e5064c1a5a58f5a23084d6a89088d1a06e754",
+    "pageCount": 15,
+    "visuallyReviewedPdfPages": [
+      1,
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "moduleAssignmentPdfPage": 10,
+    "distinction": "Año de validación de la ordenanza; no se atribuye como fecha editorial impresa del PDF del programa."
+  },
+  "sourceVisualReview": {
+    "status": "REVIEWED",
+    "pages": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "boundary": "EnPDF19 desdeMÓDULO2 MF_054_3; enPDF22 hasta la última orientación antes deMÓDULO3 MF_055_3.",
+    "continuations": [
+      "RA2.3:PDF19→20",
+      "Banda conceptual Modularidad/Bloques/Acceso/Programación periféricos:PDF21→22"
+    ]
+  },
+  "officialRecords": [
+    {
+      "id": "ifc006-mf054-RA2.1",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA2.1",
+      "literal": "RA2.1: Evaluar y aplicar los lenguajes de programación y los motores de base de datos de acuerdo con los parámetros establecidos para desarrollar aplicaciones informáticas.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "RA2.1: Evaluar y aplicar los lenguajes de programación y los motores de base de datos de acuerdo con los parámetros establecidos para desarrollar aplicaciones informáticas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-language-identification",
+        "technical-mf054-language-selection",
+        "technical-mf054-language-license",
+        "technical-mf054-database-engine",
+        "technical-mf054-database-license",
+        "technical-mf054-system-tools",
+        "technical-mf054-desktop-app",
+        "technical-mf054-web-app"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.1.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.1.1",
+      "literal": "CE2.1.1 Identificar los lenguajes de programación, tomando en cuenta el licenciamiento que posee la organización.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.1.1 Identificar los lenguajes de programación, tomando en cuenta el licenciamiento que posee la organización."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-language-identification",
+        "technical-mf054-language-license"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.1.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.1.2",
+      "literal": "CE2.1.2 Seleccionar el lenguaje de programación que se adapte a los requerimientos del sistema.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.1.2 Seleccionar el lenguaje de programación que se adapte a los requerimientos del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-language-selection"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.1.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.1.3",
+      "literal": "CE2.1.3 Seleccionar los motores de base de datos según los requerimientos del sistema, tomando en cuenta el licenciamiento que posee la organización.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.1.3 Seleccionar los motores de base de datos según los requerimientos del sistema, tomando en cuenta el licenciamiento que posee la organización."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-database-engine",
+        "technical-mf054-database-license"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.1.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.1.4",
+      "literal": "CE2.1.4 En un supuesto práctico, elaborar aplicaciones para distintas plataformas, como son: - Herramientas de sistemas. - Aplicaciones de escritorio. - Para la web.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.1.4 En un supuesto práctico, elaborar aplicaciones para distintas plataformas, como son: - Herramientas de sistemas. - Aplicaciones de escritorio. - Para la web."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-system-tools",
+        "technical-mf054-desktop-app",
+        "technical-mf054-web-app"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-RA2.2",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA2.2",
+      "literal": "RA2.2: Construir la estructura general de la aplicación informática, según lo establecido en el proceso de análisis y diseño.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "RA2.2: Construir la estructura general de la aplicación informática, según lo establecido en el proceso de análisis y diseño."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-input-data",
+        "technical-mf054-input-method",
+        "technical-mf054-input-format",
+        "technical-mf054-output-screen",
+        "technical-mf054-database-structure",
+        "technical-mf054-menu-dropdown",
+        "technical-mf054-menu-cascade",
+        "technical-mf054-menu-checkbox",
+        "technical-mf054-menu-floating",
+        "technical-mf054-menu-navigation",
+        "technical-mf054-menu-context",
+        "technical-mf054-menu-popup",
+        "technical-mf054-menu-action-bar",
+        "technical-mf054-menu-general",
+        "technical-mf054-program-structure"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.2.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.2.1",
+      "literal": "CE2.2.1 Utilizar las salidas del sistema de acuerdo con el diseño establecido en la fase de análisis y diseño del sistema.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.2.1 Utilizar las salidas del sistema de acuerdo con el diseño establecido en la fase de análisis y diseño del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-output-screen"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.2.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.2.2",
+      "literal": "CE2.2.2 Manipular las entradas del sistema de acuerdo con el diseño establecido en la fase de análisis y diseño del sistema.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.2.2 Manipular las entradas del sistema de acuerdo con el diseño establecido en la fase de análisis y diseño del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-input-data",
+        "technical-mf054-input-method",
+        "technical-mf054-input-format"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.2.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.2.3",
+      "literal": "CE2.2.3 En un supuesto práctico, debidamente caracterizado, elaborar: - Menú desplegable. - Menú en cascada. - Menú con botones de chequeo. - Menú flotante. - Menú de navegación. - Menú contextual. - Menú emergente. - Menú de opciones y barra de acción. - Otros.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.2.3 En un supuesto práctico, debidamente caracterizado, elaborar: - Menú desplegable. - Menú en cascada. - Menú con botones de chequeo. - Menú flotante. - Menú de navegación. - Menú contextual. - Menú emergente. - Menú de opciones y barra de acción. - Otros."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-menu-dropdown",
+        "technical-mf054-menu-cascade",
+        "technical-mf054-menu-checkbox",
+        "technical-mf054-menu-floating",
+        "technical-mf054-menu-navigation",
+        "technical-mf054-menu-context",
+        "technical-mf054-menu-popup",
+        "technical-mf054-menu-action-bar",
+        "technical-mf054-menu-general"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.2.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.2.4",
+      "literal": "CE2.2.4 Aplicar las estructuras básicas de base de datos del sistema.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.2.4 Aplicar las estructuras básicas de base de datos del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-database-structure"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-RA2.3",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA2.3",
+      "literal": "RA2.3: Crear las estrategias de acceso a los distintos módulos de la aplicación, según lo establecido en el proceso de análisis y diseño, para implementación de los criterios de acceso.",
+      "pdfPages": [
+        19,
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "RA2.3: Crear las estrategias de acceso a"
+        },
+        {
+          "pdfPage": 20,
+          "text": "los distintos módulos de la aplicación, según lo establecido en el proceso de análisis y diseño, para implementación de los criterios de acceso."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-design-patterns",
+        "technical-mf054-development-practices",
+        "technical-mf054-access-policy",
+        "technical-mf054-access-database",
+        "technical-mf054-access-code",
+        "technical-mf054-access-levels",
+        "technical-mf054-credentials"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.3.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.3.1",
+      "literal": "CE2.3.1 Reconocer los criterios de accesos y las credenciales a usar en los distintos módulos de las bases de datos.",
+      "pdfPages": [
+        19
+      ],
+      "parts": [
+        {
+          "pdfPage": 19,
+          "text": "CE2.3.1 Reconocer los criterios de accesos y las credenciales a usar en los distintos módulos de las bases de datos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-access-policy",
+        "technical-mf054-access-levels",
+        "technical-mf054-credentials"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.3.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.3.2",
+      "literal": "CE2.3.2 Desarrollar las estructuras básicas de base de datos implementando los criterios de acceso.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "CE2.3.2 Desarrollar las estructuras básicas de base de datos implementando los criterios de acceso."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-access-database"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.3.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.3.3",
+      "literal": "CE2.3.3 Codificar las sentencias de programación implementado los criterios de acceso.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "CE2.3.3 Codificar las sentencias de programación implementado los criterios de acceso."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-access-code"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.3.4",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.3.4",
+      "literal": "CE2.3.4 Aplicar las mejores prácticas y los patrones de diseño empleados para el desarrollo del sistema.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "CE2.3.4 Aplicar las mejores prácticas y los patrones de diseño empleados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-design-patterns",
+        "technical-mf054-development-practices"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-RA2.4",
+      "type": "LEARNING_OUTCOME",
+      "sourceCode": "RA2.4",
+      "literal": "RA2.4: Desarrollar soluciones para las distintas excepciones dadas o producidas en el ambiente de desarrollo.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "RA2.4: Desarrollar soluciones para las distintas excepciones dadas o producidas en el ambiente de desarrollo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-exception-identification",
+        "technical-mf054-exception-classification",
+        "technical-mf054-exception-database",
+        "technical-mf054-exception-code"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.4.1",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.4.1",
+      "literal": "CE2.4.1 En un supuesto práctico, ejecutar la aplicación e identificar y organizar las excepciones en los diferentes módulos, tales como: - Captura de datos. - Producción de reportes. - Procesos de cálculos. - Comunicación. - Consultas.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "CE2.4.1 En un supuesto práctico, ejecutar la aplicación e identificar y organizar las excepciones en los diferentes módulos, tales como: - Captura de datos. - Producción de reportes. - Procesos de cálculos. - Comunicación. - Consultas."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-exception-identification",
+        "technical-mf054-exception-classification"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.4.2",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.4.2",
+      "literal": "CE2.4.2 Desarrollar las estructuras básicas de bases de datos implementando el manejo de excepciones.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "CE2.4.2 Desarrollar las estructuras básicas de bases de datos implementando el manejo de excepciones."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-exception-database"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-CE2.4.3",
+      "type": "EVALUATION_CRITERION",
+      "sourceCode": "CE2.4.3",
+      "literal": "CE2.4.3 Codificar las sentencias de programación que permitan la implementación de manejo de excepciones.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "CE2.4.3 Codificar las sentencias de programación que permitan la implementación de manejo de excepciones."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-exception-code"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-c-system-design",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Diseño de sistemas de información. - Tipos y características. - Entradas, salidas y procesos. - Dispositivos de entrada y de salida. - Reportes de salida del sistema. - Datos de entrada. - Método de entrada. - Formato de entrada. - Registros. - Procesos. - Tipos de procesos. - Actualización de procesos. - Consultas. - Reportes. - Validación. - Patrones de diseño.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Diseño de sistemas de información. - Tipos y características. - Entradas, salidas y procesos. - Dispositivos de entrada y de salida. - Reportes de salida del sistema. - Datos de entrada. - Método de entrada. - Formato de entrada. - Registros. - Procesos. - Tipos de procesos. - Actualización de procesos. - Consultas. - Reportes. - Validación. - Patrones de diseño."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-input-devices",
+        "technical-mf054-output-devices",
+        "technical-mf054-input-data",
+        "technical-mf054-input-method",
+        "technical-mf054-input-format",
+        "technical-mf054-output-report",
+        "technical-mf054-records",
+        "technical-mf054-process-types",
+        "technical-mf054-process-design",
+        "technical-mf054-validation",
+        "technical-mf054-queries"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-c-languages",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Lenguajes de programación. - Origen, evolución y características. - Clasificación. - Tipos de programación. - Fundamentos. - Entornos. - Ambiente. - Elementos. - Librerías y componentes. - Principios y patrones. - Recursos.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Lenguajes de programación. - Origen, evolución y características. - Clasificación. - Tipos de programación. - Fundamentos. - Entornos. - Ambiente. - Elementos. - Librerías y componentes. - Principios y patrones. - Recursos."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-language-identification",
+        "technical-mf054-language-selection"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-c-modularity",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Modularidad. - Funciones y métodos. - Interfaces. Bloques. - Condiciones. - Iteraciones. - Recursividad. Acceso. - Criterios. - Credenciales. - Niveles. Programación periféricos. - Tipos. - Características. - Comunicación.",
+      "pdfPages": [
+        21,
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Modularidad. - Funciones y métodos. - Interfaces. Bloques. - Condiciones. - Iteraciones. - Recursividad. Acceso. - Criterios."
+        },
+        {
+          "pdfPage": 22,
+          "text": "- Credenciales. - Niveles. Programación periféricos. - Tipos. - Características. - Comunicación."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-modular-program",
+        "technical-mf054-functions",
+        "technical-mf054-methods",
+        "technical-mf054-interfaces",
+        "technical-mf054-conditions",
+        "technical-mf054-iterations",
+        "technical-mf054-recursion",
+        "technical-mf054-peripheral-communication",
+        "technical-mf054-access-levels"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-c-access-exceptions",
+      "type": "CONCEPT",
+      "sourceCode": null,
+      "literal": "Criterios de acceso. - Estructura tecnológica. - Identificación y autentificación. - Control de acceso. - Credenciales. - Registro de acceso. - Copias de respaldo. Excepciones. - Manejo.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Criterios de acceso. - Estructura tecnológica. - Identificación y autentificación. - Control de acceso. - Credenciales. - Registro de acceso. - Copias de respaldo. Excepciones. - Manejo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-access-policy",
+        "technical-mf054-access-log",
+        "technical-mf054-backup"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-devices",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Utilización de dispositivos y sus características que serán diseñados en el sistema.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Utilización de dispositivos y sus características que serán diseñados en el sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-input-devices",
+        "technical-mf054-output-devices"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-outputs-analysis",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Salida de un sistema para un mejor análisis del proceso.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Salida de un sistema para un mejor análisis del proceso."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-output-screen"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-outputs-design",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Realización del diseño de las salidas del sistema de información.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Realización del diseño de las salidas del sistema de información."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-output-screen"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-devices-comparison",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Comparación de dispositivos de entrada y sus características.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Comparación de dispositivos de entrada y sus características."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-input-devices"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-input-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de datos de entrada, métodos y formatos que serán diseñados para el desarrollo del sistema.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Identificación de datos de entrada, métodos y formatos que serán diseñados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-input-data",
+        "technical-mf054-input-method",
+        "technical-mf054-input-format"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-records-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los registros que serán diseñados para el desarrollo del sistema.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Identificación de los registros que serán diseñados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-records"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-input-design",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Elaboración de diseño de las entradas del sistema de información que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Elaboración de diseño de las entradas del sistema de información que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-input-method",
+        "technical-mf054-input-format"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-records-design",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Diseño de registros que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Diseño de registros que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-records"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-process-types",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de tipos de procesos que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Identificación de tipos de procesos que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-process-types"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-process-design",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Realización de diseño de los procesos del sistema de información que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Realización de diseño de los procesos del sistema de información que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-process-design"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-database-structure",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Estructura básica de la base de datos que será utilizada para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Estructura básica de la base de datos que será utilizada para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-database-structure"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-database-design",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Diseño de la estructura básica de las bases de datos que serán utilizadas para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Diseño de la estructura básica de las bases de datos que serán utilizadas para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-database-structure"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-patterns",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de distintos patrones de diseño que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Aplicación de distintos patrones de diseño que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-design-patterns"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-practices",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de mejores prácticas que serán utilizadas para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Aplicación de mejores prácticas que serán utilizadas para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-development-practices"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-reports",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Realización de reportes que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Realización de reportes que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-output-report"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-validation",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Validación de las entradas, las salidas y los procesos que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Validación de las entradas, las salidas y los procesos que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-validation"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-queries",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Realización de consultas que serán utilizadas para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Realización de consultas que serán utilizadas para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-queries"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-languages-identification",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de los distintos lenguajes de programación que serán utilizados para el desarrollo del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Identificación de los distintos lenguajes de programación que serán utilizados para el desarrollo del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-language-identification"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-languages-comparison",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Comparación de los lenguajes de programación y sus características.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Comparación de los lenguajes de programación y sus características."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-language-identification"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-outputs-development",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Desarrollo de las salidas del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Desarrollo de las salidas del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-output-screen"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-output-reports",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación de reportes de salidas del sistema.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Identificación de reportes de salidas del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-output-report"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-input-development",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Desarrollo de las entradas del sistema, los procesos y reportes.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Desarrollo de las entradas del sistema, los procesos y reportes."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-process-design"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-structured",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Desarrollo de programa de forma estructurada.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Desarrollo de programa de forma estructurada."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-structured-program",
+        "technical-mf054-conditions",
+        "technical-mf054-iterations"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-modular",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Elaboración de programas de forma modular.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Elaboración de programas de forma modular."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-modular-program",
+        "technical-mf054-functions",
+        "technical-mf054-interfaces"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-menus",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Desarrollo de los menús (desplegable, en cascada, con botones de chequeo, flotante, de navegación, contextual, emergente, de opciones y barra de acción, otros).",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Desarrollo de los menús (desplegable, en cascada, con botones de chequeo, flotante, de navegación, contextual, emergente, de opciones y barra de acción, otros)."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-menu-dropdown",
+        "technical-mf054-menu-cascade",
+        "technical-mf054-menu-checkbox",
+        "technical-mf054-menu-floating",
+        "technical-mf054-menu-navigation",
+        "technical-mf054-menu-context",
+        "technical-mf054-menu-popup",
+        "technical-mf054-menu-action-bar",
+        "technical-mf054-menu-general"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-objects",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Elaboración de aplicaciones utilizando lenguaje de programación orientado a objeto.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Elaboración de aplicaciones utilizando lenguaje de programación orientado a objeto."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-object-program",
+        "technical-mf054-methods"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-access-control",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación y creación de controles de acceso.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Identificación y creación de controles de acceso."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-access-code"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-access-records",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Elaboración de los registros de acceso que definen las entradas a los distintos módulos del sistema.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Elaboración de los registros de acceso que definen las entradas a los distintos módulos del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-access-log"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-credentials",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Elaboración de las credenciales del sistema para mayor seguridad del mismo.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Elaboración de las credenciales del sistema para mayor seguridad del mismo."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-credentials"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-backup",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Aplicación de proceso de respaldo de datos para asegurar la información dentro de las organizaciones.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Aplicación de proceso de respaldo de datos para asegurar la información dentro de las organizaciones."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-backup"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-p-exceptions",
+      "type": "PROCEDURE",
+      "sourceCode": null,
+      "literal": "Identificación y desarrollo de las excepciones del sistema.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Identificación y desarrollo de las excepciones del sistema."
+        }
+      ],
+      "assessmentPolicy": "OBSERVABLE_CONTENT_TO_ADAPT",
+      "adaptationIds": [
+        "technical-mf054-exception-identification",
+        "technical-mf054-exception-classification",
+        "technical-mf054-exception-code"
+      ]
+    },
+    {
+      "id": "ifc006-mf054-a-documentation",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la importancia de documentar procedimientos técnicos complejos.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Valoración de la importancia de documentar procedimientos técnicos complejos."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-sharing",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la importancia de compartir información como fundamento sinérgico del trabajo colectivo.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Valoración de la importancia de compartir información como fundamento sinérgico del trabajo colectivo."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-learning",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Interés por el conocimiento y adiestramiento en herramientas metodológicas basadas en NTIC.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Interés por el conocimiento y adiestramiento en herramientas metodológicas basadas en NTIC."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-clients",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Orientación a clientes y a resultados.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Orientación a clientes y a resultados."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-team",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Realización de trabajo en equipo y pensamiento crítico.",
+      "pdfPages": [
+        20
+      ],
+      "parts": [
+        {
+          "pdfPage": 20,
+          "text": "Realización de trabajo en equipo y pensamiento crítico."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-analysis",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Disposición al desarrollo de la capacidad de análisis y de síntesis.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Disposición al desarrollo de la capacidad de análisis y de síntesis."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-integrity",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de la importancia que tiene en un sistema informático la integridad y seguridad de los datos.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Valoración de la importancia que tiene en un sistema informático la integridad y seguridad de los datos."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-collection",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Sensibilización por la consecución de un medio de recopilación no contaminado.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Sensibilización por la consecución de un medio de recopilación no contaminado."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-a-tools",
+      "type": "ATTITUDE",
+      "sourceCode": null,
+      "literal": "Valoración de los instrumentos en la recopilación de información.",
+      "pdfPages": [
+        21
+      ],
+      "parts": [
+        {
+          "pdfPage": 21,
+          "text": "Valoración de los instrumentos en la recopilación de información."
+        }
+      ],
+      "assessmentPolicy": "EXCLUDED_PRIVATE_DISPOSITION",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-m-prior",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Detección de conocimientos en relacion con los lenguajes de programación y los motores de base de datos.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Detección de conocimientos en relacion con los lenguajes de programación y los motores de base de datos."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-m-presentation",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de ponencias sobre la elaboracion de una estructura general de aplicaciones informática.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Realización de ponencias sobre la elaboracion de una estructura general de aplicaciones informática."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-m-access-project",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de proyecto basado en las estrategias de acceso a los distintos módulos de la aplicación, según parametros establecidos en el proceso de análisis y diseños.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Realización de proyecto basado en las estrategias de acceso a los distintos módulos de la aplicación, según parametros establecidos en el proceso de análisis y diseños."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-m-coding-project",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Realización de proyecto en el laboratorio de informática, en la codificación de las sentencias de programación.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Realización de proyecto en el laboratorio de informática, en la codificación de las sentencias de programación."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    },
+    {
+      "id": "ifc006-mf054-m-feedback",
+      "type": "TEACHING_STRATEGY",
+      "sourceCode": null,
+      "literal": "Retroalimentación positiva en cada sección de clase.",
+      "pdfPages": [
+        22
+      ],
+      "parts": [
+        {
+          "pdfPage": 22,
+          "text": "Retroalimentación positiva en cada sección de clase."
+        }
+      ],
+      "assessmentPolicy": "TEACHER_ORIENTATION_NOT_DEFAULT_DELIVERABLE",
+      "adaptationIds": []
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "language-identification",
+      "grade": 5,
+      "label": "Lenguajes de programación",
+      "match": "lenguajes? de programacion",
+      "relation": "los lenguajes presentes y sus características según la documentación de la ficha",
+      "pages": [
+        19,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.1",
+        "ifc006-mf054-p-languages-identification",
+        "ifc006-mf054-p-languages-comparison",
+        "ifc006-mf054-c-languages",
+        "ifc006-mf054-RA2.1"
+      ]
+    },
+    {
+      "id": "language-selection",
+      "grade": 5,
+      "label": "Selección del lenguaje",
+      "match": "lenguajes? de programacion",
+      "relation": "la correspondencia entre el lenguaje elegido y los requisitos del sistema del caso",
+      "pages": [
+        19,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.2",
+        "ifc006-mf054-c-languages",
+        "ifc006-mf054-RA2.1"
+      ],
+      "requires": "seleccion|elige|elegir|escog",
+      "suppresses": [
+        "language-identification"
+      ]
+    },
+    {
+      "id": "language-license",
+      "grade": 5,
+      "label": "Licenciamiento del lenguaje",
+      "match": "licenciamiento|licencias?",
+      "relation": "la correspondencia entre las condiciones de licencia documentadas y el uso previsto del lenguaje del caso",
+      "pages": [
+        19
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.1",
+        "ifc006-mf054-RA2.1"
+      ],
+      "requires": "lenguajes? de programacion",
+      "suppresses": [
+        "language-identification",
+        "language-selection"
+      ]
+    },
+    {
+      "id": "database-engine",
+      "grade": 5,
+      "label": "Motor de base de datos",
+      "match": "motor(?:es)? de bases? de datos",
+      "relation": "la correspondencia entre el motor elegido y los requisitos de almacenamiento y uso dados",
+      "pages": [
+        19
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.3",
+        "ifc006-mf054-RA2.1"
+      ]
+    },
+    {
+      "id": "database-license",
+      "grade": 5,
+      "label": "Licenciamiento del motor",
+      "match": "licenciamiento|licencias?",
+      "relation": "la correspondencia entre las condiciones de licencia documentadas para los motores y el uso previsto en el caso",
+      "pages": [
+        19
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.3",
+        "ifc006-mf054-RA2.1"
+      ],
+      "requires": "motor(?:es)? de bases? de datos",
+      "suppresses": [
+        "database-engine"
+      ]
+    },
+    {
+      "id": "system-tools",
+      "grade": 5,
+      "label": "Herramienta de sistema",
+      "match": "herramientas? de sistemas?",
+      "relation": "la correspondencia entre las funciones de la herramienta y los requisitos de la plataforma de práctica indicada",
+      "pages": [
+        19
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.4",
+        "ifc006-mf054-RA2.1"
+      ]
+    },
+    {
+      "id": "desktop-app",
+      "grade": 5,
+      "label": "Aplicación de escritorio",
+      "match": "aplicacion(?:es)? de escritorio",
+      "relation": "la correspondencia entre las funciones desarrolladas y los requisitos de la aplicación de escritorio del caso",
+      "pages": [
+        19
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.4",
+        "ifc006-mf054-RA2.1"
+      ]
+    },
+    {
+      "id": "web-app",
+      "grade": 5,
+      "label": "Aplicación web",
+      "match": "aplicacion(?:es)? web|aplicacion(?:es)? para la web",
+      "relation": "la correspondencia entre las funciones de la aplicación web de práctica y el diseño proporcionado",
+      "pages": [
+        19
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.1.4",
+        "ifc006-mf054-RA2.1"
+      ]
+    },
+    {
+      "id": "input-devices",
+      "grade": 5,
+      "label": "Dispositivos de entrada",
+      "match": "dispositivos? de entrada",
+      "relation": "la relación entre las características de los dispositivos de entrada y la captura de información solicitada",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-devices-comparison",
+        "ifc006-mf054-p-devices",
+        "ifc006-mf054-c-system-design"
+      ]
+    },
+    {
+      "id": "output-devices",
+      "grade": 5,
+      "label": "Dispositivos de salida",
+      "match": "dispositivos? de salida",
+      "relation": "la relación entre las características de los dispositivos de salida y la información que debe presentarse",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-devices",
+        "ifc006-mf054-c-system-design"
+      ]
+    },
+    {
+      "id": "input-data",
+      "grade": 5,
+      "label": "Datos de entrada",
+      "match": "datos de entrada",
+      "relation": "la correspondencia entre los datos identificados y la información necesaria para el proceso descrito",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-input-identification",
+        "ifc006-mf054-c-system-design",
+        "ifc006-mf054-CE2.2.2",
+        "ifc006-mf054-RA2.2"
+      ]
+    },
+    {
+      "id": "input-method",
+      "grade": 5,
+      "label": "Método de entrada",
+      "match": "metodos? de entrada",
+      "relation": "la correspondencia entre el método de captura y los datos y condiciones del sistema del caso",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-input-design",
+        "ifc006-mf054-p-input-identification",
+        "ifc006-mf054-c-system-design",
+        "ifc006-mf054-CE2.2.2",
+        "ifc006-mf054-RA2.2"
+      ]
+    },
+    {
+      "id": "input-format",
+      "grade": 5,
+      "label": "Formato de entrada",
+      "match": "formatos? de entrada",
+      "relation": "la correspondencia entre los campos, tipos y restricciones del formato y las reglas proporcionadas",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-input-design",
+        "ifc006-mf054-p-input-identification",
+        "ifc006-mf054-c-system-design",
+        "ifc006-mf054-CE2.2.2",
+        "ifc006-mf054-RA2.2"
+      ]
+    },
+    {
+      "id": "output-screen",
+      "grade": 5,
+      "label": "Salidas del sistema",
+      "match": "salidas? en pantalla|salidas? del sistema",
+      "exclude": "dispositivos? de salida|validacion de (?:las )?(?:entradas y )?salidas?",
+      "relation": "la correspondencia entre la información de salida y el contenido, organización y formato previstos en el diseño",
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.1",
+        "ifc006-mf054-p-outputs-development",
+        "ifc006-mf054-p-outputs-design",
+        "ifc006-mf054-p-outputs-analysis",
+        "ifc006-mf054-RA2.2"
+      ]
+    },
+    {
+      "id": "output-report",
+      "grade": 5,
+      "label": "Reportes de salida",
+      "match": "reportes? de salida|reportes? del sistema",
+      "relation": "la correspondencia entre los reportes solicitados, sus datos y las necesidades de información del caso",
+      "pages": [
+        20,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-output-reports",
+        "ifc006-mf054-p-reports",
+        "ifc006-mf054-c-system-design"
+      ],
+      "suppresses": [
+        "output-screen"
+      ]
+    },
+    {
+      "id": "records",
+      "grade": 5,
+      "label": "Registros del sistema",
+      "match": "registros?",
+      "relation": "la correspondencia entre los campos de cada registro, sus tipos y la información que debe conservarse",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-records-identification",
+        "ifc006-mf054-p-records-design",
+        "ifc006-mf054-c-system-design"
+      ],
+      "exclude": "registros? de acceso"
+    },
+    {
+      "id": "process-types",
+      "grade": 5,
+      "label": "Tipos de procesos",
+      "match": "tipos de procesos",
+      "relation": "la distinción de los procesos de la ficha según su función y las transformaciones de información requeridas",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-process-types",
+        "ifc006-mf054-c-system-design"
+      ],
+      "suppresses": [
+        "process-design"
+      ]
+    },
+    {
+      "id": "process-design",
+      "grade": 5,
+      "label": "Procesos del sistema",
+      "match": "procesos? del sistema",
+      "relation": "la correspondencia entre las entradas, transformaciones y salidas previstas para el proceso del caso",
+      "pages": [
+        20,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-process-design",
+        "ifc006-mf054-p-input-development",
+        "ifc006-mf054-c-system-design"
+      ]
+    },
+    {
+      "id": "database-structure",
+      "grade": 5,
+      "label": "Estructura básica de base de datos",
+      "match": "estructura[^.;]*bases? de datos",
+      "relation": "la correspondencia entre las estructuras de datos, sus relaciones y los requisitos proporcionados",
+      "pages": [
+        19,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.4",
+        "ifc006-mf054-p-database-structure",
+        "ifc006-mf054-p-database-design",
+        "ifc006-mf054-RA2.2"
+      ]
+    },
+    {
+      "id": "validation",
+      "grade": 5,
+      "label": "Validación de entradas, salidas y procesos",
+      "match": "validacion",
+      "relation": "la correspondencia entre las reglas dadas y los controles que distinguen datos o resultados válidos e inválidos",
+      "pages": [
+        20,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-validation",
+        "ifc006-mf054-c-system-design"
+      ]
+    },
+    {
+      "id": "queries",
+      "grade": 5,
+      "label": "Consultas del sistema",
+      "match": "consultas?",
+      "relation": "la correspondencia entre los datos consultados, las condiciones dadas y el resultado solicitado",
+      "pages": [
+        20,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-queries",
+        "ifc006-mf054-c-system-design"
+      ]
+    },
+    {
+      "id": "structured-program",
+      "grade": 5,
+      "label": "Programa estructurado",
+      "match": "programas?[^.;]*estructurad[oa]s?|programacion estructurada",
+      "relation": "la correspondencia entre la secuencia de instrucciones, las estructuras solicitadas y el resultado del caso",
+      "pages": [
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-structured"
+      ]
+    },
+    {
+      "id": "modular-program",
+      "grade": 5,
+      "label": "Programa modular",
+      "match": "programas?[^.;]*modular|programacion modular",
+      "relation": "la distribución de responsabilidades entre módulos y la correspondencia de sus entradas y salidas con el diseño",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-modular",
+        "ifc006-mf054-c-modularity"
+      ]
+    },
+    {
+      "id": "object-program",
+      "grade": 5,
+      "label": "Programa orientado a objetos",
+      "match": "orientad[^.;]*objetos?",
+      "relation": "la correspondencia entre clases, responsabilidades e interacciones y el diseño proporcionado",
+      "pages": [
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-objects"
+      ]
+    },
+    {
+      "id": "functions",
+      "grade": 5,
+      "label": "Funciones del programa",
+      "match": "funciones?",
+      "relation": "la correspondencia entre los parámetros, operaciones y resultados de las funciones solicitadas",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-c-modularity",
+        "ifc006-mf054-p-modular"
+      ]
+    },
+    {
+      "id": "methods",
+      "grade": 5,
+      "label": "Métodos de las clases",
+      "match": "metodos?",
+      "relation": "la correspondencia entre el comportamiento de los métodos y las responsabilidades previstas para sus clases",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-c-modularity",
+        "ifc006-mf054-p-objects"
+      ],
+      "requires": "clases|objetos|programa",
+      "exclude": "metodos? de entrada"
+    },
+    {
+      "id": "interfaces",
+      "grade": 5,
+      "label": "Interfaces entre módulos",
+      "match": "interfaces?",
+      "relation": "la correspondencia entre los contratos de intercambio, sus datos y los módulos que deben comunicarse",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-c-modularity",
+        "ifc006-mf054-p-modular"
+      ]
+    },
+    {
+      "id": "conditions",
+      "grade": 5,
+      "label": "Condiciones del programa",
+      "match": "condiciones",
+      "relation": "la correspondencia entre las condiciones lógicas, las ramas ejecutadas y las reglas del caso",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-c-modularity",
+        "ifc006-mf054-p-structured"
+      ]
+    },
+    {
+      "id": "iterations",
+      "grade": 5,
+      "label": "Iteraciones del programa",
+      "match": "iteraciones|bucles",
+      "relation": "la correspondencia entre la repetición, su terminación y el procesamiento de los datos dados",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-c-modularity",
+        "ifc006-mf054-p-structured"
+      ]
+    },
+    {
+      "id": "recursion",
+      "grade": 5,
+      "label": "Recursividad",
+      "match": "recursividad|recursiv[^ ]*",
+      "relation": "la relación entre el caso base, las llamadas recursivas y la resolución del problema de práctica",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-c-modularity"
+      ]
+    },
+    {
+      "id": "peripheral-communication",
+      "grade": 5,
+      "label": "Comunicación con periféricos",
+      "match": "comunicacion[^.;]*perifericos?",
+      "relation": "la relación entre las operaciones del programa y el intercambio con el periférico descrito",
+      "pages": [
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-c-modularity"
+      ]
+    },
+    {
+      "id": "design-patterns",
+      "grade": 5,
+      "label": "Patrón de diseño",
+      "match": "patron(?:es)? de diseno",
+      "relation": "la correspondencia entre las responsabilidades del patrón indicado y las necesidades del programa de práctica",
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.3.4",
+        "ifc006-mf054-p-patterns",
+        "ifc006-mf054-RA2.3"
+      ]
+    },
+    {
+      "id": "development-practices",
+      "grade": 5,
+      "label": "Buenas prácticas de desarrollo",
+      "match": "buenas practicas|mejores practicas",
+      "relation": "la correspondencia entre el código revisado y las prácticas de desarrollo expresamente indicadas",
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.3.4",
+        "ifc006-mf054-p-practices",
+        "ifc006-mf054-RA2.3"
+      ]
+    },
+    {
+      "id": "access-policy",
+      "grade": 5,
+      "label": "Criterios de acceso",
+      "match": "criterios? de acceso",
+      "relation": "la correspondencia entre los módulos, los usuarios ficticios y las reglas de acceso proporcionadas",
+      "pages": [
+        19,
+        20,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.3.1",
+        "ifc006-mf054-c-access-exceptions",
+        "ifc006-mf054-RA2.3"
+      ]
+    },
+    {
+      "id": "access-database",
+      "grade": 5,
+      "label": "Acceso a la estructura de datos",
+      "match": "estructura[^.;]*bases? de datos",
+      "relation": "la correspondencia entre las reglas de acceso dadas y las restricciones implementadas en la estructura de datos",
+      "pages": [
+        19,
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.3.2",
+        "ifc006-mf054-RA2.3"
+      ],
+      "requires": "criterios? de acceso|permisos",
+      "suppresses": [
+        "database-structure",
+        "access-policy"
+      ]
+    },
+    {
+      "id": "access-code",
+      "grade": 5,
+      "label": "Control de acceso codificado",
+      "match": "controles? de acceso|criterios? de acceso",
+      "relation": "la correspondencia entre las comprobaciones del código y los accesos permitidos o denegados por la política del caso",
+      "pages": [
+        19,
+        20,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.3.3",
+        "ifc006-mf054-p-access-control",
+        "ifc006-mf054-RA2.3"
+      ],
+      "requires": "codific|codigo|sentencias|controles? de acceso",
+      "suppresses": [
+        "access-policy"
+      ]
+    },
+    {
+      "id": "access-levels",
+      "grade": 5,
+      "label": "Niveles de acceso",
+      "match": "niveles? de acceso",
+      "relation": "la correspondencia entre cada nivel y los permisos previstos para los usuarios ficticios del caso",
+      "pages": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.3.1",
+        "ifc006-mf054-c-modularity",
+        "ifc006-mf054-RA2.3"
+      ]
+    },
+    {
+      "id": "access-log",
+      "grade": 5,
+      "label": "Registro de acceso",
+      "match": "registros? de acceso",
+      "relation": "la correspondencia entre las entradas del registro, los intentos de acceso ficticios y sus resultados",
+      "pages": [
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-access-records",
+        "ifc006-mf054-c-access-exceptions"
+      ],
+      "suppresses": [
+        "records"
+      ]
+    },
+    {
+      "id": "credentials",
+      "grade": 5,
+      "label": "Credenciales de práctica",
+      "match": "credenciales",
+      "relation": "la correspondencia entre las credenciales ficticias preparadas y las reglas de identificación y acceso dadas",
+      "pages": [
+        19,
+        20,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-credentials",
+        "ifc006-mf054-CE2.3.1",
+        "ifc006-mf054-RA2.3"
+      ]
+    },
+    {
+      "id": "backup",
+      "grade": 5,
+      "label": "Respaldo de datos de práctica",
+      "match": "respaldo|copias? de seguridad",
+      "relation": "la conservación de los datos ficticios previstos en la copia y el procedimiento de respaldo indicado",
+      "pages": [
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-p-backup",
+        "ifc006-mf054-c-access-exceptions"
+      ]
+    },
+    {
+      "id": "exception-identification",
+      "grade": 5,
+      "label": "Identificación de excepciones",
+      "match": "excepciones",
+      "relation": "la relación entre las excepciones identificadas y las entradas, estados o salidas del programa de práctica",
+      "pages": [
+        20,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.4.1",
+        "ifc006-mf054-p-exceptions",
+        "ifc006-mf054-RA2.4"
+      ]
+    },
+    {
+      "id": "exception-classification",
+      "grade": 5,
+      "label": "Organización de excepciones",
+      "match": "excepciones",
+      "relation": "la correspondencia entre cada excepción observada, su módulo y la clasificación solicitada",
+      "pages": [
+        20,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.4.1",
+        "ifc006-mf054-p-exceptions",
+        "ifc006-mf054-RA2.4"
+      ],
+      "requires": "organiz|clasific",
+      "suppresses": [
+        "exception-identification"
+      ]
+    },
+    {
+      "id": "exception-database",
+      "grade": 5,
+      "label": "Excepciones en la estructura de datos",
+      "match": "estructura[^.;]*bases? de datos",
+      "relation": "la correspondencia entre las situaciones de error dadas y el manejo de excepciones implementado en la estructura de datos",
+      "pages": [
+        20
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.4.2",
+        "ifc006-mf054-RA2.4"
+      ],
+      "requires": "excepciones",
+      "suppresses": [
+        "database-structure",
+        "exception-identification",
+        "exception-code"
+      ]
+    },
+    {
+      "id": "exception-code",
+      "grade": 5,
+      "label": "Manejo de excepciones codificado",
+      "match": "excepciones",
+      "relation": "la correspondencia entre los casos de error dados, su detección y la respuesta prevista por el código de práctica",
+      "pages": [
+        20,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.4.3",
+        "ifc006-mf054-p-exceptions",
+        "ifc006-mf054-RA2.4"
+      ],
+      "requires": "codigo|codific|sentencias|manejo",
+      "suppresses": [
+        "exception-identification"
+      ]
+    },
+    {
+      "id": "menu-dropdown",
+      "grade": 5,
+      "label": "Menú desplegable",
+      "match": "menu[^.;]*desplegable",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú desplegable y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-cascade",
+      "grade": 5,
+      "label": "Menú en cascada",
+      "match": "menu[^.;]*en cascada",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú en cascada y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-checkbox",
+      "grade": 5,
+      "label": "Menú con botones de chequeo",
+      "match": "menu[^.;]*(?:con )?botones de chequeo",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú con botones de chequeo y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-floating",
+      "grade": 5,
+      "label": "Menú flotante",
+      "match": "menu[^.;]*flotante",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú flotante y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-navigation",
+      "grade": 5,
+      "label": "Menú de navegación",
+      "match": "menu[^.;]*de navegacion",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú de navegación y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-context",
+      "grade": 5,
+      "label": "Menú contextual",
+      "match": "menu[^.;]*contextual",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú contextual y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-popup",
+      "grade": 5,
+      "label": "Menú emergente",
+      "match": "menu[^.;]*emergente",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú emergente y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-action-bar",
+      "grade": 5,
+      "label": "Menú de opciones y barra de acción",
+      "match": "menu[^.;]*de opciones y barra de accion|barra de accion",
+      "relation": "la correspondencia entre las opciones y el comportamiento del menú de opciones y barra de acción y el diseño solicitado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ],
+      "suppresses": [
+        "menu-general"
+      ]
+    },
+    {
+      "id": "menu-general",
+      "grade": 5,
+      "label": "Menú del programa",
+      "match": "menus?",
+      "relation": "la correspondencia entre las opciones, la navegación y las acciones previstas en el menú del diseño dado",
+      "pages": [
+        19,
+        22
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-CE2.2.3",
+        "ifc006-mf054-p-menus",
+        "ifc006-mf054-RA2.2"
+      ]
+    },
+    {
+      "id": "program-structure",
+      "grade": 5,
+      "label": "Estructura general de la aplicación",
+      "match": "estructura general[^.;]*aplicacion",
+      "relation": "la correspondencia entre los componentes de la aplicación y las responsabilidades, entradas y salidas del diseño proporcionado",
+      "pages": [
+        19
+      ],
+      "sourceRecordIds": [
+        "ifc006-mf054-RA2.2"
+      ]
+    }
+  ],
+  "implementation": {
+    "status": "CONNECTED_REVIEWED_HTTP65_PERSONAL_RUBRIC_LIST_TIMEOUT",
+    "provider": "packages/shared/src/secondary-technical.ts",
+    "catalog": "evaluation-2026.144",
+    "instrumentReview": "REVIEWED",
+    "httpDb": "VERIFIED_65_REPRESENTATIVE_CASES",
+    "browser": "PERSONAL_RUBRIC_SAVED_REOPENED_STRATEGY_EXACT_LIST_TIMEOUT"
+  },
+  "limits": [
+    "Credenciales y controles de acceso se adaptan con usuarios y datos ficticios; no solicitar credenciales personales ni acceso a sistemas de producción.",
+    "No imponer todos los lenguajes, plataformas, menús, patrones o módulos del programa a cada consigna.",
+    "Reconocer y seleccionar herramientas no exige programar una aplicación completa.",
+    "La programación se evalúa solo cuando la consigna la solicita; el análisis y diseño no implican despliegue real ni servicios de pago.",
+    "Preservar actitudes y orientaciones como documentos, sin evaluar interés, personalidad o adhesión privada.",
+    "Las erratas impresas se conservan; cualquier corrección pertenece solo a adaptaciones pedagógicas explícitas."
+  ],
+  "verification": {
+    "fullReview": {
+      "status": "REVIEWED",
+      "instruments": 260,
+      "pending": 0,
+      "evidence": "technical-mf054-5-revision.json"
+    },
+    "automated": "BACKEND_91641_FRONTEND_ACTIVITIES_90074_FOCAL_FINAL_1282_GREEN_BUILDS_0_LINT_0",
+    "httpDb": "NOT_RUN",
+    "browser": "NOT_RUN"
+  },
+  "sourcePublication": {
+    "project": "eolgunypmtgrsyrjzcld",
+    "code": "MINERD_IFC006_MF054_5_NORM_2017_V1",
+    "versionId": "63fa4788-ef04-574e-b2b0-12a927fe3eb8",
+    "scopeId": "c1333931-e5a0-5390-bd12-defd021de2df",
+    "result": "CREATED_UNCHANGED",
+    "elements": 59,
+    "sourceSpans": 60,
+    "documentaryRecords": 9,
+    "literalRecords": 68,
+    "literalParts": 70,
+    "excludedFromAssessment": 9
+  },
+  "runtime": {
+    "catalog": "evaluation-2026.144",
+    "project": "eolgunypmtgrsyrjzcld",
+    "installed": true,
+    "auth": 200,
+    "storage": 200,
+    "postgresRole": "app_backend_local",
+    "bypassRls": false,
+    "frontendEntry": "/assets/index-TVJfGAwo.js",
+    "matchesBuild": true,
+    "browserCacheAndRegistration": "NOT_INSPECTED_BY_HTTP"
+  }
+}

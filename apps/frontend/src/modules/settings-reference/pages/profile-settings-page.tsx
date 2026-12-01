@@ -1,7 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import type { ProfilePreferences, ProfileSettings, UpdateProfileSettingsInput } from '@aula/shared'
-import { ExternalLink } from 'lucide-react'
-import { Button } from '../reference-ui'
 import { FeedbackBanner } from '@/components/ui/SemanticUI'
 import { useAuth } from '@/modules/auth/hooks/useAuth'
 import { SettingsPageHeader } from '../components/settings-page-header'
@@ -75,8 +73,7 @@ export function ProfileSettingsPage() {
     country: draft.preferences.country ?? '', city: draft.preferences.city ?? '', educationLevel: draft.preferences.educationLevel ?? '' }
   const memberSince = new Intl.DateTimeFormat('es', { month: 'short', year: 'numeric', timeZone: saved.preferences.timezone }).format(new Date(saved.createdAt)).replace('.', '')
   return <div className="space-y-8">
-    <SettingsPageHeader activeTab="profile" title="Perfil" description="Gestiona tu información personal y académica."
-      actions={<Button variant="outline" className="h-11 rounded-xl border-transparent bg-card font-semibold shadow-xs" disabled title="Disponible al conectar la visibilidad de perfiles"><ExternalLink className="mr-2 h-4 w-4 text-primary" />Ver perfil público · Próximamente</Button>} />
+    <SettingsPageHeader activeTab="profile" title="Perfil" description="Gestiona tu información personal y académica." />
     {error && <FeedbackBanner tone="danger" role="alert">{error}</FeedbackBanner>}
     {notice && <FeedbackBanner tone="info" role="status">{notice}</FeedbackBanner>}
     <input ref={fileInput} aria-label="Archivo de foto" type="file" accept="image/png,image/jpeg,image/webp" className="sr-only" disabled={pending}
@@ -88,14 +85,14 @@ export function ProfileSettingsPage() {
       }} />
     <div className="grid grid-cols-1 gap-8 xl:grid-cols-[360px_minmax(0,1fr)]">
       <div className="xl:sticky xl:top-28 xl:self-start">
-        <ProfileIdentityCard name={draft.fullName} username={draft.preferences.publicName || 'Completa tu nombre público'}
+        <ProfileIdentityCard name={draft.fullName} username={draft.preferences.publicName?.trim() || ''}
           avatarUrl={draft.avatarUrl} role={draft.roles.map(r => ({ teacher: 'Docente', admin: 'Administrador', student: 'Estudiante', guardian: 'Tutor' }[r] ?? r)).join(' · ')}
-          memberSince={memberSince} stats={saved.stats.map(s => ({ ...s, value: s.value === null ? '—' : String(s.value) }))}
+          memberSince={memberSince} stats={saved.stats.map(s => ({ ...s, value: s.value === null ? (s.id === 'courses' ? 'No aplica' : 'No disponible') : String(s.value) }))}
           completeness={saved.completeness} pending={pending} onChangePhoto={() => fileInput.current?.click()} onRemovePhoto={() => void mutate(removeOwnAvatar, true)} />
       </div>
       <fieldset disabled={pending} className="min-w-0 space-y-6">
         <PersonalInfoForm values={values} onChange={update} />
-        <AcademicInfoCard values={values} onChange={update} onInterestsChange={(interests: string[]) => update('interests', interests)} />
+        <AcademicInfoCard values={values} onChange={update} />
       </fieldset>
     </div>
     <SettingsSaveBar visible={dirty} saved={justSaved} pending={pending} onDiscard={() => { setDraft(saved); setError('') }} onSave={() => void mutate(() => updateOwnProfileSettings(inputOf(draft)))} />

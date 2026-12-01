@@ -457,7 +457,9 @@ export function ActivityCreationView(props: {
     newGeneration = false,
     activityChange?: { type: string },
   ) {
-    if (preparingRequest.current) return
+    // A confirmed manual choice supersedes an in-flight preparation. The new
+    // sequence below prevents the older response/finally from replacing it.
+    if (preparingRequest.current && !preferredType && !forceAutomatic) return
     if (!sectionSubjectId) {
       setPreparationError(
         'No se pudo identificar la asignatura. Vuelve a seleccionarla e inténtalo de nuevo.',
@@ -664,6 +666,10 @@ export function ActivityCreationView(props: {
       const next = {...latestDraft.current,autoSelectedInstrumentType:true}
       latestDraft.current = next
       onChangeDraft(next)
+    } else {
+      // Persist the confirmed choice before the request. A concurrent score
+      // edit can invalidate its response; the retry must retain this format.
+      handleDraftChange({...latestDraft.current,instrumentType,autoSelectedInstrumentType:false})
     }
     void prepare(instrumentType || undefined, false, !instrumentType)
   }
@@ -1328,6 +1334,9 @@ export function ActivityCreationView(props: {
               activityDraft.manualInstrumentBlank) &&
             (!activityDraft.autoSelectedInstrumentType || activityDraft.preparedRecommendation) ? (
               <div role="region" aria-label="Instrumento y estado de criterios">
+                {activityDraft.preparedRecommendation?.teacherReviewNotes?.map((note) => (
+                  <p key={note} className="mb-2 text-sm text-muted-foreground">{note}</p>
+                ))}
                 <InstrumentPreview
                   key={`${activityDraft.instrumentType}:${activityDraft.manualInstrumentBlank ? 'blank' : 'prepared'}:${activityDraft.instrumentFields[`${activityDraft.instrumentType}:meta:criteriaCount`] || ''}`}
                   accent={accent}
@@ -1346,7 +1355,7 @@ export function ActivityCreationView(props: {
                       ? 0
                       : (validActivityScore(activityDraft.maxScore) ?? 0)
                   }
-                  skipDefaults={activityDraft.manualInstrumentBlank}
+                  skipDefaults={activityDraft.manualInstrumentBlank || (preparing && !activityDraft.preparedRecommendation)}
                   addingCriterion={addingCriterion}
                   criterionNotice={criterionNotice}
                   criterionNoticeError={criterionNoticeError}

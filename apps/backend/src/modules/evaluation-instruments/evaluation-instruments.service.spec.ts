@@ -1,12 +1,34 @@
+import optativeMtSix from '../../../../../data/evaluation-instruments/optative-mt-six-contracts.json'
+import optativeMtFive from '../../../../../data/evaluation-instruments/optative-mt-five-contracts.json'
+import optativeMtFour from '../../../../../data/evaluation-instruments/optative-mt-four-contracts.json'
+import optativeHcsCitizenship from '../../../../../data/evaluation-instruments/optative-hcs-soc-six-contracts.json'
+import optativeHcsDemography from '../../../../../data/evaluation-instruments/optative-hcs-soc-five-contracts.json'
+import optativeHcsPhilosophy from '../../../../../data/evaluation-instruments/optative-hcs-soc-four-contracts.json'
+import optativeHcsSix from '../../../../../data/evaluation-instruments/optative-hcs-len-six-contracts.json'
+import optativeHcsFive from '../../../../../data/evaluation-instruments/optative-hcs-len-five-contracts.json'
+import optativeHcsFour from '../../../../../data/evaluation-instruments/optative-hcs-len-four-contracts.json'
 import 'reflect-metadata'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { validate } from 'class-validator'
 import { plainToInstance } from 'class-transformer'
 import { EvaluationInstrumentsService } from './evaluation-instruments.service'
+import { reviewedTechnicalSubject } from './curriculum-context'
 import { RecommendInstrumentDto } from './recommend-instrument.dto'
 import { evaluationCatalogCurrent } from './catalog-current'
 import { diagnoseEvaluationCatalog, seedEvaluationCatalog } from './catalog-operations'
 import grammar from '../../../../../data/evaluation-instruments/english-grade-one-grammar-contracts.json'
+import fhrOne from '../../../../../data/evaluation-instruments/fhr-grade-one-contracts.json'
+import fhrTwo from '../../../../../data/evaluation-instruments/fhr-grade-two-contracts.json'
+import fhrThree from '../../../../../data/evaluation-instruments/fhr-grade-three-contracts.json'
+import fhrFour from '../../../../../data/evaluation-instruments/fhr-grade-four-contracts.json'
+import fhrFive from '../../../../../data/evaluation-instruments/fhr-grade-five-contracts.json'
+import fhrSix from '../../../../../data/evaluation-instruments/fhr-grade-six-contracts.json'
+import optativeHlmFour from '../../../../../data/evaluation-instruments/optative-hlm-len-four-contracts.json'
+import optativeHlmFive from '../../../../../data/evaluation-instruments/optative-hlm-len-five-contracts.json'
+import optativeHlmSix from '../../../../../data/evaluation-instruments/optative-hlm-len-six-contracts.json'
+import optativeHlmEnglishFour from '../../../../../data/evaluation-instruments/optative-hlm-ing-four-contracts.json'
+import optativeHlmEnglishFive from '../../../../../data/evaluation-instruments/optative-hlm-ing-five-contracts.json'
+import optativeHlmEnglishSix from '../../../../../data/evaluation-instruments/optative-hlm-ing-six-contracts.json'
 
 const mocks = vi.hoisted(() => ({
   $queryRaw: vi.fn(),
@@ -14,7 +36,7 @@ const mocks = vi.hoisted(() => ({
   curriculumVersion: { findUnique: vi.fn(), findFirst: vi.fn(), findMany: vi.fn() }, curriculumScope: { findMany: vi.fn() },
   curriculumSubjectMapping: { findMany: vi.fn() }, curriculumElement: { findMany: vi.fn() },
 }))
-vi.mock('@aula/database', () => ({ prisma: mocks }))
+vi.mock('@aula/database', () => ({prisma:mocks}))
 const user = { id: 'teacher-user', schoolId: 'school', email: 'test@example.invalid', roles: ['teacher'] }
 const input = { sectionSubjectId: 'cc32a9cf-8ca2-452e-b7e9-9b786ae1d475', activityTitle: 'Exposición sobre el sistema circulatorio', participationMode: 'INDIVIDUAL' as const, maxScore: 20, curriculumVersionId: '37843eac-3f65-55ab-8a7e-e4fd95715380' }
 const scope = { id: 'scope', versionId: input.curriculumVersionId, grade: 5, cycle: 2, areaName: 'Ciencias de la Naturaleza', subjectName: 'Ciencias de la Naturaleza', optativeExitName: null, modalityName: null }
@@ -27,7 +49,7 @@ function assignment() {
 beforeEach(() => {
   vi.resetAllMocks()
   vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('External AI calls disabled in tests')))
-  mocks.$queryRaw.mockResolvedValue([{ identical: true }])
+  mocks.$queryRaw.mockImplementation(async(parts:TemplateStringsArray)=>parts.join('').includes('FROM public.curriculum_versions')?await mocks.curriculumVersion.findMany({}):[{identical:true}])
   mocks.sectionSubject.findFirst.mockResolvedValue(assignment())
   mocks.evaluationCatalogRelease.findUnique.mockResolvedValue({ payload: evaluationCatalogCurrent })
   mocks.curriculumVersion.findUnique.mockResolvedValue({ id: input.curriculumVersionId, level: 'PRIMARY', status: 'DRAFT' })
@@ -39,6 +61,50 @@ beforeEach(() => {
 })
 afterEach(() => { vi.unstubAllGlobals() })
 describe('API service security and version policy', () => {
+  it('reduce candidatos comunes en PostgreSQL sin excluir catálogos históricos sin subjectCodes',async()=>{
+    const row=assignment();row.grade.sequence=1;row.grade.academicLevel.code='secundario';row.grade.academicCycle.code='secundario_primer_ciclo';row.subject.code='NAT-TU'
+    mocks.sectionSubject.findFirst.mockResolvedValue(row)
+    mocks.curriculumVersion.findFirst.mockResolvedValue({id:'other',level:'SECONDARY',status:'PUBLISHED',importMetadata:{subjectCodes:['FRA']}})
+    const compatible={id:'compatible',level:'SECONDARY',status:'PUBLISHED',importMetadata:{subjectCodes:['NAT-TU'],grades:[1]}}
+    mocks.curriculumVersion.findMany.mockResolvedValue([compatible])
+    const result=await new EvaluationInstrumentsService().interpret(user,{sectionSubjectId:input.sectionSubjectId,activityTitle:'Actividad'})
+    expect(result.curriculumVersionId).toBe('compatible')
+    const [sql,...parameters]=mocks.$queryRaw.mock.calls.find(([parts])=>parts.join('').includes('FROM public.curriculum_versions'))!
+    expect(sql.join('')).toContain("upper(entry.value #>> '{}')=")
+    expect(sql.join('')).toContain("NOT (import_metadata ? 'subjectCodes')")
+    expect(sql.join('')).toContain("jsonb_typeof(entry.value)='string'")
+    expect(parameters).toContain('NAT-TU')
+    mocks.curriculumVersion.findMany.mockResolvedValue([{...compatible,id:'mixed-case',importMetadata:{subjectCodes:['nat-Tu'],grades:[1]}}])
+    expect((await new EvaluationInstrumentsService().interpret(user,{sectionSubjectId:input.sectionSubjectId,activityTitle:'Actividad'})).curriculumVersionId).toBe('mixed-case')
+    mocks.curriculumVersion.findMany.mockResolvedValue([{...compatible,id:'historical',importMetadata:{}}])
+    expect((await new EvaluationInstrumentsService().interpret(user,{sectionSubjectId:input.sectionSubjectId,activityTitle:'Actividad'})).curriculumVersionId).toBe('historical')
+  })
+  for (const code of ['MF_053_3','MF_002_3','MF_054_3','MF_056_3','MF_059_3']) it(`filtra la búsqueda de ${code} en PostgreSQL sin descargar las otras fuentes`, async () => {
+    const subject=reviewedTechnicalSubject(code)!
+    const base=assignment()
+    mocks.sectionSubject.findFirst.mockResolvedValue({...base,
+      grade:{...base.grade,sequence:subject.grade,academicLevel:{id:'secondary',code:'secundario'},academicCycle:{code:'secundario_segundo_ciclo',levelId:'secondary'},defaultModality:{code:subject.modalityCode}},
+      subject:{...base.subject,code:subject.code,name:subject.name}})
+    const version={id:'technical-version',level:'SECONDARY',status:'PUBLISHED',importMetadata:{technicalModuleCode:code,technicalProgramCode:subject.programCode,technicalProgramCodes:[...subject.programCodes],grades:[subject.grade],subjectCodes:[code],modalityCodes:[subject.modalityCode],commonOnly:false}}
+    mocks.curriculumVersion.findFirst.mockImplementation(async({where})=>where.importMetadata?.equals===code?version:null)
+    const result=await new EvaluationInstrumentsService().interpret(user,{sectionSubjectId:input.sectionSubjectId,activityTitle:'Actividad',description:'Describe el contenido proporcionado.'})
+    expect(result.curriculumVersionId).toBe(version.id)
+    expect(mocks.curriculumVersion.findFirst).toHaveBeenCalledWith(expect.objectContaining({where:{level:'SECONDARY',status:'PUBLISHED',importMetadata:{path:['technicalModuleCode'],equals:code}}}))
+    expect(mocks.curriculumVersion.findMany).not.toHaveBeenCalled()
+  })
+  it('filtra la búsqueda técnica también al recuperar una versión anterior compatible', async () => {
+    const subject=reviewedTechnicalSubject('MF_056_3')!,base=assignment()
+    mocks.sectionSubject.findFirst.mockResolvedValue({...base,grade:{...base.grade,sequence:4,academicLevel:{id:'secondary',code:'secundario'},academicCycle:{code:'secundario_segundo_ciclo',levelId:'secondary'},defaultModality:{code:subject.modalityCode}},subject:{...base.subject,code:subject.code,name:subject.name}})
+    const version={id:'compatible-technical-version',level:'SECONDARY',status:'PUBLISHED',importMetadata:{technicalModuleCode:subject.code,technicalProgramCode:subject.programCode,technicalProgramCodes:[...subject.programCodes],grades:[4],subjectCodes:[subject.code],modalityCodes:[subject.modalityCode],commonOnly:false}}
+    const incompatible={...version,id:'incompatible-version',importMetadata:{...version.importMetadata,technicalProgramCode:'ANOTHER_PROGRAM'}}
+    mocks.curriculumVersion.findFirst.mockResolvedValue(incompatible)
+    mocks.curriculumVersion.findMany.mockResolvedValue([incompatible,version])
+    const result=await new EvaluationInstrumentsService().interpret(user,{sectionSubjectId:input.sectionSubjectId,activityTitle:'Actividad'})
+    expect(result.curriculumVersionId).toBe(version.id)
+    const query=expect.objectContaining({where:{level:'SECONDARY',status:'PUBLISHED',importMetadata:{path:['technicalModuleCode'],equals:subject.code}}})
+    expect(mocks.curriculumVersion.findFirst).toHaveBeenCalledWith(query)
+    expect(mocks.curriculumVersion.findMany).toHaveBeenCalledWith(query)
+  })
   it('diagnoses and seeds the new release without replacing installed historical releases', async () => {
     mocks.evaluationCatalogRelease.findUnique.mockResolvedValueOnce(null).mockResolvedValueOnce(null)
     mocks.evaluationCatalogRelease.create.mockResolvedValue({})
@@ -73,6 +139,52 @@ describe('API service security and version policy', () => {
     row.subject.code = code; row.subject.name = code === 'FRA' ? 'Francés' : code === 'ING' ? 'Inglés' : 'Lengua Española'
     return row
   }
+  for (const fixture of [optativeMtSix,optativeMtFive,optativeMtFour,optativeHcsCitizenship,optativeHcsDemography,optativeHcsPhilosophy,optativeHcsSix,optativeHcsFive,optativeHcsFour,optativeHlmFour,optativeHlmFive,optativeHlmSix,optativeHlmEnglishFour,optativeHlmEnglishFive,optativeHlmEnglishSix]) for (const task of fixture.cases) it(`interpreta y recomienda ${fixture.subjectCode}: ${task.id}`, async () => {
+    const row = secondary(fixture.subjectCode)
+    row.grade.sequence = fixture.grade
+    row.grade.academicCycle.code = 'secundario_segundo_ciclo'
+    row.subject.name = fixture.subjectName
+    mocks.sectionSubject.findFirst.mockResolvedValue({ ...row,
+      grade: { ...row.grade, defaultModality: { code: fixture.modalityCode } },
+      curriculumContext: { optativeExitName: fixture.optativeExitName },
+    })
+    const service = new EvaluationInstrumentsService()
+    const request = { sectionSubjectId: input.sectionSubjectId, activityTitle: 'Título antiguo sobre células', description: task.description }
+    const interpreted = await service.interpret(user, request)
+    const proposal = await service.recommend(user, { ...request, maxScore: 17.35, participationMode: 'INDIVIDUAL' })
+    expect(interpreted.suggestedActivityType).toBe(task.activityType)
+    expect(interpreted.suggestedActivityType).toBe(proposal.activityType)
+    expect(interpreted.suggestedInstrumentType).toBe(proposal.instrumentType)
+    expect(proposal.criteria.every(r => r.templateId.startsWith(fixture.subjectCode.toLowerCase()+'-'))).toBe(true)
+  })
+  for(const [grade,fixture]of [[1,fhrOne],[2,fhrTwo],[3,fhrThree],[4,fhrFour],[5,fhrFive],[6,fhrSix]] as const)for(const task of fixture.cases)it(`interpreta y recomienda FHR ${grade} con el mismo propósito: ${task.id}`,async()=>{
+    const row=secondary('FHR');row.grade.sequence=grade;row.grade.academicCycle.code=grade<=3?'secundario_primer_ciclo':'secundario_segundo_ciclo';row.subject.name='Formación Integral Humana y Religiosa'
+    mocks.sectionSubject.findFirst.mockResolvedValue(row)
+    const service=new EvaluationInstrumentsService(),request={sectionSubjectId:input.sectionSubjectId,activityTitle:'Título antiguo sobre células',description:task.description}
+    const interpreted=await service.interpret(user,request)
+    const proposal=await service.recommend(user,{...request,maxScore:17.35,participationMode:'INDIVIDUAL'})
+    expect(interpreted.suggestedActivityType).toBe(task.activityType)
+    expect(interpreted.suggestedActivityType).toBe(proposal.activityType)
+    expect(interpreted.suggestedInstrumentType).toBe(proposal.instrumentType)
+    if(task.activityType==='PORTFOLIO')expect(interpreted.suggestedEvaluationTechnique).toBe('portafolio')
+    if(task.id==='dialogue-frequency')expect(interpreted.suggestedEvaluationTechnique).toBe('observacion-sistematica')
+  })
+  it('conserva la fuente literal pero excluye recursos y rasgos personales de los referentes evaluables',async()=>{
+    const row=secondary('SOC');row.grade.sequence=1;row.subject.name='Ciencias Sociales'
+    const socialScope={...scope,id:'social-scope',versionId:'social-version',grade:1,cycle:1,areaName:'Ciencias Sociales',subjectName:'Ciencias Sociales'}
+    mocks.sectionSubject.findFirst.mockResolvedValue(row)
+    mocks.curriculumVersion.findFirst.mockResolvedValue({id:'social-version',level:'SECONDARY',status:'PUBLISHED',importMetadata:{subjectCodes:['SOC'],grades:[1],commonOnly:true,excludedAssessmentElementIds:['personal-disposition']}})
+    mocks.curriculumScope.findMany.mockResolvedValue([socialScope])
+    mocks.curriculumElement.findMany.mockResolvedValue([
+      {id:'personal-disposition',versionId:'social-version',scopeId:socialScope.id,elementType:'PROCEDURE',originalText:'Demostración de interés por observar el espacio geográfico',normalizedText:'demostracion interes observar espacio geografico',sourceSpans:[]},
+      {id:'source-reliability',versionId:'social-version',scopeId:socialScope.id,elementType:'PROCEDURE',originalText:'Identificación de fuentes confiables para el estudio geográfico',normalizedText:'identificacion fuentes confiables estudio geografico',sourceSpans:[]},
+    ])
+    const service=new EvaluationInstrumentsService(),request={...input,curriculumVersionId:undefined,activityTitle:'Actividad',description:'Identifica las fuentes confiables para el estudio geográfico.'}
+    const interpreted=await service.interpret(user,request)
+    expect(interpreted.curriculumCandidates.some(c=>c.elementId==='personal-disposition')).toBe(false)
+    await expect(service.recommend(user,{...request,selectedCurriculumElementIds:['personal-disposition']})).rejects.toThrow('Elemento curricular ajeno al ámbito autorizado')
+    expect(mocks.curriculumElement.findMany).toHaveBeenCalled()
+  })
   for (const code of ['ING', 'LEN']) it(`una fuente exclusiva de Francés no cambia el contexto curricular de ${code}`, async () => {
     mocks.sectionSubject.findFirst.mockResolvedValue(secondary(code))
     mocks.curriculumVersion.findFirst.mockResolvedValue(frenchSource)
@@ -220,13 +332,43 @@ describe('API service security and version policy', () => {
     mocks.$queryRaw.mockRejectedValue(Object.assign(new Error('relation does not exist'), { code: 'P2010', meta: { code: '42P01' } }))
     await expect(new EvaluationInstrumentsService().recommend(user, input)).rejects.toMatchObject({ status: 503 })
   })
-  it('compara todo el payload mediante parámetros sin descargarlo por petición', async () => {
+  it('valida todo el contenido sin transferir el catálogo incluso en la primera petición', async () => {
     await new EvaluationInstrumentsService().recommend(user, input)
     expect(mocks.evaluationCatalogRelease.findUnique).not.toHaveBeenCalled()
-    const [query, payload, version] = mocks.$queryRaw.mock.calls[0]
-    expect(query.join('?')).toContain('payload = ?::jsonb')
-    expect(JSON.parse(payload)).toEqual(evaluationCatalogCurrent)
+    const [query, fingerprint, version] = mocks.$queryRaw.mock.calls[0]
+    expect(fingerprint.length).toBe(64)
+    expect(query.join('?')).toContain("encode(sha256(convert_to(payload::text, 'UTF8')), 'hex') = ?")
     expect(version).toBe(evaluationCatalogCurrent.version)
+  })
+  it('valida por huella en cada petición después de autorizar el contexto', async () => {
+    const service = new EvaluationInstrumentsService()
+    await service.interpret(user, input)
+    await service.recommend(user, input)
+    const [query, expected, version] = mocks.$queryRaw.mock.calls[1]
+    expect(query.join('?')).toContain("encode(sha256(convert_to(payload::text, 'UTF8')), 'hex') = ?")
+    expect(expected.length).toBe(64)
+    expect(expected).toBe(mocks.$queryRaw.mock.calls[0][1])
+    expect(version).toBe(evaluationCatalogCurrent.version)
+    expect(mocks.sectionSubject.findFirst).toHaveBeenCalledTimes(2)
+    expect(mocks.sectionSubject.findFirst.mock.invocationCallOrder[1]).toBeLessThan(mocks.$queryRaw.mock.invocationCallOrder[1])
+  })
+  for (const rows of [[], [{ identical: false }]]) it(`rechaza catálogo eliminado o alterado tras validarlo: ${JSON.stringify(rows)}`, async () => {
+    const service = new EvaluationInstrumentsService()
+    mocks.$queryRaw.mockResolvedValueOnce([{ identical: true, fingerprint: 'b'.repeat(64) }]).mockResolvedValueOnce(rows)
+    await service.interpret(user, input)
+    await expect(service.recommend(user, input)).rejects.toMatchObject({ status: 503 })
+    expect(mocks.$queryRaw.mock.calls[1][1].length).toBe(64)
+  })
+  it('la huella esperada procede del código y no aprende un catálogo remoto incompatible', async () => {
+    const service = new EvaluationInstrumentsService()
+    mocks.$queryRaw.mockResolvedValueOnce([{ identical: false, fingerprint: 'c'.repeat(64) }])
+    await expect(service.interpret(user, input)).rejects.toMatchObject({ status: 503 })
+    mocks.$queryRaw.mockResolvedValue([{ identical: true, fingerprint: 'd'.repeat(64) }])
+    await service.interpret(user, input)
+    await new EvaluationInstrumentsService().interpret(user, input)
+    const expected = mocks.$queryRaw.mock.calls[0][1]
+    expect(expected.length).toBe(64)
+    for (const call of mocks.$queryRaw.mock.calls) expect(call[1]).toBe(expected)
   })
   it('seed idempotente; no sobrescribe release diferente', async () => {
     expect(await seedEvaluationCatalog(mocks as never)).toBe('UNCHANGED')
